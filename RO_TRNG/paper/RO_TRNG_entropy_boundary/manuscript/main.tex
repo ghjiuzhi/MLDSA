@@ -1,0 +1,79 @@
+\documentclass[journal]{IEEEtran}
+
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{siunitx}
+\usepackage{xcolor}
+
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+\begin{document}
+
+\title{Placement-Sensitive FPGA RO-TRNG Behavior and Sampler-Side Mechanism Evidence}
+
+\author{\todo{Author list}}
+
+\maketitle
+
+\begin{abstract}
+\todo{Draft after the claim-evidence table and active venue plan are complete. Keep claims bounded to the measured RO_TRNG evidence in this repository.}
+\end{abstract}
+
+\begin{IEEEkeywords}
+FPGA, ring oscillator, true random number generator, entropy source, placement, SP800-90B, time-to-digital converter.
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+\todo{Introduce the placement-sensitive RO-TRNG problem and the need to treat sampler-side implementation effects carefully.}
+
+\todo{State contributions only after verifying the evidence table and venue/target_venue.md.}
+
+\section{Background and Related Work}
+
+\todo{Use evidence/related_work_matrix.md to structure this section.}
+
+\section{Design and Measurement Methodology}
+
+\todo{Describe the RO-TRNG implementation, placement variants, capture flow, TDC measurements, restart protocol, and reduced-XOR counterfactuals using local project files only.}
+
+\section{Experimental Setup}
+
+\todo{Document board, FPGA, toolchain, scripts, datasets, sample sizes, and excluded artifacts.}
+
+\section{Results}
+
+\subsection{Placement Sensitivity}
+
+\todo{Use placement repeat summaries and continuous-stream statistics.}
+
+\subsection{Restart Behavior}
+
+\todo{Use SP800-90B restart summaries and warmup transition evidence. Avoid certification language.}
+
+\subsection{TDC and Mechanism Evidence}
+
+\todo{Use TDC pair dynamics and mechanism evidence chain.}
+
+\subsection{Sampler-Side Counterfactuals}
+
+\todo{Use reduced-XOR and sampler-side evidence.}
+
+\section{Discussion}
+
+\todo{Separate supported interpretation from speculation. State alternative explanations and evidence limits.}
+
+\section{Limitations}
+
+\todo{Include single-board/PVT/certification/generalization limits from evidence/evidence_gap.md.}
+
+\section{Conclusion}
+
+\todo{Summarize only claims supported by evidence/claim_evidence_table.md.}
+
+\bibliographystyle{IEEEtran}
+\bibliography{../refs/references}
+
+\end{document}
