@@ -8,7 +8,7 @@ IEEE Access remains a fallback if the manuscript is expanded toward engineering 
 
 ## Central Thesis
 
-The paper should argue that the sampler-side physical implementation should be included in the entropy-source boundary of FPGA RO-TRNGs. In the current evidence, the relevant boundary is not limited to data ROs and sampled-data registers; it includes the sample RO, sampler-side routing, nearby readout/control implementation, and the physical conditions that shape restart and early-sampling behavior.
+The paper should argue that the sampler-side physical implementation should be included in the measured entropy-source boundary of the evaluated FPGA RO-TRNG. In the current evidence, the relevant boundary is not limited to data ROs and sampled-data registers; it includes the sample RO, sampler-side routing, and restart/warmup/reset timing that directly shapes early-sampling behavior. Post-XOR FIFO buffering, UART transport, host capture, and offline analysis should remain outside the entropy-source boundary and be treated as measurement/readout elements or residual routed-neighborhood confounders where their implementation changes.
 
 This thesis is supported as a bounded measurement claim, not as a universal cross-device rule.
 

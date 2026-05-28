@@ -1,0 +1,19 @@
+{
+  "dataset_type": "SP800-90B restart bit-symbol dataset",
+  "conversion": "row-preserving byte-to-bit expansion",
+  "input_file": "E:\\Project\\MLDSA\\RO_TRNG\\data\\experiments\\restart_reduced_xor_w5_w11_data_ro3_except3_20260528\\payloads\\restart_reduced_xor_random1_sampler_island_local_warmup11_data_ro3_1000x125_strict_20260528_ro3_warmup_neighbors.payload.bin",
+  "input_sha256": "01E2092D0DFA6D8274A7E90632D33C01ED34DE9735189508EB754D7CAF89D851",
+  "input_bytes": 125000,
+  "output_file": "E:\\Project\\MLDSA\\RO_TRNG\\data\\experiments\\restart_reduced_xor_w5_w11_data_ro3_except3_20260528\\bit_symbols\\restart_reduced_xor_random1_sampler_island_local_warmup11_data_ro3_1000x125_strict_20260528_ro3_warmup_neighbors.lsb.bits.bin",
+  "output_sha256": "FB0B54B4AD98D6ECCCDE5CE2B9C25F92B229EF9DB131D5C662C23754202421C3",
+  "output_bytes": 1000000,
+  "restart_count": 1000,
+  "input_symbols_per_restart": 125,
+  "output_symbols_per_restart": 1000,
+  "bits_per_symbol": 1,
+  "bit_order": "lsb",
+  "start_time": "2026-05-28 04:09:02",
+  "end_time": "2026-05-28 04:09:02",
+  "duration_seconds": 0.105,
+  "notes": "This preserves restart row boundaries. It is only valid if the input was collected as an actual restart dataset."
+}

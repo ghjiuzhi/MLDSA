@@ -1,0 +1,43 @@
+# RO_TRNG generated/local artifacts
+RO_TRNG/.Xil/
+RO_TRNG/**/.Xil/
+RO_TRNG/**/__pycache__/
+RO_TRNG/**/*.pyc
+RO_TRNG/vivado*.jou
+RO_TRNG/vivado*.log
+RO_TRNG/vivado*.str
+RO_TRNG/xsim.dir/
+RO_TRNG/xvlog.*
+RO_TRNG/clockInfo.txt
+
+# Vivado project/run outputs are reproducible and often too large for GitHub.
+RO_TRNG/fpga1/xc7z020clg400/xc7z020clg400.cache/
+RO_TRNG/fpga1/xc7z020clg400/xc7z020clg400.gen/
+RO_TRNG/fpga1/xc7z020clg400/xc7z020clg400.hw/
+RO_TRNG/fpga1/xc7z020clg400/xc7z020clg400.ip_user_files/
+RO_TRNG/fpga1/xc7z020clg400/xc7z020clg400.runs/
+RO_TRNG/fpga1/xc7z020clg400/vivado*.jou
+RO_TRNG/fpga1/xc7z020clg400/vivado*.log
+RO_TRNG/fpga1/xc7z020clg400/vivado*.str
+RO_TRNG/data/vivado_runs/
+RO_TRNG/data/xc7z020clg400.gen/
+
+# Captured hardware payloads are kept local; commit summaries/manifests instead.
+RO_TRNG/data/hardware/**/*.bin
+RO_TRNG/data/hardware/**/*.tmp
+RO_TRNG/data/hardware/**/*.sha256.txt
+RO_TRNG/data/experiments/ro_freq_analysis/**/*measurements.csv
+RO_TRNG/data/experiments/ro_freq_analysis/**/*_measurements.csv
+
+# LaTeX intermediates and rendered page screenshots.
+RO_TRNG/paper/**/manuscript/build/
+RO_TRNG/paper/**/manuscript/*.aux
+RO_TRNG/paper/**/manuscript/*.bbl
+RO_TRNG/paper/**/manuscript/*.blg
+RO_TRNG/paper/**/manuscript/*.fdb_latexmk
+RO_TRNG/paper/**/manuscript/*.fls
+RO_TRNG/paper/**/manuscript/*.log
+RO_TRNG/paper/**/manuscript/*page*.png
+
+# Large local bundles.
+RO_TRNG/fpga1.zip
