@@ -1,0 +1,43 @@
+# Generated/local artifacts
+.Xil/
+**/.Xil/
+**/__pycache__/
+**/*.pyc
+vivado*.jou
+vivado*.log
+vivado*.str
+xsim.dir/
+xvlog.*
+clockInfo.txt
+
+# Vivado project/run outputs are reproducible and often too large for GitHub.
+fpga1/xc7z020clg400/xc7z020clg400.cache/
+fpga1/xc7z020clg400/xc7z020clg400.gen/
+fpga1/xc7z020clg400/xc7z020clg400.hw/
+fpga1/xc7z020clg400/xc7z020clg400.ip_user_files/
+fpga1/xc7z020clg400/xc7z020clg400.runs/
+fpga1/xc7z020clg400/vivado*.jou
+fpga1/xc7z020clg400/vivado*.log
+fpga1/xc7z020clg400/vivado*.str
+data/vivado_runs/
+data/xc7z020clg400.gen/
+
+# Captured hardware payloads are kept local; commit summaries/manifests instead.
+data/hardware/**/*.bin
+data/hardware/**/*.tmp
+data/hardware/**/*.sha256.txt
+data/experiments/ro_freq_analysis/**/*measurements.csv
+data/experiments/ro_freq_analysis/**/*_measurements.csv
+
+# LaTeX intermediates and rendered page screenshots.
+paper/**/manuscript/build/
+paper/**/manuscript/*.aux
+paper/**/manuscript/*.bbl
+paper/**/manuscript/*.blg
+paper/**/manuscript/*.fdb_latexmk
+paper/**/manuscript/*.fls
+paper/**/manuscript/*.log
+paper/**/manuscript/*page*.png
+
+# Large local bundles.
+fpga1.zip
