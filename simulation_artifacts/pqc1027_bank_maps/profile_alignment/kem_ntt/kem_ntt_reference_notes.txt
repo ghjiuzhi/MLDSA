@@ -1,0 +1,6 @@
+target_mode = KAD_Mode=1 Multi_Mode=1
+rom_profile = KEM
+raw_stimulus_source = testbench_sequential_1_to_256
+expected_bank_source = reference_project_kem_bank_group_0_to_3_coe
+compute_reference = ML_KAD_NTT_vvv snapshot4 final bank dump
+final_output_reference = PQClean ML-KEM NTT golden, compared as multiset

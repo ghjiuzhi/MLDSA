@@ -1,0 +1,10 @@
+raw_stimulus_source = reference_project_kem_intt_bank_group_0_to_3_coe
+expected_bank_source = reference_project_kem_intt_bank_group_0_to_3_coe
+expected_bank_source_paths = E:\Project\MLDSA\ML_KAD_NTT_vvv\project_1\scr\coe\KEM\KEM_Bank_group_intt_0.coe;E:\Project\MLDSA\ML_KAD_NTT_vvv\project_1\scr\coe\KEM\KEM_Bank_group_intt_1.coe;E:\Project\MLDSA\ML_KAD_NTT_vvv\project_1\scr\coe\KEM\KEM_Bank_group_intt_2.coe;E:\Project\MLDSA\ML_KAD_NTT_vvv\project_1\scr\coe\KEM\KEM_Bank_group_intt_3.coe
+old_sequential_vector_result = PASS but separate test case
+coe_parse_radix = 10,10,10,10
+coe_values_per_bank = 64,64,64,64
+input_precompute_bank_vs_reference_coe = PASS 256/256
+compute_after_bank_compare = PASS 256/256
+final_output_readout_compare = PASS 256/256
+final_output_multiset_compare = PASS 256/256

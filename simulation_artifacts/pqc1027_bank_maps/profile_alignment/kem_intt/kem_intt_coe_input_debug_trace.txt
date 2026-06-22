@@ -1,0 +1,1679 @@
+TB handshake  t=105000 in_idx=2 data_hi=2845 data_lo=3261 start=0 read_working=1 read_start=0
+MEM accept    t=105000 counter=0 data1=2845 data2=3261 module_start=0 read_working=1
+TB handshake  t=115000 in_idx=4 data_hi=482 data_lo=1687 start=0 read_working=1 read_start=0
+MEM accept    t=115000 counter=2 data1=482 data2=1687 module_start=0 read_working=1
+TB handshake  t=125000 in_idx=6 data_hi=198 data_lo=1352 start=0 read_working=1 read_start=0
+MEM accept    t=125000 counter=4 data1=198 data2=1352 module_start=0 read_working=1
+TB handshake  t=135000 in_idx=8 data_hi=2825 data_lo=3306 start=0 read_working=1 read_start=0
+MEM accept    t=135000 counter=6 data1=2825 data2=3306 module_start=0 read_working=1
+TB handshake  t=145000 in_idx=10 data_hi=155 data_lo=765 start=0 read_working=1 read_start=0
+MEM accept    t=145000 counter=8 data1=155 data2=765 module_start=0 read_working=1
+TB handshake  t=155000 in_idx=12 data_hi=664 data_lo=827 start=0 read_working=1 read_start=0
+TB handshake  t=165000 in_idx=14 data_hi=581 data_lo=943 start=0 read_working=1 read_start=0
+TB handshake  t=175000 in_idx=16 data_hi=111 data_lo=2674 start=0 read_working=1 read_start=0
+TOPNTT step=0 t=1425000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=0/0/0 ain=0/0/0/0 bin=x/x/x/x alu=x/x/x/x rd_addr=0
+TOPNTT step=1 t=1435000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=0/0/0 ain=0/0/0/0 bin=x/x/x/x alu=x/x/x/x rd_addr=0
+TOPNTT step=2 t=1445000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=0/0/0 ain=2845/1356/795/31 bin=x/x/x/x alu=x/x/x/x rd_addr=8
+TOPNTT step=3 t=1455000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=0/0/0 ain=803/613/231/606 bin=x/x/x/x alu=x/x/x/x rd_addr=16
+TOPNTT step=4 t=1465000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=0/0/0 ain=2197/517/2668/2194 bin=x/x/x/x alu=x/x/x/x rd_addr=24
+TOPNTT step=5 t=1475000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=0/0/0 ain=3143/531/2718/1586 bin=x/x/x/x alu=x/x/x/x rd_addr=1
+TOPNTT step=6 t=1485000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=0/0/0 ain=482/2149/868/1896 bin=x/x/x/x alu=x/x/x/x rd_addr=9
+TOPNTT step=7 t=1495000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=0/0/0 ain=1806/2453/2104/2605 bin=x/x/x/x alu=x/x/x/x rd_addr=17
+TOPNTT step=8 t=1505000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=0/0/0 ain=2306/1313/883/2999 bin=x/x/x/x alu=x/x/x/x rd_addr=25
+TOPNTT step=9 t=1515000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=0/0/0 ain=1467/658/1985/655 bin=x/x/x/x alu=x/x/x/x rd_addr=2
+TOPNTT step=10 t=1525000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=1461/2240/2090 ain=198/449/247/1290 bin=x/x/x/x alu=x/x/x/x rd_addr=10
+TOPNTT step=11 t=1535000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=2789/3046/1584 ain=2880/1974/614/2679 bin=x/x/x/x alu=x/x/x/x rd_addr=18
+TOPNTT step=12 t=1545000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=1847/1996/780 ain=2220/2206/1019/2233 bin=x/x/x/x alu=0/x/x/x rd_addr=26
+TOPNTT step=13 t=1555000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=1703/3273/1292 ain=2217/36/3234/2145 bin=0/0/0/0 alu=0/0/x/x rd_addr=3
+TOPNTT step=14 t=1565000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/0/0/0 sw=0000 tw=2090/1897/2437 ain=2825/2642/850/1604 bin=0/0/0/0 alu=2089/0/0/x rd_addr=11
+COMPUTE wr bank0 t=1575000 addr=0 data=2089 raw=000829
+TOPNTT step=15 t=1575000 wr_en=1000 wr_addr=0/0/0/0 cnt4=1/0/0/0 sw=0000 tw=2037/2642/2688 ain=1752/1858/533/1183 bin=2089/2089/2089/2089 alu=3060/1931/0/0 rd_addr=19
+COMPUTE wr bank0 t=1585000 addr=8 data=1931 raw=00078b
+COMPUTE wr bank1 t=1585000 addr=0 data=3060 raw=000bf4
+TOPNTT step=16 t=1585000 wr_en=1100 wr_addr=8/0/0/0 cnt4=2/1/0/0 sw=0000 tw=375/2481/1021 ain=3280/1532/905/777 bin=1931/3060/3060/3060 alu=1894/1043/1773/0 rd_addr=27
+COMPUTE wr bank0 t=1595000 addr=16 data=1773 raw=0006ed
+COMPUTE wr bank1 t=1595000 addr=8 data=1043 raw=000413
+COMPUTE wr bank2 t=1595000 addr=0 data=1894 raw=000766
+TOPNTT step=17 t=1595000 wr_en=1110 wr_addr=16/8/0/0 cnt4=3/2/1/0 sw=0000 tw=1584/2699/2596 ain=1668/1048/2946/2825 bin=1773/1043/1894/1894 alu=330/2645/2355/1615 rd_addr=4
+COMPUTE wr bank0 t=1605000 addr=24 data=1615 raw=00064f
+COMPUTE wr bank1 t=1605000 addr=16 data=2355 raw=000933
+COMPUTE wr bank2 t=1605000 addr=8 data=2645 raw=000a55
+COMPUTE wr bank3 t=1605000 addr=0 data=330 raw=00014a
+TOPNTT step=18 t=1605000 wr_en=1111 wr_addr=24/16/8/0 cnt4=0/3/2/1 sw=0000 tw=2288/535/403 ain=155/1712/1442/2159 bin=1615/2355/2645/330 alu=2181/825/67/338 rd_addr=12
+COMPUTE wr bank0 t=1615000 addr=1 data=2181 raw=000885
+COMPUTE wr bank1 t=1615000 addr=24 data=338 raw=000152
+COMPUTE wr bank2 t=1615000 addr=16 data=67 raw=000043
+COMPUTE wr bank3 t=1615000 addr=8 data=825 raw=000339
+TOPNTT step=19 t=1615000 wr_en=1111 wr_addr=1/24/16/8 cnt4=1/0/3/2 sw=0000 tw=583/1426/2443 ain=558/931/316/1999 bin=2181/338/67/825 alu=2242/3293/1320/818 rd_addr=20
+COMPUTE wr bank0 t=1625000 addr=9 data=3293 raw=000cdd
+COMPUTE wr bank1 t=1625000 addr=1 data=2242 raw=0008c2
+COMPUTE wr bank2 t=1625000 addr=24 data=818 raw=000332
+COMPUTE wr bank3 t=1625000 addr=16 data=1320 raw=000528
+TOPNTT step=20 t=1625000 wr_en=1111 wr_addr=9/1/24/16 cnt4=2/1/0/3 sw=0000 tw=1637/447/2237 ain=2634/3200/2014/1923 bin=3293/2242/818/1320 alu=1043/863/1076/1815 rd_addr=28
+COMPUTE wr bank0 t=1635000 addr=17 data=1076 raw=000434
+COMPUTE wr bank1 t=1635000 addr=9 data=863 raw=00035f
+COMPUTE wr bank2 t=1635000 addr=1 data=1043 raw=000413
+COMPUTE wr bank3 t=1635000 addr=24 data=1815 raw=000717
+TOPNTT step=21 t=1635000 wr_en=1111 wr_addr=17/9/1/24 cnt4=3/2/1/0 sw=0000 tw=17/1235/2186 ain=1094/1973/2159/2158 bin=1076/863/1043/1815 alu=359/1057/2813/2188 rd_addr=5
+COMPUTE wr bank0 t=1645000 addr=25 data=2188 raw=00088c
+COMPUTE wr bank1 t=1645000 addr=17 data=2813 raw=000afd
+COMPUTE wr bank2 t=1645000 addr=9 data=1057 raw=000421
+COMPUTE wr bank3 t=1645000 addr=1 data=359 raw=000167
+TOPNTT step=22 t=1645000 wr_en=1111 wr_addr=25/17/9/1 cnt4=0/3/2/1 sw=0000 tw=1874/193/583 ain=664/3100/3120/1919 bin=2188/2813/1057/359 alu=546/2733/1071/1434 rd_addr=13
+COMPUTE wr bank0 t=1655000 addr=2 data=546 raw=000222
+COMPUTE wr bank1 t=1655000 addr=25 data=1434 raw=00059a
+COMPUTE wr bank2 t=1655000 addr=17 data=1071 raw=00042f
+COMPUTE wr bank3 t=1655000 addr=9 data=2733 raw=000aad
+TOPNTT step=23 t=1655000 wr_en=1111 wr_addr=2/25/17/9 cnt4=1/0/3/2 sw=0000 tw=2110/1062/2229 ain=2089/1735/2576/2034 bin=546/1434/1071/2733 alu=2869/968/1778/1085 rd_addr=21
+COMPUTE wr bank0 t=1665000 addr=10 data=968 raw=0003c8
+COMPUTE wr bank1 t=1665000 addr=2 data=2869 raw=000b35
+COMPUTE wr bank2 t=1665000 addr=25 data=1085 raw=00043d
+COMPUTE wr bank3 t=1665000 addr=17 data=1778 raw=0006f2
+TOPNTT step=24 t=1665000 wr_en=1111 wr_addr=10/2/25/17 cnt4=2/1/0/3 sw=0000 tw=1722/2532/568 ain=2147/461/1949/1270 bin=968/2869/1085/1778 alu=255/811/1390/823 rd_addr=29
+COMPUTE wr bank0 t=1675000 addr=18 data=1390 raw=00056e
+COMPUTE wr bank1 t=1675000 addr=10 data=811 raw=00032b
+COMPUTE wr bank2 t=1675000 addr=2 data=255 raw=0000ff
+COMPUTE wr bank3 t=1675000 addr=25 data=823 raw=000337
+TOPNTT step=25 t=1675000 wr_en=1111 wr_addr=18/10/2/25 cnt4=3/2/1/0 sw=0000 tw=1175/1410/1692 ain=524/1419/901/2334 bin=1390/811/255/823 alu=1908/2191/2082/1812 rd_addr=6
+COMPUTE wr bank0 t=1685000 addr=26 data=1812 raw=000714
+COMPUTE wr bank1 t=1685000 addr=18 data=2082 raw=000822
+COMPUTE wr bank2 t=1685000 addr=10 data=2191 raw=00088f
+COMPUTE wr bank3 t=1685000 addr=2 data=1908 raw=000774
+TOPNTT step=26 t=1685000 wr_en=1111 wr_addr=26/18/10/2 cnt4=0/3/2/1 sw=0000 tw=2437/1339/2099 ain=581/2835/1378/1091 bin=1812/2082/2191/1908 alu=1148/740/798/24 rd_addr=14
+COMPUTE wr bank0 t=1695000 addr=3 data=1148 raw=00047c
+COMPUTE wr bank1 t=1695000 addr=26 data=24 raw=000018
+COMPUTE wr bank2 t=1695000 addr=18 data=798 raw=00031e
+COMPUTE wr bank3 t=1695000 addr=10 data=740 raw=0002e4
+TOPNTT step=27 t=1695000 wr_en=1111 wr_addr=3/26/18/10 cnt4=1/0/3/2 sw=0000 tw=733/296/2572 ain=2522/2637/1990/818 bin=1148/24/798/740 alu=2996/2022/2901/2734 rd_addr=22
+COMPUTE wr bank0 t=1705000 addr=11 data=2022 raw=0007e6
+COMPUTE wr bank1 t=1705000 addr=3 data=2996 raw=000bb4
+COMPUTE wr bank2 t=1705000 addr=26 data=2734 raw=000aae
+COMPUTE wr bank3 t=1705000 addr=18 data=2901 raw=000b55
+TOPNTT step=28 t=1705000 wr_en=1111 wr_addr=11/3/26/18 cnt4=2/1/0/3 sw=0000 tw=939/1853/863 ain=2150/3246/3192/570 bin=2022/2996/2734/2901 alu=3288/2841/2896/1733 rd_addr=30
+COMPUTE wr bank0 t=1715000 addr=19 data=2896 raw=000b50
+COMPUTE wr bank1 t=1715000 addr=11 data=2841 raw=000b19
+COMPUTE wr bank2 t=1715000 addr=3 data=3288 raw=000cd8
+COMPUTE wr bank3 t=1715000 addr=26 data=1733 raw=0006c5
+TOPNTT step=29 t=1715000 wr_en=1111 wr_addr=19/11/3/26 cnt4=3/2/1/0 sw=0000 tw=2688/882/2266 ain=1075/630/742/2776 bin=2896/2841/3288/1733 alu=2954/1992/2686/441 rd_addr=7
+COMPUTE wr bank0 t=1725000 addr=27 data=441 raw=0001b9
+COMPUTE wr bank1 t=1725000 addr=19 data=2686 raw=000a7e
+COMPUTE wr bank2 t=1725000 addr=11 data=1992 raw=0007c8
+COMPUTE wr bank3 t=1725000 addr=3 data=2954 raw=000b8a
+TOPNTT step=30 t=1725000 wr_en=1111 wr_addr=27/19/11/3 cnt4=0/3/2/1 sw=0000 tw=2773/2580/1847 ain=111/659/1989/506 bin=441/2686/1992/2954 alu=1367/878/696/2531 rd_addr=15
+COMPUTE wr bank0 t=1735000 addr=4 data=1367 raw=000557
+COMPUTE wr bank1 t=1735000 addr=27 data=2531 raw=0009e3
+COMPUTE wr bank2 t=1735000 addr=19 data=696 raw=0002b8
+COMPUTE wr bank3 t=1735000 addr=11 data=878 raw=00036e
+TOPNTT step=31 t=1735000 wr_en=1111 wr_addr=4/27/19/11 cnt4=1/0/3/2 sw=0000 tw=2099/1/1540 ain=70/987/3194/3005 bin=1367/2531/696/878 alu=951/118/2131/2729 rd_addr=23
+COMPUTE wr bank0 t=1745000 addr=12 data=118 raw=000076
+COMPUTE wr bank1 t=1745000 addr=4 data=951 raw=0003b7
+COMPUTE wr bank2 t=1745000 addr=27 data=2729 raw=000aa9
+COMPUTE wr bank3 t=1745000 addr=19 data=2131 raw=000853
+TOPNTT step=32 t=1745000 wr_en=1111 wr_addr=12/4/27/19 cnt4=2/1/0/3 sw=0000 tw=1063/40/1868 ain=2022/2330/1591/2795 bin=118/951/2729/2131 alu=3275/2251/2198/55 rd_addr=31
+COMPUTE wr bank0 t=1755000 addr=20 data=2198 raw=000896
+COMPUTE wr bank1 t=1755000 addr=12 data=2251 raw=0008cb
+COMPUTE wr bank2 t=1755000 addr=4 data=3275 raw=000ccb
+COMPUTE wr bank3 t=1755000 addr=27 data=55 raw=000037
+TOPNTT step=33 t=1755000 wr_en=1111 wr_addr=20/12/4/27 cnt4=3/2/1/0 sw=0000 tw=735/1600/1626 ain=149/2134/3105/2303 bin=2198/2251/3275/55 alu=1846/105/222/949 rd_addr=32
+COMPUTE wr bank0 t=1765000 addr=28 data=949 raw=0003b5
+COMPUTE wr bank1 t=1765000 addr=20 data=222 raw=0000de
+COMPUTE wr bank2 t=1765000 addr=12 data=105 raw=000069
+COMPUTE wr bank3 t=1765000 addr=4 data=1846 raw=000736
+TOPNTT step=34 t=1765000 wr_en=1111 wr_addr=28/20/12/4 cnt4=0/3/2/1 sw=0000 tw=3281/2393/1722 ain=3261/847/1165/2767 bin=949/222/105/1846 alu=3033/976/264/1522 rd_addr=40
+COMPUTE wr bank0 t=1775000 addr=5 data=3033 raw=000bd9
+COMPUTE wr bank1 t=1775000 addr=28 data=1522 raw=0005f2
+COMPUTE wr bank2 t=1775000 addr=20 data=264 raw=000108
+COMPUTE wr bank3 t=1775000 addr=12 data=976 raw=0003d0
+TOPNTT step=35 t=1775000 wr_en=1111 wr_addr=5/28/20/12 cnt4=1/0/3/2 sw=0000 tw=756/2508/394 ain=2964/2236/2869/137 bin=3033/1522/264/976 alu=444/876/106/423 rd_addr=48
+COMPUTE wr bank0 t=1785000 addr=13 data=876 raw=00036c
+COMPUTE wr bank1 t=1785000 addr=5 data=444 raw=0001bc
+COMPUTE wr bank2 t=1785000 addr=28 data=423 raw=0001a7
+COMPUTE wr bank3 t=1785000 addr=20 data=106 raw=00006a
+TOPNTT step=36 t=1785000 wr_en=1111 wr_addr=13/5/28/20 cnt4=2/1/0/3 sw=0000 tw=1409/450/1455 ain=1911/1656/2611/2900 bin=876/444/423/106 alu=2289/1841/2048/2565 rd_addr=56
+COMPUTE wr bank0 t=1795000 addr=21 data=2048 raw=000800
+COMPUTE wr bank1 t=1795000 addr=13 data=1841 raw=000731
+COMPUTE wr bank2 t=1795000 addr=5 data=2289 raw=0008f1
+COMPUTE wr bank3 t=1795000 addr=28 data=2565 raw=000a05
+TOPNTT step=37 t=1795000 wr_en=1111 wr_addr=21/13/5/28 cnt4=3/2/1/0 sw=0000 tw=279/1355/2154 ain=2651/3236/727/2354 bin=2048/1841/2289/2565 alu=2959/1022/3238/3220 rd_addr=33
+COMPUTE wr bank0 t=1805000 addr=29 data=3220 raw=000c94
+COMPUTE wr bank1 t=1805000 addr=21 data=3238 raw=000ca6
+COMPUTE wr bank2 t=1805000 addr=13 data=1022 raw=0003fe
+COMPUTE wr bank3 t=1805000 addr=5 data=2959 raw=000b8f
+TOPNTT step=38 t=1805000 wr_en=1111 wr_addr=29/21/13/5 cnt4=0/3/2/1 sw=0000 tw=403/2786/1409 ain=1687/2349/2857/726 bin=3220/3238/1022/2959 alu=639/2541/3084/1306 rd_addr=41
+COMPUTE wr bank0 t=1815000 addr=6 data=639 raw=00027f
+COMPUTE wr bank1 t=1815000 addr=29 data=1306 raw=00051a
+COMPUTE wr bank2 t=1815000 addr=21 data=3084 raw=000c0c
+COMPUTE wr bank3 t=1815000 addr=13 data=2541 raw=0009ed
+TOPNTT step=39 t=1815000 wr_en=1111 wr_addr=6/29/21/13 cnt4=1/0/3/2 sw=0000 tw=1143/1583/1173 ain=186/3135/1378/1511 bin=639/1306/3084/2541 alu=2824/1598/2123/1817 rd_addr=49
+COMPUTE wr bank0 t=1825000 addr=14 data=1598 raw=00063e
+COMPUTE wr bank1 t=1825000 addr=6 data=2824 raw=000b08
+COMPUTE wr bank2 t=1825000 addr=29 data=1817 raw=000719
+COMPUTE wr bank3 t=1825000 addr=21 data=2123 raw=00084b
+TOPNTT step=40 t=1825000 wr_en=1111 wr_addr=14/6/29/21 cnt4=2/1/0/3 sw=0000 tw=2804/69/48 ain=1616/163/1703/718 bin=1598/2824/1817/2123 alu=625/2814/2557/1705 rd_addr=57
+COMPUTE wr bank0 t=1835000 addr=22 data=2557 raw=0009fd
+COMPUTE wr bank1 t=1835000 addr=14 data=2814 raw=000afe
+COMPUTE wr bank2 t=1835000 addr=6 data=625 raw=000271
+COMPUTE wr bank3 t=1835000 addr=29 data=1705 raw=0006a9
+TOPNTT step=41 t=1835000 wr_en=1111 wr_addr=22/14/6/29 cnt4=3/2/1/0 sw=0000 tw=2443/2760/3050 ain=2063/2282/1544/295 bin=2557/2814/625/1705 alu=2138/2008/2804/187 rd_addr=34
+COMPUTE wr bank0 t=1845000 addr=30 data=187 raw=0000bb
+COMPUTE wr bank1 t=1845000 addr=22 data=2804 raw=000af4
+COMPUTE wr bank2 t=1845000 addr=14 data=2008 raw=0007d8
+COMPUTE wr bank3 t=1845000 addr=6 data=2138 raw=00085a
+TOPNTT step=42 t=1845000 wr_en=1111 wr_addr=30/22/14/6 cnt4=0/3/2/1 sw=0000 tw=1461/2240/2090 ain=1352/2745/837/1423 bin=187/2804/2008/2138 alu=3313/1030/62/2794 rd_addr=42
+COMPUTE wr bank0 t=1855000 addr=7 data=3313 raw=000cf1
+COMPUTE wr bank1 t=1855000 addr=30 data=2794 raw=000aea
+COMPUTE wr bank2 t=1855000 addr=22 data=62 raw=00003e
+COMPUTE wr bank3 t=1855000 addr=14 data=1030 raw=000406
+TOPNTT step=43 t=1855000 wr_en=1111 wr_addr=7/30/22/14 cnt4=1/0/3/2 sw=0000 tw=2789/3046/1584 ain=1055/1988/1893/2424 bin=3313/2794/62/1030 alu=1814/2822/3251/1445 rd_addr=50
+COMPUTE wr bank0 t=1865000 addr=15 data=2822 raw=000b06
+COMPUTE wr bank1 t=1865000 addr=7 data=1814 raw=000716
+COMPUTE wr bank2 t=1865000 addr=30 data=1445 raw=0005a5
+COMPUTE wr bank3 t=1865000 addr=22 data=3251 raw=000cb3
+TOPNTT step=44 t=1865000 wr_en=1111 wr_addr=15/7/30/22 cnt4=2/1/0/3 sw=0000 tw=1847/1996/780 ain=54/683/914/3241 bin=2822/1814/1445/3251 alu=520/1067/2331/2143 rd_addr=58
+COMPUTE wr bank0 t=1875000 addr=23 data=2331 raw=00091b
+COMPUTE wr bank1 t=1875000 addr=15 data=1067 raw=00042b
+COMPUTE wr bank2 t=1875000 addr=7 data=520 raw=000208
+COMPUTE wr bank3 t=1875000 addr=30 data=2143 raw=00085f
+TOPNTT step=45 t=1875000 wr_en=1111 wr_addr=23/15/7/30 cnt4=3/2/1/0 sw=0000 tw=1703/3273/1292 ain=1574/1496/242/1984 bin=2331/1067/520/2143 alu=2755/2541/320/1840 rd_addr=35
+COMPUTE wr bank0 t=1885000 addr=31 data=1840 raw=000730
+COMPUTE wr bank1 t=1885000 addr=23 data=320 raw=000140
+COMPUTE wr bank2 t=1885000 addr=15 data=2541 raw=0009ed
+COMPUTE wr bank3 t=1885000 addr=7 data=2755 raw=000ac3
+TOPNTT step=46 t=1885000 wr_en=1111 wr_addr=31/23/15/7 cnt4=0/3/2/1 sw=0000 tw=2090/1897/2437 ain=3306/2761/1066/2536 bin=1840/320/2541/2755 alu=2010/2917/1233/2902 rd_addr=43
+COMPUTE wr bank0 t=1895000 addr=32 data=2010 raw=0007da
+COMPUTE wr bank1 t=1895000 addr=31 data=2902 raw=000b56
+COMPUTE wr bank2 t=1895000 addr=23 data=1233 raw=0004d1
+COMPUTE wr bank3 t=1895000 addr=15 data=2917 raw=000b65
+TOPNTT step=47 t=1895000 wr_en=1111 wr_addr=32/31/23/15 cnt4=1/0/3/2 sw=0000 tw=2037/2642/2688 ain=3262/2710/2343/30 bin=2010/2902/1233/2917 alu=387/1852/3079/3254 rd_addr=51
+COMPUTE wr bank0 t=1905000 addr=40 data=1852 raw=00073c
+COMPUTE wr bank1 t=1905000 addr=32 data=387 raw=000183
+COMPUTE wr bank2 t=1905000 addr=31 data=3254 raw=000cb6
+COMPUTE wr bank3 t=1905000 addr=23 data=3079 raw=000c07
+TOPNTT step=48 t=1905000 wr_en=1111 wr_addr=40/32/31/23 cnt4=2/1/0/3 sw=0000 tw=375/2481/1021 ain=3015/1899/493/1824 bin=1852/387/3254/3079 alu=605/1699/1694/3241 rd_addr=59
+COMPUTE wr bank0 t=1915000 addr=48 data=1694 raw=00069e
+COMPUTE wr bank1 t=1915000 addr=40 data=1699 raw=0006a3
+COMPUTE wr bank2 t=1915000 addr=32 data=605 raw=00025d
+COMPUTE wr bank3 t=1915000 addr=31 data=3241 raw=000ca9
+TOPNTT step=49 t=1915000 wr_en=1111 wr_addr=48/40/32/31 cnt4=3/2/1/0 sw=0000 tw=1584/2699/2596 ain=1680/3241/526/2217 bin=1694/1699/605/3241 alu=2242/1356/3011/1536 rd_addr=36
+COMPUTE wr bank0 t=1925000 addr=56 data=1536 raw=000600
+COMPUTE wr bank1 t=1925000 addr=48 data=3011 raw=000bc3
+COMPUTE wr bank2 t=1925000 addr=40 data=1356 raw=00054c
+COMPUTE wr bank3 t=1925000 addr=32 data=2242 raw=0008c2
+TOPNTT step=50 t=1925000 wr_en=1111 wr_addr=56/48/40/32 cnt4=0/3/2/1 sw=0000 tw=2288/535/403 ain=765/805/2580/2149 bin=1536/3011/1356/2242 alu=2737/2737/2107/994 rd_addr=44
+COMPUTE wr bank0 t=1935000 addr=33 data=2737 raw=000ab1
+COMPUTE wr bank1 t=1935000 addr=56 data=994 raw=0003e2
+COMPUTE wr bank2 t=1935000 addr=48 data=2107 raw=00083b
+COMPUTE wr bank3 t=1935000 addr=40 data=2737 raw=000ab1
+TOPNTT step=51 t=1935000 wr_en=1111 wr_addr=33/56/48/40 cnt4=1/0/3/2 sw=0000 tw=583/1426/2443 ain=2842/1345/3280/2266 bin=2737/994/2107/2737 alu=3217/520/3232/2858 rd_addr=52
+COMPUTE wr bank0 t=1945000 addr=41 data=520 raw=000208
+COMPUTE wr bank1 t=1945000 addr=33 data=3217 raw=000c91
+COMPUTE wr bank2 t=1945000 addr=56 data=2858 raw=000b2a
+COMPUTE wr bank3 t=1945000 addr=48 data=3232 raw=000ca0
+TOPNTT step=52 t=1945000 wr_en=1111 wr_addr=41/33/56/48 cnt4=2/1/0/3 sw=0000 tw=1637/447/2237 ain=460/1392/1164/415 bin=520/3217/2858/3232 alu=1050/1838/1632/398 rd_addr=60
+TAIL ctrl t=1945000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=60 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=1955000 addr=49 data=1632 raw=000660
+COMPUTE wr bank1 t=1955000 addr=41 data=1838 raw=00072e
+COMPUTE wr bank2 t=1955000 addr=33 data=1050 raw=00041a
+COMPUTE wr bank3 t=1955000 addr=56 data=398 raw=00018e
+TOPNTT step=53 t=1955000 wr_en=1111 wr_addr=49/41/33/56 cnt4=3/2/1/0 sw=0000 tw=17/1235/2186 ain=164/1759/2042/1679 bin=1632/1838/1050/398 alu=1546/1064/459/2744 rd_addr=37
+COMPUTE wr bank0 t=1965000 addr=57 data=2744 raw=000ab8
+COMPUTE wr bank1 t=1965000 addr=49 data=459 raw=0001cb
+COMPUTE wr bank2 t=1965000 addr=41 data=1064 raw=000428
+COMPUTE wr bank3 t=1965000 addr=33 data=1546 raw=00060a
+TOPNTT step=54 t=1965000 wr_en=1111 wr_addr=57/49/41/33 cnt4=0/3/2/1 sw=0000 tw=1874/193/583 ain=827/2765/1662/2564 bin=2744/459/1064/1546 alu=757/591/1078/2409 rd_addr=45
+COMPUTE wr bank0 t=1975000 addr=34 data=757 raw=0002f5
+COMPUTE wr bank1 t=1975000 addr=57 data=2409 raw=000969
+COMPUTE wr bank2 t=1975000 addr=49 data=1078 raw=000436
+COMPUTE wr bank3 t=1975000 addr=41 data=591 raw=00024f
+TOPNTT step=55 t=1975000 wr_en=1111 wr_addr=34/57/49/41 cnt4=1/0/3/2 sw=0000 tw=2110/1062/2229 ain=1083/1842/772/873 bin=757/2409/1078/591 alu=1840/1179/2965/1092 rd_addr=53
+COMPUTE wr bank0 t=1985000 addr=42 data=1179 raw=00049b
+COMPUTE wr bank1 t=1985000 addr=34 data=1840 raw=000730
+COMPUTE wr bank2 t=1985000 addr=57 data=1092 raw=000444
+COMPUTE wr bank3 t=1985000 addr=49 data=2965 raw=000b95
+TOPNTT step=56 t=1985000 wr_en=1111 wr_addr=42/34/57/49 cnt4=2/1/0/3 sw=0000 tw=1722/2532/568 ain=2404/2513/1937/3097 bin=1179/1840/1092/2965 alu=1223/3111/1601/2010 rd_addr=61
+TAIL ctrl t=1985000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=61 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=1995000 addr=50 data=1601 raw=000641
+COMPUTE wr bank1 t=1995000 addr=42 data=3111 raw=000c27
+COMPUTE wr bank2 t=1995000 addr=34 data=1223 raw=0004c7
+COMPUTE wr bank3 t=1995000 addr=57 data=2010 raw=0007da
+TOPNTT step=57 t=1995000 wr_en=1111 wr_addr=50/42/34/57 cnt4=3/2/1/0 sw=0000 tw=1175/1410/1692 ain=393/831/1936/1182 bin=1601/3111/1223/2010 alu=1324/3159/1053/2023 rd_addr=38
+COMPUTE wr bank0 t=2005000 addr=58 data=2023 raw=0007e7
+COMPUTE wr bank1 t=2005000 addr=50 data=1053 raw=00041d
+COMPUTE wr bank2 t=2005000 addr=42 data=3159 raw=000c57
+COMPUTE wr bank3 t=2005000 addr=34 data=1324 raw=00052c
+TOPNTT step=58 t=2005000 wr_en=1111 wr_addr=58/50/42/34 cnt4=0/3/2/1 sw=0000 tw=2437/1339/2099 ain=943/3278/3085/497 bin=2023/1053/3159/1324 alu=1585/156/1766/2324 rd_addr=46
+COMPUTE wr bank0 t=2015000 addr=35 data=1585 raw=000631
+COMPUTE wr bank1 t=2015000 addr=58 data=2324 raw=000914
+COMPUTE wr bank2 t=2015000 addr=50 data=1766 raw=0006e6
+COMPUTE wr bank3 t=2015000 addr=42 data=156 raw=00009c
+TOPNTT step=59 t=2015000 wr_en=1111 wr_addr=35/58/50/42 cnt4=1/0/3/2 sw=0000 tw=733/296/2572 ain=1476/1819/3142/1510 bin=1585/2324/1766/156 alu=1254/2459/2317/373 rd_addr=54
+COMPUTE wr bank0 t=2025000 addr=43 data=2459 raw=00099b
+COMPUTE wr bank1 t=2025000 addr=35 data=1254 raw=0004e6
+COMPUTE wr bank2 t=2025000 addr=58 data=373 raw=000175
+COMPUTE wr bank3 t=2025000 addr=50 data=2317 raw=00090d
+TOPNTT step=60 t=2025000 wr_en=1111 wr_addr=43/35/58/50 cnt4=2/1/0/3 sw=0000 tw=939/1853/863 ain=3246/645/2512/2192 bin=2459/1254/373/2317 alu=2640/1099/4/1149 rd_addr=62
+TAIL ctrl t=2025000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=62 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=2035000 addr=51 data=4 raw=000004
+COMPUTE wr bank1 t=2035000 addr=43 data=1099 raw=00044b
+COMPUTE wr bank2 t=2035000 addr=35 data=2640 raw=000a50
+COMPUTE wr bank3 t=2035000 addr=58 data=1149 raw=00047d
+TOPNTT step=61 t=2035000 wr_en=1111 wr_addr=51/43/35/58 cnt4=3/2/1/0 sw=0000 tw=2688/882/2266 ain=2247/1972/544/1573 bin=4/1099/2640/1149 alu=1916/1344/944/878 rd_addr=39
+COMPUTE wr bank0 t=2045000 addr=59 data=878 raw=00036e
+COMPUTE wr bank1 t=2045000 addr=51 data=944 raw=0003b0
+COMPUTE wr bank2 t=2045000 addr=43 data=1344 raw=000540
+COMPUTE wr bank3 t=2045000 addr=35 data=1916 raw=00077c
+TOPNTT step=62 t=2045000 wr_en=1111 wr_addr=59/51/43/35 cnt4=0/3/2/1 sw=0000 tw=2773/2580/1847 ain=2674/2652/2615/1000 bin=878/944/1344/1916 alu=2407/3169/48/789 rd_addr=47
+COMPUTE wr bank0 t=2055000 addr=36 data=2407 raw=000967
+COMPUTE wr bank1 t=2055000 addr=59 data=789 raw=000315
+COMPUTE wr bank2 t=2055000 addr=51 data=48 raw=000030
+COMPUTE wr bank3 t=2055000 addr=43 data=3169 raw=000c61
+TOPNTT step=63 t=2055000 wr_en=1111 wr_addr=36/59/51/43 cnt4=1/0/3/2 sw=0000 tw=2099/1/1540 ain=2695/1046/2057/3293 bin=2407/789/48/3169 alu=1601/1158/1093/2081 rd_addr=55
+COMPUTE wr bank0 t=2065000 addr=44 data=1158 raw=000486
+COMPUTE wr bank1 t=2065000 addr=36 data=1601 raw=000641
+COMPUTE wr bank2 t=2065000 addr=59 data=2081 raw=000821
+COMPUTE wr bank3 t=2065000 addr=51 data=1093 raw=000445
+TOPNTT step=64 t=2065000 wr_en=1111 wr_addr=44/36/59/51 cnt4=2/1/0/3 sw=0000 tw=1063/40/1868 ain=2493/3023/3299/636 bin=1158/1601/2081/1093 alu=1690/2901/3238/2346 rd_addr=63
+TAIL ctrl t=2065000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=63 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=2075000 addr=52 data=3238 raw=000ca6
+COMPUTE wr bank1 t=2075000 addr=44 data=2901 raw=000b55
+COMPUTE wr bank2 t=2075000 addr=36 data=1690 raw=00069a
+COMPUTE wr bank3 t=2075000 addr=59 data=2346 raw=00092a
+TOPNTT step=65 t=2075000 wr_en=1111 wr_addr=52/44/36/59 cnt4=3/2/1/0 sw=0000 tw=735/1600/1626 ain=744/1766/287/1889 bin=3238/2901/1690/2346 alu=1411/1849/872/1989 rd_addr=0
+TAIL ctrl t=2075000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=2085000 addr=60 data=1989 raw=0007c5
+COMPUTE wr bank1 t=2085000 addr=52 data=872 raw=000368
+COMPUTE wr bank2 t=2085000 addr=44 data=1849 raw=000739
+COMPUTE wr bank3 t=2085000 addr=36 data=1411 raw=000583
+TOPNTT step=66 t=2085000 wr_en=1111 wr_addr=60/52/44/36 cnt4=0/3/2/1 sw=0000 tw=3281/2393/1722 ain=2089/3060/1894/330 bin=1989/872/1849/1411 alu=290/541/2008/2172 rd_addr=2
+COMPUTE wr bank0 t=2095000 addr=37 data=290 raw=000122
+COMPUTE wr bank1 t=2095000 addr=60 data=2172 raw=00087c
+COMPUTE wr bank2 t=2095000 addr=52 data=2008 raw=0007d8
+COMPUTE wr bank3 t=2095000 addr=44 data=541 raw=00021d
+TOPNTT step=67 t=2095000 wr_en=1111 wr_addr=37/60/52/44 cnt4=1/0/3/2 sw=0000 tw=756/2508/394 ain=546/2869/255/1908 bin=290/2172/2008/541 alu=2807/1462/3000/2167 rd_addr=4
+COMPUTE wr bank0 t=2105000 addr=45 data=1462 raw=0005b6
+COMPUTE wr bank1 t=2105000 addr=37 data=2807 raw=000af7
+COMPUTE wr bank2 t=2105000 addr=60 data=2167 raw=000877
+COMPUTE wr bank3 t=2105000 addr=52 data=3000 raw=000bb8
+TOPNTT step=68 t=2105000 wr_en=1111 wr_addr=45/37/60/52 cnt4=2/1/0/3 sw=0000 tw=1409/450/1455 ain=1367/951/3275/1846 bin=1462/2807/2167/3000 alu=3320/875/2634/2130 rd_addr=6
+COMPUTE wr bank0 t=2115000 addr=53 data=2634 raw=000a4a
+COMPUTE wr bank1 t=2115000 addr=45 data=875 raw=00036b
+COMPUTE wr bank2 t=2115000 addr=37 data=3320 raw=000cf8
+COMPUTE wr bank3 t=2115000 addr=60 data=2130 raw=000852
+TOPNTT step=69 t=2115000 wr_en=1111 wr_addr=53/45/37/60 cnt4=3/2/1/0 sw=0000 tw=279/1355/2154 ain=639/2824/625/2138 bin=2634/875/3320/2130 alu=2750/2053/2272/477 rd_addr=8
+COMPUTE wr bank0 t=2125000 addr=61 data=477 raw=0001dd
+COMPUTE wr bank1 t=2125000 addr=53 data=2272 raw=0008e0
+COMPUTE wr bank2 t=2125000 addr=45 data=2053 raw=000805
+COMPUTE wr bank3 t=2125000 addr=37 data=2750 raw=000abe
+TOPNTT step=70 t=2125000 wr_en=1111 wr_addr=61/53/45/37 cnt4=0/3/2/1 sw=0000 tw=403/2786/1409 ain=1931/1043/2645/825 bin=477/2272/2053/2750 alu=2783/2332/786/340 rd_addr=10
+COMPUTE wr bank0 t=2135000 addr=38 data=2783 raw=000adf
+COMPUTE wr bank1 t=2135000 addr=61 data=340 raw=000154
+COMPUTE wr bank2 t=2135000 addr=53 data=786 raw=000312
+COMPUTE wr bank3 t=2135000 addr=45 data=2332 raw=00091c
+TOPNTT step=71 t=2135000 wr_en=1111 wr_addr=38/61/53/45 cnt4=1/0/3/2 sw=0000 tw=1143/1583/1173 ain=968/811/2191/740 bin=2783/340/786/2332 alu=2819/413/1914/2848 rd_addr=12
+COMPUTE wr bank0 t=2145000 addr=46 data=413 raw=00019d
+COMPUTE wr bank1 t=2145000 addr=38 data=2819 raw=000b03
+COMPUTE wr bank2 t=2145000 addr=61 data=2848 raw=000b20
+COMPUTE wr bank3 t=2145000 addr=53 data=1914 raw=00077a
+TOPNTT step=72 t=2145000 wr_en=1111 wr_addr=46/38/61/53 cnt4=2/1/0/3 sw=0000 tw=2804/69/48 ain=118/2251/105/976 bin=413/2819/2848/1914 alu=2981/2809/1372/1496 rd_addr=14
+COMPUTE wr bank0 t=2155000 addr=54 data=1372 raw=00055c
+COMPUTE wr bank1 t=2155000 addr=46 data=2809 raw=000af9
+COMPUTE wr bank2 t=2155000 addr=38 data=2981 raw=000ba5
+COMPUTE wr bank3 t=2155000 addr=61 data=1496 raw=0005d8
+TOPNTT step=73 t=2155000 wr_en=1111 wr_addr=54/46/38/61 cnt4=3/2/1/0 sw=0000 tw=2443/2760/3050 ain=1598/2814/2008/1030 bin=1372/2809/2981/1496 alu=1584/1035/2799/2331 rd_addr=16
+COMPUTE wr bank0 t=2165000 addr=62 data=2331 raw=00091b
+COMPUTE wr bank1 t=2165000 addr=54 data=2799 raw=000aef
+COMPUTE wr bank2 t=2165000 addr=46 data=1035 raw=00040b
+COMPUTE wr bank3 t=2165000 addr=38 data=1584 raw=000630
+TOPNTT step=74 t=2165000 wr_en=1111 wr_addr=62/54/46/38 cnt4=0/3/2/1 sw=0000 tw=2277/1481/2513 ain=1773/2355/67/1320 bin=2331/2799/1035/1584 alu=1403/476/2418/2789 rd_addr=18
+COMPUTE wr bank0 t=2175000 addr=39 data=1403 raw=00057b
+COMPUTE wr bank1 t=2175000 addr=62 data=2789 raw=000ae5
+COMPUTE wr bank2 t=2175000 addr=54 data=2418 raw=000972
+COMPUTE wr bank3 t=2175000 addr=46 data=476 raw=0001dc
+TOPNTT step=75 t=2175000 wr_en=1111 wr_addr=39/62/54/46 cnt4=1/0/3/2 sw=0000 tw=3253/2647/1414 ain=1390/2082/798/2901 bin=1403/2789/2418/476 alu=3105/912/2697/472 rd_addr=20
+COMPUTE wr bank0 t=2185000 addr=47 data=912 raw=000390
+COMPUTE wr bank1 t=2185000 addr=39 data=3105 raw=000c21
+COMPUTE wr bank2 t=2185000 addr=62 data=472 raw=0001d8
+COMPUTE wr bank3 t=2185000 addr=54 data=2697 raw=000a89
+TOPNTT step=76 t=2185000 wr_en=1111 wr_addr=47/39/62/54 cnt4=2/1/0/3 sw=0000 tw=1197/2681/1352 ain=2198/222/264/106 bin=912/3105/472/2697 alu=3195/2358/421/1589 rd_addr=22
+COMPUTE wr bank0 t=2195000 addr=55 data=421 raw=0001a5
+COMPUTE wr bank1 t=2195000 addr=47 data=2358 raw=000936
+COMPUTE wr bank2 t=2195000 addr=39 data=3195 raw=000c7b
+COMPUTE wr bank3 t=2195000 addr=62 data=1589 raw=000635
+TOPNTT step=77 t=2195000 wr_en=1111 wr_addr=55/47/39/62 cnt4=3/2/1/0 sw=0000 tw=289/712/464 ain=2557/2804/62/3251 bin=421/2358/3195/1589 alu=2836/1887/1611/3259 rd_addr=24
+COMPUTE wr bank0 t=2205000 addr=63 data=3259 raw=000cbb
+COMPUTE wr bank1 t=2205000 addr=55 data=1611 raw=00064b
+COMPUTE wr bank2 t=2205000 addr=47 data=1887 raw=00075f
+COMPUTE wr bank3 t=2205000 addr=39 data=2836 raw=000b14
+TOPNTT step=78 t=2205000 wr_en=1111 wr_addr=63/55/47/39 cnt4=0/3/2/1 sw=0000 tw=2277/1481/2513 ain=1615/338/818/1815 bin=3259/1611/1887/2836 alu=1011/2998/579/864 rd_addr=26
+COMPUTE wr bank0 t=2215000 addr=0 data=1011 raw=0003f3
+COMPUTE wr bank1 t=2215000 addr=63 data=864 raw=000360
+COMPUTE wr bank2 t=2215000 addr=55 data=579 raw=000243
+COMPUTE wr bank3 t=2215000 addr=47 data=2998 raw=000bb6
+TOPNTT step=79 t=2215000 wr_en=1111 wr_addr=0/63/55/47 cnt4=1/0/3/2 sw=0000 tw=3253/2647/1414 ain=1812/24/2734/1733 bin=1011/864/579/2998 alu=3059/82/3160/2600 rd_addr=28
+COMPUTE wr bank0 t=2225000 addr=2 data=82 raw=000052
+COMPUTE wr bank1 t=2225000 addr=0 data=3059 raw=000bf3
+COMPUTE wr bank2 t=2225000 addr=63 data=2600 raw=000a28
+COMPUTE wr bank3 t=2225000 addr=55 data=3160 raw=000c58
+TOPNTT step=80 t=2225000 wr_en=1111 wr_addr=2/0/63/55 cnt4=2/1/0/3 sw=0000 tw=1197/2681/1352 ain=949/1522/423/2565 bin=82/3059/2600/3160 alu=2692/2191/2482/3322 rd_addr=30
+COMPUTE wr bank0 t=2235000 addr=4 data=2482 raw=0009b2
+COMPUTE wr bank1 t=2235000 addr=2 data=2191 raw=00088f
+COMPUTE wr bank2 t=2235000 addr=0 data=2692 raw=000a84
+COMPUTE wr bank3 t=2235000 addr=63 data=3322 raw=000cfa
+TOPNTT step=81 t=2235000 wr_en=1111 wr_addr=4/2/0/63 cnt4=3/2/1/0 sw=0000 tw=289/712/464 ain=187/2794/1445/2143 bin=2482/2191/2692/3322 alu=3221/2032/1323/1553 rd_addr=1
+COMPUTE wr bank0 t=2245000 addr=6 data=1553 raw=000611
+COMPUTE wr bank1 t=2245000 addr=4 data=1323 raw=00052b
+COMPUTE wr bank2 t=2245000 addr=2 data=2032 raw=0007f0
+COMPUTE wr bank3 t=2245000 addr=0 data=3221 raw=000c95
+TOPNTT step=82 t=2245000 wr_en=1111 wr_addr=6/4/2/0 cnt4=0/3/2/1 sw=0000 tw=2277/1481/2513 ain=2181/2242/1043/359 bin=1553/1323/2032/3221 alu=1611/1116/1372/455 rd_addr=3
+COMPUTE wr bank0 t=2255000 addr=8 data=1611 raw=00064b
+COMPUTE wr bank1 t=2255000 addr=6 data=455 raw=0001c7
+COMPUTE wr bank2 t=2255000 addr=4 data=1372 raw=00055c
+COMPUTE wr bank3 t=2255000 addr=2 data=1116 raw=00045c
+TOPNTT step=83 t=2255000 wr_en=1111 wr_addr=8/6/4/2 cnt4=1/0/3/2 sw=0000 tw=3253/2647/1414 ain=1148/2996/3288/2954 bin=1611/455/1372/1116 alu=2842/682/2340/712 rd_addr=5
+COMPUTE wr bank0 t=2265000 addr=10 data=682 raw=0002aa
+COMPUTE wr bank1 t=2265000 addr=8 data=2842 raw=000b1a
+COMPUTE wr bank2 t=2265000 addr=6 data=712 raw=0002c8
+COMPUTE wr bank3 t=2265000 addr=4 data=2340 raw=000924
+TOPNTT step=84 t=2265000 wr_en=1111 wr_addr=10/8/6/4 cnt4=2/1/0/3 sw=0000 tw=1197/2681/1352 ain=3033/444/2289/2959 bin=682/2842/712/2340 alu=2527/1974/3082/235 rd_addr=7
+COMPUTE wr bank0 t=2275000 addr=12 data=3082 raw=000c0a
+COMPUTE wr bank1 t=2275000 addr=10 data=1974 raw=0007b6
+COMPUTE wr bank2 t=2275000 addr=8 data=2527 raw=0009df
+COMPUTE wr bank3 t=2275000 addr=6 data=235 raw=0000eb
+TOPNTT step=85 t=2275000 wr_en=1111 wr_addr=12/10/8/6 cnt4=3/2/1/0 sw=0000 tw=289/712/464 ain=3313/1814/520/2755 bin=3082/1974/2527/235 alu=198/1867/1106/2153 rd_addr=9
+COMPUTE wr bank0 t=2285000 addr=14 data=2153 raw=000869
+COMPUTE wr bank1 t=2285000 addr=12 data=1106 raw=000452
+COMPUTE wr bank2 t=2285000 addr=10 data=1867 raw=00074b
+COMPUTE wr bank3 t=2285000 addr=8 data=198 raw=0000c6
+TOPNTT step=86 t=2285000 wr_en=1111 wr_addr=14/12/10/8 cnt4=0/3/2/1 sw=0000 tw=2277/1481/2513 ain=3293/863/1057/2733 bin=2153/1106/1867/198 alu=2211/1422/1207/238 rd_addr=11
+COMPUTE wr bank0 t=2295000 addr=16 data=2211 raw=0008a3
+COMPUTE wr bank1 t=2295000 addr=14 data=238 raw=0000ee
+COMPUTE wr bank2 t=2295000 addr=12 data=1207 raw=0004b7
+COMPUTE wr bank3 t=2295000 addr=10 data=1422 raw=00058e
+TOPNTT step=87 t=2295000 wr_en=1111 wr_addr=16/14/12/10 cnt4=1/0/3/2 sw=0000 tw=3253/2647/1414 ain=2022/2841/1992/878 bin=2211/238/1207/1422 alu=2625/1282/2646/547 rd_addr=13
+COMPUTE wr bank0 t=2305000 addr=18 data=1282 raw=000502
+COMPUTE wr bank1 t=2305000 addr=16 data=2625 raw=000a41
+COMPUTE wr bank2 t=2305000 addr=14 data=547 raw=000223
+COMPUTE wr bank3 t=2305000 addr=12 data=2646 raw=000a56
+TOPNTT step=88 t=2305000 wr_en=1111 wr_addr=18/16/14/12 cnt4=2/1/0/3 sw=0000 tw=1197/2681/1352 ain=876/1841/1022/2541 bin=1282/2625/547/2646 alu=2362/1757/353/541 rd_addr=15
+COMPUTE wr bank0 t=2315000 addr=20 data=353 raw=000161
+COMPUTE wr bank1 t=2315000 addr=18 data=1757 raw=0006dd
+COMPUTE wr bank2 t=2315000 addr=16 data=2362 raw=00093a
+COMPUTE wr bank3 t=2315000 addr=14 data=541 raw=00021d
+TOPNTT step=89 t=2315000 wr_en=1111 wr_addr=20/18/16/14 cnt4=3/2/1/0 sw=0000 tw=289/712/464 ain=2822/1067/2541/2917 bin=353/1757/2362/541 alu=504/1702/889/2753 rd_addr=17
+COMPUTE wr bank0 t=2325000 addr=22 data=2753 raw=000ac1
+COMPUTE wr bank1 t=2325000 addr=20 data=889 raw=000379
+COMPUTE wr bank2 t=2325000 addr=18 data=1702 raw=0006a6
+COMPUTE wr bank3 t=2325000 addr=16 data=504 raw=0001f8
+TOPNTT step=90 t=2325000 wr_en=1111 wr_addr=22/20/18/16 cnt4=0/3/2/1 sw=0000 tw=2513/2474/1197 ain=1076/2813/1071/1778 bin=2753/889/1702/504 alu=2811/1728/1042/21 rd_addr=19
+COMPUTE wr bank0 t=2335000 addr=24 data=2811 raw=000afb
+COMPUTE wr bank1 t=2335000 addr=22 data=21 raw=000015
+COMPUTE wr bank2 t=2335000 addr=20 data=1042 raw=000412
+COMPUTE wr bank3 t=2335000 addr=18 data=1728 raw=0006c0
+TOPNTT step=91 t=2335000 wr_en=1111 wr_addr=24/22/20/18 cnt4=1/0/3/2 sw=0000 tw=2865/2419/1573 ain=2896/2686/696/2131 bin=2811/21/1042/1728 alu=2408/1882/2952/382 rd_addr=21
+COMPUTE wr bank0 t=2345000 addr=26 data=1882 raw=00075a
+COMPUTE wr bank1 t=2345000 addr=24 data=2408 raw=000968
+COMPUTE wr bank2 t=2345000 addr=22 data=382 raw=00017e
+COMPUTE wr bank3 t=2345000 addr=20 data=2952 raw=000b88
+TOPNTT step=92 t=2345000 wr_en=1111 wr_addr=26/24/22/20 cnt4=2/1/0/3 sw=0000 tw=650/219/1052 ain=2048/3238/3084/2123 bin=1882/2408/382/2952 alu=2197/1540/953/847 rd_addr=23
+COMPUTE wr bank0 t=2355000 addr=28 data=953 raw=0003b9
+COMPUTE wr bank1 t=2355000 addr=26 data=1540 raw=000604
+COMPUTE wr bank2 t=2355000 addr=24 data=2197 raw=000895
+COMPUTE wr bank3 t=2355000 addr=22 data=847 raw=00034f
+TOPNTT step=93 t=2355000 wr_en=1111 wr_addr=28/26/24/22 cnt4=3/2/1/0 sw=0000 tw=1414/2102/3040 ain=2331/320/1233/3079 bin=953/1540/2197/847 alu=810/1537/672/24 rd_addr=25
+COMPUTE wr bank0 t=2365000 addr=30 data=24 raw=000018
+COMPUTE wr bank1 t=2365000 addr=28 data=672 raw=0002a0
+COMPUTE wr bank2 t=2365000 addr=26 data=1537 raw=000601
+COMPUTE wr bank3 t=2365000 addr=24 data=810 raw=00032a
+TOPNTT step=94 t=2365000 wr_en=1111 wr_addr=30/28/26/24 cnt4=0/3/2/1 sw=0000 tw=2513/2474/1197 ain=2188/1434/1085/823 bin=24/672/1537/810 alu=624/2034/877/3133 rd_addr=27
+COMPUTE wr bank0 t=2375000 addr=1 data=624 raw=000270
+COMPUTE wr bank1 t=2375000 addr=30 data=3133 raw=000c3d
+COMPUTE wr bank2 t=2375000 addr=28 data=877 raw=00036d
+COMPUTE wr bank3 t=2375000 addr=26 data=2034 raw=0007f2
+TOPNTT step=95 t=2375000 wr_en=1111 wr_addr=1/30/28/26 cnt4=1/0/3/2 sw=0000 tw=2865/2419/1573 ain=441/2531/2729/55 bin=624/3133/877/2034 alu=932/2745/3258/217 rd_addr=29
+COMPUTE wr bank0 t=2385000 addr=3 data=2745 raw=000ab9
+COMPUTE wr bank1 t=2385000 addr=1 data=932 raw=0003a4
+COMPUTE wr bank2 t=2385000 addr=30 data=217 raw=0000d9
+COMPUTE wr bank3 t=2385000 addr=28 data=3258 raw=000cba
+TOPNTT step=96 t=2385000 wr_en=1111 wr_addr=3/1/30/28 cnt4=2/1/0/3 sw=0000 tw=650/219/1052 ain=3220/1306/1817/1705 bin=2745/932/217/3258 alu=1349/1608/1537/1153 rd_addr=31
+COMPUTE wr bank0 t=2395000 addr=5 data=1537 raw=000601
+COMPUTE wr bank1 t=2395000 addr=3 data=1608 raw=000648
+COMPUTE wr bank2 t=2395000 addr=1 data=1349 raw=000545
+COMPUTE wr bank3 t=2395000 addr=30 data=1153 raw=000481
+TOPNTT step=97 t=2395000 wr_en=1111 wr_addr=5/3/1/30 cnt4=3/2/1/0 sw=0000 tw=1414/2102/3040 ain=1840/2902/3254/3241 bin=1537/1608/1349/1153 alu=436/2233/2284/329 rd_addr=32
+COMPUTE wr bank0 t=2405000 addr=7 data=329 raw=000149
+COMPUTE wr bank1 t=2405000 addr=5 data=2284 raw=0008ec
+COMPUTE wr bank2 t=2405000 addr=3 data=2233 raw=0008b9
+COMPUTE wr bank3 t=2405000 addr=1 data=436 raw=0001b4
+TOPNTT step=98 t=2405000 wr_en=1111 wr_addr=7/5/3/1 cnt4=0/3/2/1 sw=0000 tw=2513/2474/1197 ain=2010/387/605/2242 bin=329/2284/2233/436 alu=322/1381/3117/2960 rd_addr=34
+COMPUTE wr bank0 t=2415000 addr=9 data=322 raw=000142
+COMPUTE wr bank1 t=2415000 addr=7 data=2960 raw=000b90
+COMPUTE wr bank2 t=2415000 addr=5 data=3117 raw=000c2d
+COMPUTE wr bank3 t=2415000 addr=3 data=1381 raw=000565
+TOPNTT step=99 t=2415000 wr_en=1111 wr_addr=9/7/5/3 cnt4=1/0/3/2 sw=0000 tw=2865/2419/1573 ain=757/1840/1223/1324 bin=322/2960/3117/1381 alu=1101/2443/2326/672 rd_addr=36
+COMPUTE wr bank0 t=2425000 addr=11 data=2443 raw=00098b
+COMPUTE wr bank1 t=2425000 addr=9 data=1101 raw=00044d
+COMPUTE wr bank2 t=2425000 addr=7 data=672 raw=0002a0
+COMPUTE wr bank3 t=2425000 addr=5 data=2326 raw=000916
+TOPNTT step=100 t=2425000 wr_en=1111 wr_addr=11/9/7/5 cnt4=2/1/0/3 sw=0000 tw=650/219/1052 ain=2407/1601/1690/1411 bin=2443/1101/672/2326 alu=1570/1777/1235/3271 rd_addr=38
+COMPUTE wr bank0 t=2435000 addr=13 data=1235 raw=0004d3
+COMPUTE wr bank1 t=2435000 addr=11 data=1777 raw=0006f1
+COMPUTE wr bank2 t=2435000 addr=9 data=1570 raw=000622
+COMPUTE wr bank3 t=2435000 addr=7 data=3271 raw=000cc7
+TOPNTT step=101 t=2435000 wr_en=1111 wr_addr=13/11/9/7 cnt4=3/2/1/0 sw=0000 tw=1414/2102/3040 ain=2783/2819/2981/1584 bin=1235/1777/1570/3271 alu=3169/2454/2453/27 rd_addr=40
+COMPUTE wr bank0 t=2445000 addr=15 data=27 raw=00001b
+COMPUTE wr bank1 t=2445000 addr=13 data=2453 raw=000995
+COMPUTE wr bank2 t=2445000 addr=11 data=2454 raw=000996
+COMPUTE wr bank3 t=2445000 addr=9 data=3169 raw=000c61
+TOPNTT step=102 t=2445000 wr_en=1111 wr_addr=15/13/11/9 cnt4=0/3/2/1 sw=0000 tw=2513/2474/1197 ain=1852/1699/1356/2737 bin=27/2453/2454/3169 alu=20/785/9/3129 rd_addr=42
+COMPUTE wr bank0 t=2455000 addr=17 data=20 raw=000014
+COMPUTE wr bank1 t=2455000 addr=15 data=3129 raw=000c39
+COMPUTE wr bank2 t=2455000 addr=13 data=9 raw=000009
+COMPUTE wr bank3 t=2455000 addr=11 data=785 raw=000311
+TOPNTT step=103 t=2455000 wr_en=1111 wr_addr=17/15/13/11 cnt4=1/0/3/2 sw=0000 tw=2865/2419/1573 ain=1179/3111/3159/156 bin=20/3129/9/785 alu=1270/2141/1730/893 rd_addr=44
+COMPUTE wr bank0 t=2465000 addr=19 data=2141 raw=00085d
+COMPUTE wr bank1 t=2465000 addr=17 data=1270 raw=0004f6
+COMPUTE wr bank2 t=2465000 addr=15 data=893 raw=00037d
+COMPUTE wr bank3 t=2465000 addr=13 data=1730 raw=0006c2
+TOPNTT step=104 t=2465000 wr_en=1111 wr_addr=19/17/15/13 cnt4=2/1/0/3 sw=0000 tw=650/219/1052 ain=1158/2901/1849/541 bin=2141/1270/893/1730 alu=1791/1946/933/2675 rd_addr=46
+COMPUTE wr bank0 t=2475000 addr=21 data=933 raw=0003a5
+COMPUTE wr bank1 t=2475000 addr=19 data=1946 raw=00079a
+COMPUTE wr bank2 t=2475000 addr=17 data=1791 raw=0006ff
+COMPUTE wr bank3 t=2475000 addr=15 data=2675 raw=000a73
+TOPNTT step=105 t=2475000 wr_en=1111 wr_addr=21/19/17/15 cnt4=3/2/1/0 sw=0000 tw=1414/2102/3040 ain=413/2809/1035/476 bin=933/1946/1791/2675 alu=2573/2675/2622/3054 rd_addr=48
+COMPUTE wr bank0 t=2485000 addr=23 data=3054 raw=000bee
+COMPUTE wr bank1 t=2485000 addr=21 data=2622 raw=000a3e
+COMPUTE wr bank2 t=2485000 addr=19 data=2675 raw=000a73
+COMPUTE wr bank3 t=2485000 addr=17 data=2573 raw=000a0d
+TOPNTT step=106 t=2485000 wr_en=1111 wr_addr=23/21/19/17 cnt4=0/3/2/1 sw=0000 tw=2277/1481/2513 ain=1694/3011/2107/3232 bin=3054/2622/2675/2573 alu=3047/189/230/3298 rd_addr=50
+COMPUTE wr bank0 t=2495000 addr=25 data=3047 raw=000be7
+COMPUTE wr bank1 t=2495000 addr=23 data=3298 raw=000ce2
+COMPUTE wr bank2 t=2495000 addr=21 data=230 raw=0000e6
+COMPUTE wr bank3 t=2495000 addr=19 data=189 raw=0000bd
+TOPNTT step=107 t=2495000 wr_en=1111 wr_addr=25/23/21/19 cnt4=1/0/3/2 sw=0000 tw=3253/2647/1414 ain=1601/1053/1766/2317 bin=3047/3298/230/189 alu=1439/1839/1134/1114 rd_addr=52
+COMPUTE wr bank0 t=2505000 addr=27 data=1839 raw=00072f
+COMPUTE wr bank1 t=2505000 addr=25 data=1439 raw=00059f
+COMPUTE wr bank2 t=2505000 addr=23 data=1114 raw=00045a
+COMPUTE wr bank3 t=2505000 addr=21 data=1134 raw=00046e
+TOPNTT step=108 t=2505000 wr_en=1111 wr_addr=27/25/23/21 cnt4=2/1/0/3 sw=0000 tw=1197/2681/1352 ain=3238/872/2008/3000 bin=1839/1439/1114/1134 alu=2012/2115/631/2079 rd_addr=54
+COMPUTE wr bank0 t=2515000 addr=29 data=631 raw=000277
+COMPUTE wr bank1 t=2515000 addr=27 data=2115 raw=000843
+COMPUTE wr bank2 t=2515000 addr=25 data=2012 raw=0007dc
+COMPUTE wr bank3 t=2515000 addr=23 data=2079 raw=00081f
+TOPNTT step=109 t=2515000 wr_en=1111 wr_addr=29/27/25/23 cnt4=3/2/1/0 sw=0000 tw=289/712/464 ain=1372/2799/2418/2697 bin=631/2115/2012/2079 alu=1977/2896/2791/2752 rd_addr=56
+COMPUTE wr bank0 t=2525000 addr=31 data=2752 raw=000ac0
+COMPUTE wr bank1 t=2525000 addr=29 data=2791 raw=000ae7
+COMPUTE wr bank2 t=2525000 addr=27 data=2896 raw=000b50
+COMPUTE wr bank3 t=2525000 addr=25 data=1977 raw=0007b9
+TOPNTT step=110 t=2525000 wr_en=1111 wr_addr=31/29/27/25 cnt4=0/3/2/1 sw=0000 tw=2277/1481/2513 ain=1536/994/2858/398 bin=2752/2791/2896/1977 alu=1311/2922/451/138 rd_addr=58
+COMPUTE wr bank0 t=2535000 addr=32 data=1311 raw=00051f
+COMPUTE wr bank1 t=2535000 addr=31 data=138 raw=00008a
+COMPUTE wr bank2 t=2535000 addr=29 data=451 raw=0001c3
+COMPUTE wr bank3 t=2535000 addr=27 data=2922 raw=000b6a
+TOPNTT step=111 t=2535000 wr_en=1111 wr_addr=32/31/29/27 cnt4=1/0/3/2 sw=0000 tw=3253/2647/1414 ain=2023/2324/373/1149 bin=1311/138/451/2922 alu=1286/382/538/1335 rd_addr=60
+TAIL ctrl t=2535000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=60 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=2545000 addr=34 data=382 raw=00017e
+COMPUTE wr bank1 t=2545000 addr=32 data=1286 raw=000506
+COMPUTE wr bank2 t=2545000 addr=31 data=1335 raw=000537
+COMPUTE wr bank3 t=2545000 addr=29 data=538 raw=00021a
+TOPNTT step=112 t=2545000 wr_en=1111 wr_addr=34/32/31/29 cnt4=2/1/0/3 sw=0000 tw=1197/2681/1352 ain=1989/2172/2167/2130 bin=382/1286/1335/538 alu=945/418/2782/1483 rd_addr=62
+TAIL ctrl t=2545000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=62 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=2555000 addr=36 data=2782 raw=000ade
+COMPUTE wr bank1 t=2555000 addr=34 data=418 raw=0001a2
+COMPUTE wr bank2 t=2555000 addr=32 data=945 raw=0003b1
+COMPUTE wr bank3 t=2555000 addr=31 data=1483 raw=0005cb
+TOPNTT step=113 t=2555000 wr_en=1111 wr_addr=36/34/32/31 cnt4=3/2/1/0 sw=0000 tw=289/712/464 ain=2331/2789/472/1589 bin=2782/418/945/1483 alu=45/285/2879/1853 rd_addr=33
+COMPUTE wr bank0 t=2565000 addr=38 data=1853 raw=00073d
+COMPUTE wr bank1 t=2565000 addr=36 data=2879 raw=000b3f
+COMPUTE wr bank2 t=2565000 addr=34 data=285 raw=00011d
+COMPUTE wr bank3 t=2565000 addr=32 data=45 raw=00002d
+TOPNTT step=114 t=2565000 wr_en=1111 wr_addr=38/36/34/32 cnt4=0/3/2/1 sw=0000 tw=2277/1481/2513 ain=2737/3217/1050/1546 bin=1853/2879/285/45 alu=1911/1269/2954/2011 rd_addr=35
+COMPUTE wr bank0 t=2575000 addr=40 data=1911 raw=000777
+COMPUTE wr bank1 t=2575000 addr=38 data=2011 raw=0007db
+COMPUTE wr bank2 t=2575000 addr=36 data=2954 raw=000b8a
+COMPUTE wr bank3 t=2575000 addr=34 data=1269 raw=0004f5
+TOPNTT step=115 t=2575000 wr_en=1111 wr_addr=40/38/36/34 cnt4=1/0/3/2 sw=0000 tw=3253/2647/1414 ain=1585/1254/2640/1916 bin=1911/2011/2954/1269 alu=1069/982/2493/2294 rd_addr=37
+COMPUTE wr bank0 t=2585000 addr=42 data=982 raw=0003d6
+COMPUTE wr bank1 t=2585000 addr=40 data=1069 raw=00042d
+COMPUTE wr bank2 t=2585000 addr=38 data=2294 raw=0008f6
+COMPUTE wr bank3 t=2585000 addr=36 data=2493 raw=0009bd
+TOPNTT step=116 t=2585000 wr_en=1111 wr_addr=42/40/38/36 cnt4=2/1/0/3 sw=0000 tw=1197/2681/1352 ain=290/2807/3320/2750 bin=982/1069/2294/2493 alu=780/201/53/388 rd_addr=39
+COMPUTE wr bank0 t=2595000 addr=44 data=53 raw=000035
+COMPUTE wr bank1 t=2595000 addr=42 data=201 raw=0000c9
+COMPUTE wr bank2 t=2595000 addr=40 data=780 raw=00030c
+COMPUTE wr bank3 t=2595000 addr=38 data=388 raw=000184
+TOPNTT step=117 t=2595000 wr_en=1111 wr_addr=44/42/40/38 cnt4=3/2/1/0 sw=0000 tw=289/712/464 ain=1403/3105/3195/2836 bin=53/201/780/388 alu=351/120/2662/2453 rd_addr=41
+COMPUTE wr bank0 t=2605000 addr=46 data=2453 raw=000995
+COMPUTE wr bank1 t=2605000 addr=44 data=2662 raw=000a66
+COMPUTE wr bank2 t=2605000 addr=42 data=120 raw=000078
+COMPUTE wr bank3 t=2605000 addr=40 data=351 raw=00015f
+TOPNTT step=118 t=2605000 wr_en=1111 wr_addr=46/44/42/40 cnt4=0/3/2/1 sw=0000 tw=2277/1481/2513 ain=520/1838/1064/591 bin=2453/2662/120/351 alu=2511/1575/2789/1794 rd_addr=43
+COMPUTE wr bank0 t=2615000 addr=48 data=2511 raw=0009cf
+COMPUTE wr bank1 t=2615000 addr=46 data=1794 raw=000702
+COMPUTE wr bank2 t=2615000 addr=44 data=2789 raw=000ae5
+COMPUTE wr bank3 t=2615000 addr=42 data=1575 raw=000627
+TOPNTT step=119 t=2615000 wr_en=1111 wr_addr=48/46/44/42 cnt4=1/0/3/2 sw=0000 tw=3253/2647/1414 ain=2459/1099/1344/3169 bin=2511/1794/2789/1575 alu=852/1582/2799/2129 rd_addr=45
+COMPUTE wr bank0 t=2625000 addr=50 data=1582 raw=00062e
+COMPUTE wr bank1 t=2625000 addr=48 data=852 raw=000354
+COMPUTE wr bank2 t=2625000 addr=46 data=2129 raw=000851
+COMPUTE wr bank3 t=2625000 addr=44 data=2799 raw=000aef
+TOPNTT step=120 t=2625000 wr_en=1111 wr_addr=50/48/46/44 cnt4=2/1/0/3 sw=0000 tw=1197/2681/1352 ain=1462/875/2053/2332 bin=1582/852/2129/2799 alu=615/3313/653/694 rd_addr=47
+ALUDET step=120 pe2=450/1775/1628/1465 pe2d=2688/563/2415/1466/2622/551 pe1d=825/696/51
+ALUPE1 step=120 in=1462/875/2053/2332 out=792/2879/3057/1871 d4=229/717/2508 mid=2288 sw=0/0/0
+ALUMUL step=120 mul=1775/1628/1465 tw=1197/2681/1352 p=3284/2624/1964 en=1/1
+COMPUTE wr bank0 t=2635000 addr=52 data=653 raw=00028d
+COMPUTE wr bank1 t=2635000 addr=50 data=3313 raw=000cf1
+COMPUTE wr bank2 t=2635000 addr=48 data=615 raw=000267
+COMPUTE wr bank3 t=2635000 addr=46 data=694 raw=0002b6
+TOPNTT step=121 t=2635000 wr_en=1111 wr_addr=52/50/48/46 cnt4=3/2/1/0 sw=0000 tw=289/712/464 ain=912/2358/1887/2998 bin=653/3313/615/694 alu=657/3284/2445/3053 rd_addr=49
+ALUDET step=121 pe2=963/1921/2103/673 pe2d=1775/1628/563/1465/1466/2622 pe1d=3240/72/298
+ALUPE1 step=121 in=912/2358/1887/2998 out=237/2134/2222/3040 d4=448/1585/1137 mid=2294 sw=0/0/0
+ALUMUL step=121 mul=1921/2103/673 tw=289/712/464 p=1881/3105/1000 en=1/1
+COMPUTE wr bank0 t=2645000 addr=54 data=3053 raw=000bed
+COMPUTE wr bank1 t=2645000 addr=52 data=2445 raw=00098d
+COMPUTE wr bank2 t=2645000 addr=50 data=3284 raw=000cd4
+COMPUTE wr bank3 t=2645000 addr=48 data=657 raw=000291
+TOPNTT step=122 t=2645000 wr_en=1111 wr_addr=54/52/50/48 cnt4=0/3/2/1 sw=0000 tw=2513/2474/1197 ain=1632/459/1078/2965 bin=3053/2445/3284/657 alu=3111/1881/2624/1577 rd_addr=51
+ALUDET step=122 pe2=473/525/3085/1983 pe2d=1921/2103/1628/673/1465/1466 pe1d=2594/2151/2252
+ALUPE1 step=122 in=1632/459/1078/2965 out=93/3268/1369/2323 d4=1805/1114/1814 mid=936 sw=0/0/0
+ALUMUL step=122 mul=525/3085/1983 tw=2513/2474/1197 p=2182/1253/324 en=1/1
+COMPUTE wr bank0 t=2655000 addr=56 data=3111 raw=000c27
+COMPUTE wr bank1 t=2655000 addr=54 data=1577 raw=000629
+COMPUTE wr bank2 t=2655000 addr=52 data=2624 raw=000a40
+COMPUTE wr bank3 t=2655000 addr=50 data=1881 raw=000759
+TOPNTT step=123 t=2655000 wr_en=1111 wr_addr=56/54/52/50 cnt4=1/0/3/2 sw=0000 tw=2865/2419/1573 ain=4/944/48/1093 bin=3111/1577/2624/1881 alu=635/2182/3105/1964 rd_addr=53
+ALUDET step=123 pe2=2681/424/1096/713 pe2d=525/3085/2103/1983/673/1465 pe1d=2508/2189/21
+ALUPE1 step=123 in=4/944/48/1093 out=3064/2678/1177/2144 d4=2299/1306/2433 mid=3009 sw=0/0/0
+ALUMUL step=123 mul=424/1096/713 tw=2865/2419/1573 p=3096/2228/1360 en=1/1
+COMPUTE wr bank0 t=2665000 addr=58 data=2182 raw=000886
+COMPUTE wr bank1 t=2665000 addr=56 data=635 raw=00027b
+COMPUTE wr bank2 t=2665000 addr=54 data=1964 raw=0007ac
+COMPUTE wr bank3 t=2665000 addr=52 data=3105 raw=000c21
+TOPNTT step=124 t=2665000 wr_en=1111 wr_addr=58/56/54/52 cnt4=2/1/0/3 sw=0000 tw=650/219/1052 ain=2634/2272/786/1914 bin=2182/635/1964/3105 alu=450/3096/1253/1000 rd_addr=55
+ALUDET step=124 pe2=3124/404/2010/1410 pe2d=424/1096/3085/713/1983/673 pe1d=1137/717/600
+ALUPE1 step=124 in=2634/2272/786/1914 out=1355/1712/277/2229 d4=792/2879/3057 mid=2076 sw=0/0/0
+ALUMUL step=124 mul=404/2010/1410 tw=650/219/1052 p=3119/2459/1799 en=1/1
+COMPUTE wr bank0 t=2675000 addr=60 data=1253 raw=0004e5
+COMPUTE wr bank1 t=2675000 addr=58 data=3096 raw=000c18
+COMPUTE wr bank2 t=2675000 addr=56 data=450 raw=0001c2
+COMPUTE wr bank3 t=2675000 addr=54 data=1000 raw=0003e8
+TOPNTT step=125 t=2675000 wr_en=1111 wr_addr=60/58/56/54 cnt4=3/2/1/0 sw=0000 tw=1414/2102/3040 ain=421/1611/579/3160 bin=1253/3096/450/1000 alu=963/3119/2228/324 rd_addr=57
+ALUDET step=125 pe2=138/624/2161/1809 pe2d=404/2010/1096/1410/713/1983 pe1d=1814/1585/2500
+ALUPE1 step=125 in=421/1611/579/3160 out=26/2683/3307/1842 d4=237/2134/2222 mid=1590 sw=0/0/0
+ALUMUL step=125 mul=624/2161/1809 tw=1414/2102/3040 p=2187/82/1306 en=1/1
+COMPUTE wr bank0 t=2685000 addr=62 data=324 raw=000144
+COMPUTE wr bank1 t=2685000 addr=60 data=2228 raw=0008b4
+COMPUTE wr bank2 t=2685000 addr=58 data=3119 raw=000c2f
+COMPUTE wr bank3 t=2685000 addr=56 data=963 raw=0003c3
+TOPNTT step=126 t=2685000 wr_en=1111 wr_addr=62/60/58/56 cnt4=0/3/2/1 sw=0000 tw=2513/2474/1197 ain=2744/2409/1092/2010 bin=324/2228/3119/963 alu=473/2187/2459/1360 rd_addr=59
+ALUDET step=126 pe2=171/2643/621/414 pe2d=624/2161/2010/1809/1410/713 pe1d=2433/1114/2998
+ALUPE1 step=126 in=2744/2409/1092/2010 out=1710/2093/924/2879 d4=93/3268/1369 mid=179 sw=0/0/0
+ALUMUL step=126 mul=2643/621/414 tw=2513/2474/1197 p=2594/1386/178 en=1/1
+COMPUTE wr bank0 t=2695000 addr=33 data=473 raw=0001d9
+COMPUTE wr bank1 t=2695000 addr=62 data=1360 raw=000550
+COMPUTE wr bank2 t=2695000 addr=60 data=2459 raw=00099b
+COMPUTE wr bank3 t=2695000 addr=58 data=2187 raw=00088b
+TOPNTT step=127 t=2695000 wr_en=1111 wr_addr=33/62/60/58 cnt4=1/0/3/2 sw=0000 tw=2865/2419/1573 ain=878/789/2081/2346 bin=473/1360/2459/2187 alu=2681/2594/82/1799 rd_addr=61
+ALUDET step=127 pe2=2850/2032/716/190 pe2d=2643/621/2161/414/1809/1410 pe1d=3057/1306/1693
+ALUPE1 step=127 in=878/789/2081/2346 out=500/721/3250/666 d4=3064/2678/1177 mid=890 sw=0/0/0
+ALUMUL step=127 mul=2032/716/190 tw=2865/2419/1573 p=28/704/1380 en=1/1
+TAIL ctrl t=2695000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=61 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=2705000 addr=35 data=2594 raw=000a22
+COMPUTE wr bank1 t=2705000 addr=33 data=2681 raw=000a79
+COMPUTE wr bank2 t=2705000 addr=62 data=1799 raw=000707
+COMPUTE wr bank3 t=2705000 addr=60 data=82 raw=000052
+TOPNTT step=128 t=2705000 wr_en=1111 wr_addr=35/33/62/60 cnt4=2/1/0/3 sw=0000 tw=650/219/1052 ain=477/340/2848/1496 bin=2594/2681/1799/82 alu=3124/28/1386/1306 rd_addr=63
+ALUDET step=128 pe2=16/2124/77/2574 pe2d=2032/716/621/190/414/1809 pe1d=2222/2879/1799
+ALUPE1 step=128 in=477/340/2848/1496 out=1918/545/826/2587 d4=1355/1712/277 mid=1864 sw=0/0/0
+ALUMUL step=128 mul=2124/77/2574 tw=650/219/1052 p=679/1563/2447 en=1/1
+TAIL ctrl t=2705000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=63 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=2715000 addr=37 data=1386 raw=00056a
+COMPUTE wr bank1 t=2715000 addr=35 data=28 raw=00001c
+COMPUTE wr bank2 t=2715000 addr=33 data=3124 raw=000c34
+COMPUTE wr bank3 t=2715000 addr=62 data=1306 raw=00051a
+TOPNTT step=129 t=2715000 wr_en=1111 wr_addr=37/35/33/62 cnt4=3/2/1/0 sw=0000 tw=1414/2102/3040 ain=3259/864/2600/3322 bin=1386/28/3124/1306 alu=138/679/704/178 rd_addr=0
+ALUDET step=129 pe2=2871/2586/193/1920 pe2d=2124/77/716/2574/190/414 pe1d=1369/2134/2288
+ALUPE1 step=129 in=3259/864/2600/3322 out=3144/3232/1063/644 d4=26/2683/3307 mid=886 sw=0/0/0
+ALUMUL step=129 mul=2586/193/1920 tw=1414/2102/3040 p=1083/2028/2973 en=1/1
+TAIL ctrl t=2715000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=2725000 addr=39 data=178 raw=0000b2
+COMPUTE wr bank1 t=2725000 addr=37 data=704 raw=0002c0
+COMPUTE wr bank2 t=2725000 addr=35 data=679 raw=0002a7
+COMPUTE wr bank3 t=2725000 addr=33 data=138 raw=00008a
+TOPNTT step=130 t=2725000 wr_en=1111 wr_addr=39/37/35/33 cnt4=0/3/2/1 sw=0000 tw=2513/2474/1197 ain=1011/3059/2692/3221 bin=178/704/679/138 alu=171/1083/1563/1380 rd_addr=1
+ALUDET step=130 pe2=3198/1432/1486/2174 pe2d=2586/193/77/1920/2574/190 pe1d=1177/3268/2294
+ALUPE1 step=130 in=1011/3059/2692/3221 out=3327/918/479/106 d4=1710/2093/924 mid=2751 sw=0/0/0
+ALUMUL step=130 mul=1432/1486/2174 tw=2513/2474/1197 p=2292/1084/3205 en=1/1
+COMPUTE wr bank0 t=2735000 addr=41 data=171 raw=0000ab
+COMPUTE wr bank1 t=2735000 addr=39 data=1380 raw=000564
+COMPUTE wr bank2 t=2735000 addr=37 data=1563 raw=00061b
+COMPUTE wr bank3 t=2735000 addr=35 data=1083 raw=00043b
+TOPNTT step=131 t=2735000 wr_en=1111 wr_addr=41/39/37/35 cnt4=1/0/3/2 sw=0000 tw=2865/2419/1573 ain=624/932/1349/436 bin=171/1380/1563/1083 alu=2850/2292/2028/2447 rd_addr=2
+ALUDET step=131 pe2=3019/311/336/2996 pe2d=1432/1486/193/2174/1920/2574 pe1d=277/2678/936
+ALUPE1 step=131 in=624/932/1349/436 out=1265/2093/1994/2517 d4=500/721/3250 mid=2100 sw=0/0/0
+ALUMUL step=131 mul=311/336/2996 tw=2865/2419/1573 p=197/873/1549 en=1/1
+COMPUTE wr bank0 t=2745000 addr=43 data=2292 raw=0008f4
+COMPUTE wr bank1 t=2745000 addr=41 data=2850 raw=000b22
+COMPUTE wr bank2 t=2745000 addr=39 data=2447 raw=00098f
+COMPUTE wr bank3 t=2745000 addr=37 data=2028 raw=0007ec
+TOPNTT step=132 t=2745000 wr_en=1111 wr_addr=43/41/39/37 cnt4=2/1/0/3 sw=0000 tw=650/219/1052 ain=82/2191/2032/1116 bin=2292/2850/2447/2028 alu=16/197/1084/2973 rd_addr=3
+ALUDET step=132 pe2=237/515/1473/409 pe2d=311/336/1486/2996/2174/1920 pe1d=3307/1712/3009
+ALUPE1 step=132 in=82/2191/2032/1116 out=187/3140/824/2945 d4=1918/545/826 mid=3248 sw=0/0/0
+ALUMUL step=132 mul=515/1473/409 tw=650/219/1052 p=900/1784/2668 en=1/1
+COMPUTE wr bank0 t=2755000 addr=45 data=1084 raw=00043c
+COMPUTE wr bank1 t=2755000 addr=43 data=197 raw=0000c5
+COMPUTE wr bank2 t=2755000 addr=41 data=16 raw=000010
+COMPUTE wr bank3 t=2755000 addr=39 data=2973 raw=000b9d
+TOPNTT step=133 t=2755000 wr_en=1111 wr_addr=45/43/41/39 cnt4=3/2/1/0 sw=0000 tw=1414/2102/3040 ain=2745/1608/2233/1381 bin=1084/197/16/2973 alu=2871/900/873/3205 rd_addr=4
+ALUDET step=133 pe2=2275/1219/1554/2031 pe2d=515/1473/336/409/2996/2174 pe1d=924/2683/2076
+ALUPE1 step=133 in=2745/1608/2233/1381 out=2651/684/1302/2775 d4=3144/3232/1063 mid=248 sw=0/0/0
+ALUMUL step=133 mul=1219/1554/2031 tw=1414/2102/3040 p=487/1432/2377 en=1/1
+COMPUTE wr bank0 t=2765000 addr=47 data=3205 raw=000c85
+COMPUTE wr bank1 t=2765000 addr=45 data=873 raw=000369
+COMPUTE wr bank2 t=2765000 addr=43 data=900 raw=000384
+COMPUTE wr bank3 t=2765000 addr=41 data=2871 raw=000b37
+TOPNTT step=134 t=2765000 wr_en=1111 wr_addr=47/45/43/41 cnt4=0/3/2/1 sw=0000 tw=2513/2474/1197 ain=2482/1323/1372/2340 bin=3205/873/900/2871 alu=3198/487/1784/1549 rd_addr=5
+ALUDET step=134 pe2=2896/221/2351/605 pe2d=1219/1554/1473/2031/409/2996 pe1d=3250/2093/1590
+ALUPE1 step=134 in=2482/1323/1372/2340 out=1057/3318/2354/662 d4=3327/918/479 mid=2202 sw=0/0/0
+ALUMUL step=134 mul=221/2351/605 tw=2513/2474/1197 p=1990/782/2903 en=1/1
+COMPUTE wr bank0 t=2775000 addr=49 data=3198 raw=000c7e
+COMPUTE wr bank1 t=2775000 addr=47 data=1549 raw=00060d
+COMPUTE wr bank2 t=2775000 addr=45 data=1784 raw=0006f8
+COMPUTE wr bank3 t=2775000 addr=43 data=487 raw=0001e7
+TOPNTT step=135 t=2775000 wr_en=1111 wr_addr=49/47/45/43 cnt4=1/0/3/2 sw=0000 tw=2865/2419/1573 ain=1537/2284/3117/2326 bin=3198/1549/1784/487 alu=3019/1990/1432/2668 rd_addr=6
+ALUDET step=135 pe2=3188/1919/3285/2473 pe2d=221/2351/1554/605/2031/409 pe1d=826/721/179
+ALUPE1 step=135 in=1537/2284/3117/2326 out=2489/3159/256/1039 d4=1265/2093/1994 mid=1778 sw=0/0/0
+ALUMUL step=135 mul=1919/3285/2473 tw=2865/2419/1573 p=366/1042/1718 en=1/1
+COMPUTE wr bank0 t=2785000 addr=51 data=1990 raw=0007c6
+COMPUTE wr bank1 t=2785000 addr=49 data=3019 raw=000bcb
+COMPUTE wr bank2 t=2785000 addr=47 data=2668 raw=000a6c
+COMPUTE wr bank3 t=2785000 addr=45 data=1432 raw=000598
+TOPNTT step=136 t=2785000 wr_en=1111 wr_addr=51/49/47/45 cnt4=2/1/0/3 sw=0000 tw=650/219/1052 ain=1553/455/712/235 bin=1990/3019/2668/1432 alu=237/366/782/2377 rd_addr=7
+ALUDET step=136 pe2=458/2235/2869/1573 pe2d=1919/3285/2351/2473/605/2031 pe1d=1063/545/890
+ALUPE1 step=136 in=1553/455/712/235 out=1927/167/555/231 d4=187/3140/824 mid=1156 sw=0/0/0
+ALUMUL step=136 mul=2235/2869/1573 tw=650/219/1052 p=1121/2005/2889 en=1/1
+COMPUTE wr bank0 t=2795000 addr=53 data=782 raw=00030e
+COMPUTE wr bank1 t=2795000 addr=51 data=366 raw=00016e
+COMPUTE wr bank2 t=2795000 addr=49 data=237 raw=0000ed
+COMPUTE wr bank3 t=2795000 addr=47 data=2377 raw=000949
+TOPNTT step=137 t=2795000 wr_en=1111 wr_addr=53/51/49/47 cnt4=3/2/1/0 sw=0000 tw=1414/2102/3040 ain=329/2960/672/3271 bin=782/366/237/2377 alu=2275/1121/1042/2903 rd_addr=8
+ALUDET step=137 pe2=1679/3181/2915/2142 pe2d=2235/2869/3285/1573/2473/605 pe1d=479/3232/1864
+ALUPE1 step=137 in=329/2960/672/3271 out=2327/2305/2539/649 d4=2651/684/1302 mid=3308 sw=0/0/0
+ALUMUL step=137 mul=3181/2915/2142 tw=1414/2102/3040 p=3220/836/1781 en=1/1
+COMPUTE wr bank0 t=2805000 addr=55 data=2903 raw=000b57
+COMPUTE wr bank1 t=2805000 addr=53 data=1042 raw=000412
+COMPUTE wr bank2 t=2805000 addr=51 data=1121 raw=000461
+COMPUTE wr bank3 t=2805000 addr=49 data=2275 raw=0008e3
+TOPNTT step=138 t=2805000 wr_en=1111 wr_addr=55/53/51/49 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=1611/2842/2527/198 bin=2903/1042/1121/2275 alu=2896/3220/2005/1718 rd_addr=9
+ALUDET step=138 pe2=3328/2192/188/1961 pe2d=3181/2915/2869/2142/1573/2473 pe1d=1994/918/886
+ALUPE1 step=138 in=1611/2842/2527/198 out=2797/345/2085/1118 d4=1057/3318/2354 mid=110 sw=0/0/0
+ALUMUL step=138 mul=2192/188/1961 tw=807/1438/2319 p=1688/480/2601 en=1/1
+COMPUTE wr bank0 t=2815000 addr=57 data=2896 raw=000b50
+COMPUTE wr bank1 t=2815000 addr=55 data=1718 raw=0006b6
+COMPUTE wr bank2 t=2815000 addr=53 data=2005 raw=0007d5
+COMPUTE wr bank3 t=2815000 addr=51 data=3220 raw=000c94
+TOPNTT step=139 t=2815000 wr_en=1111 wr_addr=57/55/53/51 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=322/1101/1570/3169 bin=2896/1718/2005/3220 alu=3188/1688/836/2889 rd_addr=10
+ALUDET step=139 pe2=3/2640/2648/1991 pe2d=2192/188/2915/1961/2142/1573 pe1d=824/2093/2751
+ALUPE1 step=139 in=322/1101/1570/3169 out=2165/1451/1493/1834 d4=2489/3159/256 mid=1509 sw=0/0/0
+ALUMUL step=139 mul=2640/2648/1991 tw=2319/461/2522 p=535/1211/1887 en=1/1
+COMPUTE wr bank0 t=2825000 addr=59 data=1688 raw=000698
+COMPUTE wr bank1 t=2825000 addr=57 data=3188 raw=000c74
+COMPUTE wr bank2 t=2825000 addr=55 data=2889 raw=000b49
+COMPUTE wr bank3 t=2825000 addr=53 data=836 raw=000344
+TOPNTT step=140 t=2825000 wr_en=1111 wr_addr=59/57/55/53 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=682/1974/1867/1422 bin=1688/3188/2889/836 alu=458/535/480/1781 rd_addr=11
+ALUDET step=140 pe2=523/1736/534/618 pe2d=2640/2648/188/1991/1961/2142 pe1d=1302/3140/2100
+ALUPE1 step=140 in=682/1974/1867/1422 out=2069/1520/2871/2005 d4=1927/167/555 mid=1322 sw=0/0/0
+ALUMUL step=140 mul=1736/534/618 tw=807/1438/2319 p=1342/2226/3110 en=1/1
+COMPUTE wr bank0 t=2835000 addr=61 data=480 raw=0001e0
+COMPUTE wr bank1 t=2835000 addr=59 data=535 raw=000217
+COMPUTE wr bank2 t=2835000 addr=57 data=458 raw=0001ca
+COMPUTE wr bank3 t=2835000 addr=55 data=1781 raw=0006f5
+TOPNTT step=141 t=2835000 wr_en=1111 wr_addr=61/59/57/55 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=2443/1777/2454/785 bin=480/535/458/1781 alu=1679/1342/1211/2601 rd_addr=12
+ALUDET step=141 pe2=2824/1045/2994/2540 pe2d=1736/534/2648/618/1991/1961 pe1d=2354/684/3248
+ALUPE1 step=141 in=2443/1777/2454/785 out=946/2135/2705/3019 d4=2327/2305/2539 mid=2295 sw=0/0/0
+ALUMUL step=141 mul=1045/2994/2540 tw=2319/461/2522 p=2624/240/1185 en=1/1
+COMPUTE wr bank0 t=2845000 addr=63 data=2601 raw=000a29
+COMPUTE wr bank1 t=2845000 addr=61 data=1211 raw=0004bb
+COMPUTE wr bank2 t=2845000 addr=59 data=1342 raw=00053e
+COMPUTE wr bank3 t=2845000 addr=57 data=1679 raw=00068f
+TOPNTT step=142 t=2845000 wr_en=1111 wr_addr=63/61/59/57 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=3082/1106/1207/2646 bin=2601/1211/1342/1679 alu=3328/2624/2226/1887 rd_addr=13
+ALUDET step=142 pe2=1047/1280/880/2604 pe2d=1045/2994/534/2540/618/1991 pe1d=256/3318/248
+ALUPE1 step=142 in=3082/1106/1207/2646 out=2939/1698/1072/2892 d4=2797/345/2085 mid=276 sw=0/0/0
+ALUMUL step=142 mul=1280/880/2604 tw=807/1438/2319 p=2095/862/2958 en=1/1
+COMPUTE wr bank0 t=2855000 addr=0 data=3328 raw=000d00
+COMPUTE wr bank1 t=2855000 addr=63 data=1887 raw=00075f
+COMPUTE wr bank2 t=2855000 addr=61 data=2226 raw=0008b2
+COMPUTE wr bank3 t=2855000 addr=59 data=2624 raw=000a40
+TOPNTT step=143 t=2855000 wr_en=1111 wr_addr=0/63/61/59 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=1235/2453/9/1730 bin=3328/1887/2226/2624 alu=3/2095/240/3110 rd_addr=14
+ALUDET step=143 pe2=2316/2779/11/3089 pe2d=1280/880/2994/2604/2540/618 pe1d=555/3159/2202
+ALUPE1 step=143 in=1235/2453/9/1730 out=784/1281/1659/875 d4=2165/1451/1493 mid=496 sw=0/0/0
+ALUMUL step=143 mul=2779/11/3089 tw=2319/461/2522 p=1300/2597/565 en=1/1
+COMPUTE wr bank0 t=2865000 addr=1 data=2095 raw=00082f
+COMPUTE wr bank1 t=2865000 addr=0 data=3 raw=000003
+COMPUTE wr bank2 t=2865000 addr=63 data=3110 raw=000c26
+COMPUTE wr bank3 t=2865000 addr=61 data=240 raw=0000f0
+TOPNTT step=144 t=2865000 wr_en=1111 wr_addr=1/0/63/61 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=2153/238/547/541 bin=2095/3/3110/240 alu=523/1300/862/1185 rd_addr=15
+ALUDET step=144 pe2=1571/824/1226/1261 pe2d=2779/11/880/3089/2604/2540 pe1d=2539/167/1778
+ALUPE1 step=144 in=2153/238/547/541 out=480/1876/2602/1285 d4=2069/1520/2871 mid=2559 sw=0/0/0
+ALUMUL step=144 mul=824/1226/1261 tw=807/1438/2319 p=2619/1386/153 en=1/1
+COMPUTE wr bank0 t=2875000 addr=2 data=862 raw=00035e
+COMPUTE wr bank1 t=2875000 addr=1 data=1300 raw=000514
+COMPUTE wr bank2 t=2875000 addr=0 data=523 raw=00020b
+COMPUTE wr bank3 t=2875000 addr=63 data=1185 raw=0004a1
+TOPNTT step=145 t=2875000 wr_en=1111 wr_addr=2/1/0/63 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=27/3129/893/2675 bin=862/1300/523/1185 alu=2824/2619/2597/2958 rd_addr=16
+ALUDET step=145 pe2=1808/1184/357/309 pe2d=824/1226/11/1261/3089/2604 pe1d=2085/2305/1156
+ALUPE1 step=145 in=27/3129/893/2675 out=622/427/613/113 d4=946/2135/2705 mid=2026 sw=0/0/0
+ALUMUL step=145 mul=1184/357/309 tw=2319/461/2522 p=792/2089/57 en=1/1
+COMPUTE wr bank0 t=2885000 addr=3 data=2958 raw=000b8e
+COMPUTE wr bank1 t=2885000 addr=2 data=2597 raw=000a25
+COMPUTE wr bank2 t=2885000 addr=1 data=2619 raw=000a3b
+COMPUTE wr bank3 t=2885000 addr=0 data=2824 raw=000b08
+TOPNTT step=146 t=2885000 wr_en=1111 wr_addr=3/2/1/0 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=2211/2625/2362/504 bin=2958/2597/2619/2824 alu=1047/792/1386/565 rd_addr=17
+ALUDET step=146 pe2=130/2078/1939/793 pe2d=1184/357/1226/309/1261/3089 pe1d=1493/345/3308
+ALUPE1 step=146 in=2211/2625/2362/504 out=1350/2054/803/2172 d4=2939/1698/1072 mid=1513 sw=0/0/0
+ALUMUL step=146 mul=2078/1939/793 tw=807/1438/2319 p=3143/1910/677 en=1/1
+COMPUTE wr bank0 t=2895000 addr=4 data=1047 raw=000417
+COMPUTE wr bank1 t=2895000 addr=3 data=565 raw=000235
+COMPUTE wr bank2 t=2895000 addr=2 data=1386 raw=00056a
+COMPUTE wr bank3 t=2895000 addr=1 data=792 raw=000318
+TOPNTT step=147 t=2895000 wr_en=1111 wr_addr=4/3/2/1 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=20/1270/1791/2573 bin=1047/565/1386/792 alu=2316/3143/2089/153 rd_addr=18
+ALUDET step=147 pe2=3205/1409/1070/1296 pe2d=2078/1939/357/793/309/1261 pe1d=2871/1451/110
+ALUPE1 step=147 in=20/1270/1791/2573 out=460/2902/2896/1298 d4=784/1281/1659 mid=227 sw=0/0/0
+ALUMUL step=147 mul=1409/1070/1296 tw=2319/461/2522 p=284/1581/2878 en=1/1
+COMPUTE wr bank0 t=2905000 addr=5 data=3143 raw=000c47
+COMPUTE wr bank1 t=2905000 addr=4 data=2316 raw=00090c
+COMPUTE wr bank2 t=2905000 addr=3 data=153 raw=000099
+COMPUTE wr bank3 t=2905000 addr=2 data=2089 raw=000829
+TOPNTT step=148 t=2905000 wr_en=1111 wr_addr=5/4/3/2 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=1282/1757/1702/1728 bin=3143/2316/153/2089 alu=1571/284/1910/57 rd_addr=19
+ALUDET step=148 pe2=654/1622/2285/2779 pe2d=1409/1070/1939/1296/793/309 pe1d=2705/1520/1509
+ALUPE1 step=148 in=1282/1757/1702/1728 out=622/3229/1589/3059 d4=480/1876/2602 mid=2725 sw=0/0/0
+ALUMUL step=148 mul=1622/2285/2779 tw=807/1438/2319 p=338/2434/1201 en=1/1
+COMPUTE wr bank0 t=2915000 addr=6 data=1910 raw=000776
+COMPUTE wr bank1 t=2915000 addr=5 data=284 raw=00011c
+COMPUTE wr bank2 t=2915000 addr=4 data=1571 raw=000623
+COMPUTE wr bank3 t=2915000 addr=3 data=57 raw=000039
+TOPNTT step=149 t=2915000 wr_en=1111 wr_addr=6/5/4/3 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=2141/1946/2675/189 bin=1910/284/1571/57 alu=1808/338/1581/677 rd_addr=20
+ALUDET step=149 pe2=2697/3143/1416/1845 pe2d=1622/2285/1070/2779/1296/793 pe1d=1072/2135/1322
+ALUPE1 step=149 in=2141/1946/2675/189 out=2570/257/779/2483 d4=622/427/613 mid=1013 sw=0/0/0
+ALUMUL step=149 mul=3143/1416/1845 tw=2319/461/2522 p=3105/1073/2370 en=1/1
+COMPUTE wr bank0 t=2925000 addr=7 data=677 raw=0002a5
+COMPUTE wr bank1 t=2925000 addr=6 data=1581 raw=00062d
+COMPUTE wr bank2 t=2925000 addr=5 data=338 raw=000152
+COMPUTE wr bank3 t=2925000 addr=4 data=1808 raw=000710
+TOPNTT step=150 t=2925000 wr_en=1111 wr_addr=7/6/5/4 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=353/889/1042/2952 bin=677/1581/338/1808 alu=130/3105/2434/2878 rd_addr=21
+ALUDET step=150 pe2=1178/1166/2631/1436 pe2d=3143/1416/2285/1845/2779/1296 pe1d=1659/1698/2295
+ALUPE1 step=150 in=353/889/1042/2952 out=1492/78/3119/617 d4=1350/2054/803 mid=1679 sw=0/0/0
+ALUMUL step=150 mul=1166/2631/1436 tw=807/1438/2319 p=2226/993/3089 en=1/1
+COMPUTE wr bank0 t=2935000 addr=8 data=130 raw=000082
+COMPUTE wr bank1 t=2935000 addr=7 data=2878 raw=000b3e
+COMPUTE wr bank2 t=2935000 addr=6 data=2434 raw=000982
+COMPUTE wr bank3 t=2935000 addr=5 data=3105 raw=000c21
+TOPNTT step=151 t=2935000 wr_en=1111 wr_addr=8/7/6/5 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=933/2622/230/1134 bin=130/2878/2434/3105 alu=3205/2226/1073/1201 rd_addr=22
+ALUDET step=151 pe2=2189/1548/1762/2394 pe2d=1166/2631/1416/1436/1845/2779 pe1d=2602/1281/276
+ALUPE1 step=151 in=933/2622/230/1134 out=2408/2732/3062/339 d4=460/2902/2896 mid=2543 sw=0/0/0
+ALUMUL step=151 mul=1548/1762/2394 tw=2319/461/2522 p=1173/2470/438 en=1/1
+COMPUTE wr bank0 t=2945000 addr=9 data=2226 raw=0008b2
+COMPUTE wr bank1 t=2945000 addr=8 data=3205 raw=000c85
+COMPUTE wr bank2 t=2945000 addr=7 data=1201 raw=0004b1
+COMPUTE wr bank3 t=2945000 addr=6 data=1073 raw=000431
+TOPNTT step=152 t=2945000 wr_en=1111 wr_addr=9/8/7/6 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=2753/21/382/847 bin=2226/3205/1201/1073 alu=654/1173/993/2370 rd_addr=23
+ALUDET step=152 pe2=1702/710/2977/93 pe2d=1548/1762/2631/2394/1436/1845 pe1d=613/1876/496
+ALUPE1 step=152 in=2753/21/382/847 out=2362/256/1320/2339 d4=622/3229/1589 mid=633 sw=0/0/0
+ALUMUL step=152 mul=710/2977/93 tw=807/1438/2319 p=2750/1517/284 en=1/1
+COMPUTE wr bank0 t=2955000 addr=10 data=993 raw=0003e1
+COMPUTE wr bank1 t=2955000 addr=9 data=1173 raw=000495
+COMPUTE wr bank2 t=2955000 addr=8 data=654 raw=00028e
+COMPUTE wr bank3 t=2955000 addr=7 data=2370 raw=000942
+TOPNTT step=153 t=2955000 wr_en=1111 wr_addr=10/9/8/7 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=3054/3298/1114/2079 bin=993/1173/654/2370 alu=2697/2750/2470/3089 rd_addr=24
+ALUDET step=153 pe2=1681/3282/2108/2943 pe2d=710/2977/1762/93/2394/1436 pe1d=803/427/2559
+ALUPE1 step=153 in=3054/3298/1114/2079 out=2246/1878/2016/2906 d4=2570/257/779 mid=744 sw=0/0/0
+ALUMUL step=153 mul=3282/2108/2943 tw=2319/461/2522 p=665/1962/3259 en=1/1
+COMPUTE wr bank0 t=2965000 addr=11 data=3089 raw=000c11
+COMPUTE wr bank1 t=2965000 addr=10 data=2470 raw=0009a6
+COMPUTE wr bank2 t=2965000 addr=9 data=2750 raw=000abe
+COMPUTE wr bank3 t=2965000 addr=8 data=2697 raw=000a89
+TOPNTT step=154 t=2965000 wr_en=1111 wr_addr=11/10/9/8 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=2811/2408/2197/810 bin=3089/2470/2750/2697 alu=1178/665/1517/438 rd_addr=25
+ALUDET step=154 pe2=261/1964/361/2954 pe2d=3282/2108/2977/2943/93/2394 pe1d=2896/2054/2026
+ALUPE1 step=154 in=2811/2408/2197/810 out=3232/434/2850/3226 d4=1492/78/3119 mid=2916 sw=0/0/0
+ALUMUL step=154 mul=1964/361/2954 tw=807/1438/2319 p=3274/2041/808 en=1/1
+COMPUTE wr bank0 t=2975000 addr=12 data=1178 raw=00049a
+COMPUTE wr bank1 t=2975000 addr=11 data=438 raw=0001b6
+COMPUTE wr bank2 t=2975000 addr=10 data=1517 raw=0005ed
+COMPUTE wr bank3 t=2975000 addr=9 data=665 raw=000299
+TOPNTT step=155 t=2975000 wr_en=1111 wr_addr=12/11/10/9 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=3047/1439/2012/1977 bin=1178/438/1517/665 alu=2189/3274/1962/284 rd_addr=26
+ALUDET step=155 pe2=3078/178/2821/601 pe2d=1964/361/2108/2954/2943/93 pe1d=1589/2902/1513
+ALUPE1 step=155 in=3047/1439/2012/1977 out=2084/1024/970/762 d4=2408/2732/3062 mid=2274 sw=0/0/0
+ALUMUL step=155 mul=178/2821/601 tw=2319/461/2522 p=157/1454/2751 en=1/1
+COMPUTE wr bank0 t=2985000 addr=13 data=3274 raw=000cca
+COMPUTE wr bank1 t=2985000 addr=12 data=2189 raw=00088d
+COMPUTE wr bank2 t=2985000 addr=11 data=284 raw=00011c
+COMPUTE wr bank3 t=2985000 addr=10 data=1962 raw=0007aa
+TOPNTT step=156 t=2985000 wr_en=1111 wr_addr=13/12/11/10 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=1882/1540/1537/2034 bin=3274/2189/284/1962 alu=1702/157/2041/3259 rd_addr=27
+ALUDET step=156 pe2=785/1508/707/1611 pe2d=178/2821/361/601/2954/2943 pe1d=779/3229/227
+ALUPE1 step=156 in=1882/1540/1537/2034 out=2504/1609/307/784 d4=2362/256/1320 mid=799 sw=0/0/0
+ALUMUL step=156 mul=1508/707/1611 tw=807/1438/2319 p=469/2565/1332 en=1/1
+COMPUTE wr bank0 t=2995000 addr=14 data=2041 raw=0007f9
+COMPUTE wr bank1 t=2995000 addr=13 data=157 raw=00009d
+COMPUTE wr bank2 t=2995000 addr=12 data=1702 raw=0006a6
+COMPUTE wr bank3 t=2995000 addr=11 data=3259 raw=000cbb
+TOPNTT step=157 t=2995000 wr_en=1111 wr_addr=14/13/12/11 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=1839/2115/2896/2922 bin=2041/157/1702/3259 alu=1681/469/1454/808 rd_addr=28
+ALUDET step=157 pe2=2570/1912/3167/1150 pe2d=1508/707/2821/1611/601/2954 pe1d=3119/257/2725
+ALUPE1 step=157 in=1839/2115/2896/2922 out=865/1708/2182/1947 d4=2246/1878/2016 mid=3060 sw=0/0/0
+ALUMUL step=157 mul=1912/3167/1150 tw=2319/461/2522 p=2978/946/2243 en=1/1
+COMPUTE wr bank0 t=3005000 addr=15 data=808 raw=000328
+COMPUTE wr bank1 t=3005000 addr=14 data=1454 raw=0005ae
+COMPUTE wr bank2 t=3005000 addr=13 data=469 raw=0001d5
+COMPUTE wr bank3 t=3005000 addr=12 data=1681 raw=000691
+TOPNTT step=158 t=3005000 wr_en=1111 wr_addr=15/14/13/12 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=953/672/877/3258 bin=808/1454/469/1681 alu=261/2978/2565/2751 rd_addr=29
+ALUDET step=158 pe2=1309/1052/1053/268 pe2d=1912/3167/707/1150/1611/601 pe1d=3062/78/1013
+ALUPE1 step=158 in=953/672/877/3258 out=45/1787/1837/1671 d4=3232/434/2850 mid=3082 sw=0/0/0
+ALUMUL step=158 mul=1052/1053/268 tw=807/1438/2319 p=2357/1124/3220 en=1/1
+COMPUTE wr bank0 t=3015000 addr=16 data=261 raw=000105
+COMPUTE wr bank1 t=3015000 addr=15 data=2751 raw=000abf
+COMPUTE wr bank2 t=3015000 addr=14 data=2565 raw=000a05
+COMPUTE wr bank3 t=3015000 addr=13 data=2978 raw=000ba2
+TOPNTT step=159 t=3015000 wr_en=1111 wr_addr=16/15/14/13 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=631/2791/451/538 bin=261/2751/2565/2978 alu=3078/2357/946/1332 rd_addr=30
+ALUDET step=159 pe2=2062/317/184/1699 pe2d=1052/1053/3167/268/1150/1611 pe1d=1320/2732/1679
+ALUPE1 step=159 in=631/2791/451/538 out=703/854/1136/3132 d4=2084/1024/970 mid=1261 sw=0/0/0
+ALUMUL step=159 mul=317/184/1699 tw=2319/461/2522 p=1046/2343/311 en=1/1
+COMPUTE wr bank0 t=3025000 addr=17 data=2357 raw=000935
+COMPUTE wr bank1 t=3025000 addr=16 data=3078 raw=000c06
+COMPUTE wr bank2 t=3025000 addr=15 data=1332 raw=000534
+COMPUTE wr bank3 t=3025000 addr=14 data=946 raw=0003b2
+TOPNTT step=160 t=3025000 wr_en=1111 wr_addr=17/16/15/14 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=24/3133/217/1153 bin=2357/3078/1332/946 alu=785/1046/1124/2243 rd_addr=31
+ALUDET step=160 pe2=1833/596/1399/2254 pe2d=317/184/1053/1699/268/1150 pe1d=2016/256/2543
+ALUPE1 step=160 in=24/3133/217/1153 out=915/1965/38/64 d4=2504/1609/307 mid=2036 sw=0/0/0
+ALUMUL step=160 mul=596/1399/2254 tw=807/1438/2319 p=2881/1648/415 en=1/1
+COMPUTE wr bank0 t=3035000 addr=18 data=1124 raw=000464
+COMPUTE wr bank1 t=3035000 addr=17 data=1046 raw=000416
+COMPUTE wr bank2 t=3035000 addr=16 data=785 raw=000311
+COMPUTE wr bank3 t=3035000 addr=15 data=2243 raw=0008c3
+TOPNTT step=161 t=3035000 wr_en=1111 wr_addr=18/17/16/15 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=2752/138/1335/1483 bin=1124/1046/785/2243 alu=2570/2881/2343/3220 rd_addr=32
+ALUDET step=161 pe2=1554/2051/530/2248 pe2d=596/1399/184/2254/1699/268 pe1d=2850/1878/633
+ALUPE1 step=161 in=2752/138/1335/1483 out=541/0/90/2370 d4=865/1708/2182 mid=2791 sw=0/0/0
+ALUMUL step=161 mul=2051/530/2248 tw=2319/461/2522 p=538/1835/3132 en=1/1
+COMPUTE wr bank0 t=3045000 addr=19 data=3220 raw=000c94
+COMPUTE wr bank1 t=3045000 addr=18 data=2343 raw=000927
+COMPUTE wr bank2 t=3045000 addr=17 data=2881 raw=000b41
+COMPUTE wr bank3 t=3045000 addr=16 data=2570 raw=000a0a
+TOPNTT step=162 t=3045000 wr_en=1111 wr_addr=19/18/17/16 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=1311/1286/945/45 bin=3220/2343/2881/2570 alu=1309/538/1648/311 rd_addr=33
+ALUDET step=162 pe2=392/1850/2112/1786 pe2d=2051/530/1399/2248/2254/1699 pe1d=970/434/744
+ALUPE1 step=162 in=1311/1286/945/45 out=1785/2143/1568/951 d4=45/1787/1837 mid=990 sw=0/0/0
+ALUMUL step=162 mul=1850/2112/1786 tw=807/1438/2319 p=76/2172/939 en=1/1
+COMPUTE wr bank0 t=3055000 addr=20 data=1309 raw=00051d
+COMPUTE wr bank1 t=3055000 addr=19 data=311 raw=000137
+COMPUTE wr bank2 t=3055000 addr=18 data=1648 raw=000670
+COMPUTE wr bank3 t=3055000 addr=17 data=538 raw=00021a
+TOPNTT step=163 t=3055000 wr_en=1111 wr_addr=20/19/18/17 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=473/2681/3124/138 bin=1309/311/1648/538 alu=2062/76/1835/415 rd_addr=34
+ALUDET step=163 pe2=2951/2276/1243/3235 pe2d=1850/2112/530/1786/2248/2254 pe1d=307/1024/2916
+ALUPE1 step=163 in=473/2681/3124/138 out=379/2475/2373/226 d4=703/854/1136 mid=992 sw=0/0/0
+ALUMUL step=163 mul=2276/1243/3235 tw=2319/461/2522 p=30/1327/2624 en=1/1
+COMPUTE wr bank0 t=3065000 addr=21 data=76 raw=00004c
+COMPUTE wr bank1 t=3065000 addr=20 data=2062 raw=00080e
+COMPUTE wr bank2 t=3065000 addr=19 data=415 raw=00019f
+COMPUTE wr bank3 t=3065000 addr=18 data=1835 raw=00072b
+TOPNTT step=164 t=3065000 wr_en=1111 wr_addr=21/20/19/18 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=382/418/285/1269 bin=76/2062/415/1835 alu=1833/30/2172/3132 rd_addr=35
+ALUDET step=164 pe2=916/1394/2458/443 pe2d=2276/1243/2112/3235/1786/2248 pe1d=2182/1609/2274
+ALUPE1 step=164 in=382/418/285/1269 out=1128/2330/183/1838 d4=915/1965/38 mid=2285 sw=0/0/0
+ALUMUL step=164 mul=1394/2458/443 tw=807/1438/2319 p=600/2696/1463 en=1/1
+COMPUTE wr bank0 t=3075000 addr=22 data=2172 raw=00087c
+COMPUTE wr bank1 t=3075000 addr=21 data=30 raw=00001e
+COMPUTE wr bank2 t=3075000 addr=20 data=1833 raw=000729
+COMPUTE wr bank3 t=3075000 addr=19 data=3132 raw=000c3c
+TOPNTT step=165 t=3075000 wr_en=1111 wr_addr=22/21/20/19 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=2594/28/679/1083 bin=2172/30/1833/3132 alu=1554/600/1327/939 rd_addr=36
+ALUDET step=165 pe2=2443/681/1589/455 pe2d=1394/2458/1243/443/3235/1786 pe1d=1837/1708/799
+ALUPE1 step=165 in=2594/28/679/1083 out=134/3074/339/1411 d4=541/0/90 mid=2936 sw=0/0/0
+ALUMUL step=165 mul=681/1589/455 tw=2319/461/2522 p=2851/819/2116 en=1/1
+COMPUTE wr bank0 t=3085000 addr=23 data=939 raw=0003ab
+COMPUTE wr bank1 t=3085000 addr=22 data=1327 raw=00052f
+COMPUTE wr bank2 t=3085000 addr=21 data=600 raw=000258
+COMPUTE wr bank3 t=3085000 addr=20 data=1554 raw=000612
+TOPNTT step=166 t=3085000 wr_en=1111 wr_addr=23/22/21/20 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=2782/2879/2954/2493 bin=939/1327/600/1554 alu=392/2851/2696/2624 rd_addr=37
+ALUDET step=166 pe2=1440/938/2804/2429 pe2d=681/1589/2458/455/443/3235 pe1d=1136/1787/3060
+ALUPE1 step=166 in=2782/2879/2954/2493 out=1998/2508/1713/2725 d4=1785/2143/1568 mid=1239 sw=0/0/0
+ALUMUL step=166 mul=938/2804/2429 tw=807/1438/2319 p=2488/1255/22 en=1/1
+COMPUTE wr bank0 t=3095000 addr=24 data=392 raw=000188
+COMPUTE wr bank1 t=3095000 addr=23 data=2624 raw=000a40
+COMPUTE wr bank2 t=3095000 addr=22 data=2696 raw=000a88
+COMPUTE wr bank3 t=3095000 addr=21 data=2851 raw=000b23
+TOPNTT step=167 t=3095000 wr_en=1111 wr_addr=24/23/22/21 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=1386/704/1563/2028 bin=392/2624/2696/2851 alu=2951/2488/819/1463 rd_addr=38
+ALUDET step=167 pe2=1935/2415/1935/1004 pe2d=938/2804/1589/2429/455/443 pe1d=38/854/3082
+ALUPE1 step=167 in=1386/704/1563/2028 out=3301/2220/2622/2596 d4=379/2475/2373 mid=1137 sw=0/0/0
+ALUMUL step=167 mul=2415/1935/1004 tw=2319/461/2522 p=919/2216/184 en=1/1
+COMPUTE wr bank0 t=3105000 addr=25 data=2488 raw=0009b8
+COMPUTE wr bank1 t=3105000 addr=24 data=2951 raw=000b87
+COMPUTE wr bank2 t=3105000 addr=23 data=1463 raw=0005b7
+COMPUTE wr bank3 t=3105000 addr=22 data=819 raw=000333
+TOPNTT step=168 t=3105000 wr_en=1111 wr_addr=25/24/23/22 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=1853/2011/2294/388 bin=2488/2951/1463/819 alu=916/919/1255/2116 rd_addr=39
+ALUDET step=168 pe2=1964/482/3150/1086 pe2d=2415/1935/2804/1004/2429/455 pe1d=90/1965/1261
+ALUPE1 step=168 in=1853/2011/2294/388 out=2868/2686/3243/758 d4=1128/2330/183 mid=193 sw=0/0/0
+ALUMUL step=168 mul=482/3150/1086 tw=807/1438/2319 p=3012/1779/546 en=1/1
+COMPUTE wr bank0 t=3115000 addr=26 data=1255 raw=0004e7
+COMPUTE wr bank1 t=3115000 addr=25 data=919 raw=000397
+COMPUTE wr bank2 t=3115000 addr=24 data=916 raw=000394
+COMPUTE wr bank3 t=3115000 addr=23 data=2116 raw=000844
+TOPNTT step=169 t=3115000 wr_en=1111 wr_addr=26/25/24/23 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=178/1380/2447/2973 bin=1255/919/916/2116 alu=2443/3012/2216/22 rd_addr=40
+ALUDET step=169 pe2=1427/820/2281/1553 pe2d=482/3150/1935/1086/1004/2429 pe1d=1568/0/2036
+ALUPE1 step=169 in=178/1380/2447/2973 out=3139/1366/1576/381 d4=134/3074/339 mid=2667 sw=0/0/0
+ALUMUL step=169 mul=820/2281/1553 tw=2319/461/2522 p=411/1708/3005 en=1/1
+COMPUTE wr bank0 t=3125000 addr=27 data=22 raw=000016
+COMPUTE wr bank1 t=3125000 addr=26 data=2216 raw=0008a8
+COMPUTE wr bank2 t=3125000 addr=25 data=3012 raw=000bc4
+COMPUTE wr bank3 t=3125000 addr=24 data=2443 raw=00098b
+TOPNTT step=170 t=3125000 wr_en=1111 wr_addr=27/26/25/24 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=1911/1069/780/351 bin=22/2216/3012/2443 alu=1440/411/1779/184 rd_addr=41
+ALUDET step=170 pe2=1729/2135/2728/1377 pe2d=820/2281/3150/1553/1086/1004 pe1d=2373/2143/2791
+ALUPE1 step=170 in=1911/1069/780/351 out=409/2864/1444/1645 d4=1998/2508/1713 mid=2476 sw=0/0/0
+ALUMUL step=170 mul=2135/2728/1377 tw=807/1438/2319 p=207/2303/1070 en=1/1
+COMPUTE wr bank0 t=3135000 addr=28 data=1440 raw=0005a0
+COMPUTE wr bank1 t=3135000 addr=27 data=184 raw=0000b8
+COMPUTE wr bank2 t=3135000 addr=26 data=1779 raw=0006f3
+COMPUTE wr bank3 t=3135000 addr=25 data=411 raw=00019b
+TOPNTT step=171 t=3135000 wr_en=1111 wr_addr=28/27/26/25 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=171/2850/16/2871 bin=1440/184/1779/411 alu=1935/207/1708/546 rd_addr=42
+ALUDET step=171 pe2=1604/360/1859/3308 pe2d=2135/2728/2281/1377/1553/1086 pe1d=183/2475/990
+ALUPE1 step=171 in=171/2850/16/2871 out=2977/512/530/1566 d4=3301/2220/2622 mid=868 sw=0/0/0
+ALUMUL step=171 mul=360/1859/3308 tw=2319/461/2522 p=3232/1200/2497 en=1/1
+COMPUTE wr bank0 t=3145000 addr=29 data=207 raw=0000cf
+COMPUTE wr bank1 t=3145000 addr=28 data=1935 raw=00078f
+COMPUTE wr bank2 t=3145000 addr=27 data=546 raw=000222
+COMPUTE wr bank3 t=3145000 addr=26 data=1708 raw=0006ac
+TOPNTT step=172 t=3145000 wr_en=1111 wr_addr=29/28/27/26 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=982/201/120/1575 bin=207/1935/546/1708 alu=1964/3232/2303/3005 rd_addr=43
+ALUDET step=172 pe2=2253/1679/3074/34 pe2d=360/1859/2728/3308/1377/1553 pe1d=339/2330/992
+ALUPE1 step=172 in=982/201/120/1575 out=3010/710/2230/2532 d4=2868/2686/3243 mid=359 sw=0/0/0
+ALUMUL step=172 mul=1679/3074/34 tw=807/1438/2319 p=731/2827/1594 en=1/1
+COMPUTE wr bank0 t=3155000 addr=30 data=2303 raw=0008ff
+COMPUTE wr bank1 t=3155000 addr=29 data=3232 raw=000ca0
+COMPUTE wr bank2 t=3155000 addr=28 data=1964 raw=0007ac
+COMPUTE wr bank3 t=3155000 addr=27 data=3005 raw=000bbd
+TOPNTT step=173 t=3155000 wr_en=1111 wr_addr=30/29/28/27 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=2292/197/900/487 bin=2303/3232/1964/3005 alu=1427/731/1200/1070 rd_addr=44
+ALUDET step=173 pe2=1096/2094/2205/528 pe2d=1679/3074/1859/34/3308/1377 pe1d=1713/3074/2285
+ALUPE1 step=173 in=2292/197/900/487 out=1758/1196/1742/2751 d4=3139/1366/1576 mid=1654 sw=0/0/0
+ALUMUL step=173 mul=2094/2205/528 tw=2319/461/2522 p=2724/692/1989 en=1/1
+COMPUTE wr bank0 t=3165000 addr=31 data=1070 raw=00042e
+COMPUTE wr bank1 t=3165000 addr=30 data=1200 raw=0004b0
+COMPUTE wr bank2 t=3165000 addr=29 data=731 raw=0002db
+COMPUTE wr bank3 t=3165000 addr=28 data=1427 raw=000593
+TOPNTT step=174 t=3165000 wr_en=1111 wr_addr=31/30/29/28 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=53/2662/2789/2799 bin=1070/1200/731/1427 alu=1729/2724/2827/2497 rd_addr=45
+ALUDET step=174 pe2=2777/1223/91/2020 pe2d=2094/2205/3074/528/34/3308 pe1d=2622/2508/2936
+ALUPE1 step=174 in=53/2662/2789/2799 out=551/888/431/90 d4=409/2864/1444 mid=2642 sw=0/0/0
+ALUMUL step=174 mul=1223/91/2020 tw=807/1438/2319 p=496/2592/1359 en=1/1
+COMPUTE wr bank0 t=3175000 addr=32 data=1729 raw=0006c1
+COMPUTE wr bank1 t=3175000 addr=31 data=2497 raw=0009c1
+COMPUTE wr bank2 t=3175000 addr=30 data=2827 raw=000b0b
+COMPUTE wr bank3 t=3175000 addr=29 data=2724 raw=000aa4
+TOPNTT step=175 t=3175000 wr_en=1111 wr_addr=32/31/30/29 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=1084/873/1784/1432 bin=1729/2497/2827/2724 alu=1604/496/692/1594 rd_addr=46
+ALUDET step=175 pe2=588/499/2551/1077 pe2d=1223/91/2205/2020/528/34 pe1d=3243/2220/1239
+ALUPE1 step=175 in=1084/873/1784/1432 out=1596/342/696/607 d4=2977/512/530 mid=3184 sw=0/0/0
+ALUMUL step=175 mul=499/2551/1077 tw=2319/461/2522 p=2901/869/2166 en=1/1
+COMPUTE wr bank0 t=3185000 addr=33 data=496 raw=0001f0
+COMPUTE wr bank1 t=3185000 addr=32 data=1604 raw=000644
+COMPUTE wr bank2 t=3185000 addr=31 data=1594 raw=00063a
+COMPUTE wr bank3 t=3185000 addr=30 data=692 raw=0002b4
+TOPNTT step=176 t=3185000 wr_en=1111 wr_addr=33/32/31/30 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=2453/1794/2129/694 bin=496/1604/1594/692 alu=2253/2901/2592/1989 rd_addr=47
+ALUDET step=176 pe2=3301/767/437/677 pe2d=499/2551/91/1077/2020/528 pe1d=1576/2686/1137
+ALUPE1 step=176 in=2453/1794/2129/694 out=1421/1066/1961/1812 d4=3010/710/2230 mid=1596 sw=0/0/0
+ALUMUL step=176 mul=767/437/677 tw=807/1438/2319 p=1020/3116/1883 en=1/1
+COMPUTE wr bank0 t=3195000 addr=34 data=2592 raw=000a20
+COMPUTE wr bank1 t=3195000 addr=33 data=2901 raw=000b55
+COMPUTE wr bank2 t=3195000 addr=32 data=2253 raw=0008cd
+COMPUTE wr bank3 t=3195000 addr=31 data=1989 raw=0007c5
+TOPNTT step=177 t=3195000 wr_en=1111 wr_addr=34/33/32/31 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=3205/1549/2668/2377 bin=2592/2901/2253/1989 alu=1096/1020/869/1359 rd_addr=48
+ALUDET step=177 pe2=80/2233/2897/1626 pe2d=767/437/2551/677/1077/2020 pe1d=1444/1366/193
+ALUPE1 step=177 in=3205/1549/2668/2377 out=1434/2817/2979/3174 d4=1758/1196/1742 mid=1385 sw=0/0/0
+ALUMUL step=177 mul=2233/2897/1626 tw=2319/461/2522 p=2393/361/1658 en=1/1
+COMPUTE wr bank0 t=3205000 addr=35 data=1359 raw=00054f
+COMPUTE wr bank1 t=3205000 addr=34 data=869 raw=000365
+COMPUTE wr bank2 t=3205000 addr=33 data=1020 raw=0003fc
+COMPUTE wr bank3 t=3205000 addr=32 data=1096 raw=000448
+TOPNTT step=178 t=3205000 wr_en=1111 wr_addr=35/34/33/32 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=2511/852/615/657 bin=1359/869/1020/1096 alu=2777/2393/3116/2166 rd_addr=49
+ALUDET step=178 pe2=1860/2021/1150/209 pe2d=2233/2897/437/1626/677/1077 pe1d=530/2864/2667
+ALUPE1 step=178 in=2511/852/615/657 out=2291/1244/162/2699 d4=551/888/431 mid=550 sw=0/0/0
+ALUMUL step=178 mul=2021/1150/209 tw=807/1438/2319 p=1544/311/2407 en=1/1
+COMPUTE wr bank0 t=3215000 addr=36 data=2777 raw=000ad9
+COMPUTE wr bank1 t=3215000 addr=35 data=2166 raw=000876
+COMPUTE wr bank2 t=3215000 addr=34 data=3116 raw=000c2c
+COMPUTE wr bank3 t=3215000 addr=33 data=2393 raw=000959
+TOPNTT step=179 t=3215000 wr_en=1111 wr_addr=36/35/34/33 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=3198/3019/237/2275 bin=2777/2166/3116/2393 alu=588/1544/361/1883 rd_addr=50
+ALUDET step=179 pe2=1477/2458/281/2613 pe2d=2021/1150/2897/209/1626/677 pe1d=2230/512/2476
+ALUPE1 step=179 in=3198/3019/237/2275 out=1272/1963/1933/1030 d4=1596/342/696 mid=2915 sw=0/0/0
+ALUMUL step=179 mul=2458/281/2613 tw=2319/461/2522 p=1885/3182/1150 en=1/1
+COMPUTE wr bank0 t=3225000 addr=37 data=1544 raw=000608
+COMPUTE wr bank1 t=3225000 addr=36 data=588 raw=00024c
+COMPUTE wr bank2 t=3225000 addr=35 data=1883 raw=00075b
+COMPUTE wr bank3 t=3225000 addr=34 data=361 raw=000169
+TOPNTT step=180 t=3225000 wr_en=1111 wr_addr=37/36/35/34 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=1582/3313/3284/1881 bin=1544/588/1883/361 alu=3301/1885/311/1658 rd_addr=51
+ALUDET step=180 pe2=2384/1565/1496/2195 pe2d=2458/281/1150/2613/209/1626 pe1d=1742/710/868
+ALUPE1 step=180 in=1582/3313/3284/1881 out=1563/2419/948/257 d4=1421/1066/1961 mid=1762 sw=0/0/0
+ALUMUL step=180 mul=1565/1496/2195 tw=807/1438/2319 p=2068/835/2931 en=1/1
+COMPUTE wr bank0 t=3235000 addr=38 data=311 raw=000137
+COMPUTE wr bank1 t=3235000 addr=37 data=1885 raw=00075d
+COMPUTE wr bank2 t=3235000 addr=36 data=3301 raw=000ce5
+COMPUTE wr bank3 t=3235000 addr=35 data=1658 raw=00067a
+TOPNTT step=181 t=3235000 wr_en=1111 wr_addr=38/37/36/35 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=1990/366/1121/3220 bin=311/1885/3301/1658 alu=80/2068/3182/2407 rd_addr=52
+COMPUTE wr bank0 t=3245000 addr=39 data=2407 raw=000967
+COMPUTE wr bank1 t=3245000 addr=38 data=3182 raw=000c6e
+COMPUTE wr bank2 t=3245000 addr=37 data=2068 raw=000814
+COMPUTE wr bank3 t=3245000 addr=36 data=80 raw=000050
+TOPNTT step=182 t=3245000 wr_en=1111 wr_addr=39/38/37/36 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=653/2445/2624/3105 bin=2407/3182/2068/80 alu=1860/1377/835/1150 rd_addr=53
+COMPUTE wr bank0 t=3255000 addr=40 data=1860 raw=000744
+COMPUTE wr bank1 t=3255000 addr=39 data=1150 raw=00047e
+COMPUTE wr bank2 t=3255000 addr=38 data=835 raw=000343
+COMPUTE wr bank3 t=3255000 addr=37 data=1377 raw=000561
+TOPNTT step=183 t=3255000 wr_en=1111 wr_addr=40/39/38/37 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=782/1042/2005/836 bin=1860/1150/835/1377 alu=1477/627/2674/2931 rd_addr=54
+COMPUTE wr bank0 t=3265000 addr=41 data=627 raw=000273
+COMPUTE wr bank1 t=3265000 addr=40 data=1477 raw=0005c5
+COMPUTE wr bank2 t=3265000 addr=39 data=2931 raw=000b73
+COMPUTE wr bank3 t=3265000 addr=38 data=2674 raw=000a72
+TOPNTT step=184 t=3265000 wr_en=1111 wr_addr=41/40/39/38 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=3053/1577/1964/1000 bin=627/1477/2931/2674 alu=2384/2774/2723/642 rd_addr=55
+COMPUTE wr bank0 t=3275000 addr=42 data=2723 raw=000aa3
+COMPUTE wr bank1 t=3275000 addr=41 data=2774 raw=000ad6
+COMPUTE wr bank2 t=3275000 addr=40 data=2384 raw=000950
+COMPUTE wr bank3 t=3275000 addr=39 data=642 raw=000282
+TOPNTT step=185 t=3275000 wr_en=1111 wr_addr=42/41/40/39 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=2903/1718/2889/1781 bin=2723/2774/2384/642 alu=969/1151/742/1490 rd_addr=56
+COMPUTE wr bank0 t=3285000 addr=43 data=1490 raw=0005d2
+COMPUTE wr bank1 t=3285000 addr=42 data=742 raw=0002e6
+COMPUTE wr bank2 t=3285000 addr=41 data=1151 raw=00047f
+COMPUTE wr bank3 t=3285000 addr=40 data=969 raw=0003c9
+TOPNTT step=186 t=3285000 wr_en=1111 wr_addr=43/42/41/40 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=3111/635/450/963 bin=1490/742/1151/969 alu=2908/2266/3247/2039 rd_addr=57
+COMPUTE wr bank0 t=3295000 addr=44 data=2908 raw=000b5c
+COMPUTE wr bank1 t=3295000 addr=43 data=2039 raw=0007f7
+COMPUTE wr bank2 t=3295000 addr=42 data=3247 raw=000caf
+COMPUTE wr bank3 t=3295000 addr=41 data=2266 raw=0008da
+TOPNTT step=187 t=3295000 wr_en=1111 wr_addr=44/43/42/41 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=2896/3188/458/1679 bin=2908/2039/3247/2266 alu=461/1675/234/2014 rd_addr=58
+COMPUTE wr bank0 t=3305000 addr=45 data=1675 raw=00068b
+COMPUTE wr bank1 t=3305000 addr=44 data=461 raw=0001cd
+COMPUTE wr bank2 t=3305000 addr=43 data=2014 raw=0007de
+COMPUTE wr bank3 t=3305000 addr=42 data=234 raw=0000ea
+TOPNTT step=188 t=3305000 wr_en=1111 wr_addr=45/44/43/42 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=2182/3096/3119/2187 bin=1675/461/2014/234 alu=103/1758/442/1531 rd_addr=59
+COMPUTE wr bank0 t=3315000 addr=46 data=442 raw=0001ba
+COMPUTE wr bank1 t=3315000 addr=45 data=1758 raw=0006de
+COMPUTE wr bank2 t=3315000 addr=44 data=103 raw=000067
+COMPUTE wr bank3 t=3315000 addr=43 data=1531 raw=0005fb
+TOPNTT step=189 t=3315000 wr_en=1111 wr_addr=46/45/44/43 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=1688/535/1342/2624 bin=442/1758/103/1531 alu=3282/2199/3055/2538 rd_addr=60
+TAIL ctrl t=3315000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=60 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=3325000 addr=47 data=2538 raw=0009ea
+COMPUTE wr bank1 t=3325000 addr=46 data=3055 raw=000bef
+COMPUTE wr bank2 t=3325000 addr=45 data=2199 raw=000897
+COMPUTE wr bank3 t=3325000 addr=44 data=3282 raw=000cd2
+TOPNTT step=190 t=3325000 wr_en=1111 wr_addr=47/46/45/44 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=1253/2228/2459/82 bin=2538/3055/2199/3282 alu=1991/1250/966/1023 rd_addr=61
+TAIL ctrl t=3325000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=61 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=3335000 addr=48 data=1991 raw=0007c7
+COMPUTE wr bank1 t=3335000 addr=47 data=1023 raw=0003ff
+COMPUTE wr bank2 t=3335000 addr=46 data=966 raw=0003c6
+COMPUTE wr bank3 t=3335000 addr=45 data=1250 raw=0004e2
+TOPNTT step=191 t=3335000 wr_en=1111 wr_addr=48/47/46/45 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=480/1211/2226/240 bin=1991/1023/966/1250 alu=1350/758/2547/3062 rd_addr=62
+TAIL ctrl t=3335000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=62 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=3345000 addr=49 data=758 raw=0002f6
+COMPUTE wr bank1 t=3345000 addr=48 data=1350 raw=000546
+COMPUTE wr bank2 t=3345000 addr=47 data=3062 raw=000bf6
+COMPUTE wr bank3 t=3345000 addr=46 data=2547 raw=0009f3
+TOPNTT step=192 t=3345000 wr_en=1111 wr_addr=49/48/47/46 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=324/1360/1799/1306 bin=758/1350/3062/2547 alu=2515/2647/2854/515 rd_addr=63
+TAIL ctrl t=3345000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=63 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=3355000 addr=50 data=2854 raw=000b26
+COMPUTE wr bank1 t=3355000 addr=49 data=2647 raw=000a57
+COMPUTE wr bank2 t=3355000 addr=48 data=2515 raw=0009d3
+COMPUTE wr bank3 t=3355000 addr=47 data=515 raw=000203
+TOPNTT step=193 t=3355000 wr_en=1111 wr_addr=50/49/48/47 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=2601/1887/3110/1185 bin=2854/2647/2515/515 alu=842/1282/615/1621 rd_addr=0
+TAIL ctrl t=3355000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=0000
+COMPUTE wr bank0 t=3365000 addr=51 data=1621 raw=000655
+COMPUTE wr bank1 t=3365000 addr=50 data=615 raw=000267
+COMPUTE wr bank2 t=3365000 addr=49 data=1282 raw=000502
+COMPUTE wr bank3 t=3365000 addr=48 data=842 raw=00034a
+TOPNTT step=194 t=3365000 wr_en=1111 wr_addr=51/50/49/48 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=3328/3/523/2824 bin=1621/615/1282/842 alu=3039/2139/49/1912 rd_addr=1
+COMPUTE wr bank0 t=3375000 addr=52 data=3039 raw=000bdf
+COMPUTE wr bank1 t=3375000 addr=51 data=1912 raw=000778
+COMPUTE wr bank2 t=3375000 addr=50 data=49 raw=000031
+COMPUTE wr bank3 t=3375000 addr=49 data=2139 raw=00085b
+TOPNTT step=195 t=3375000 wr_en=1111 wr_addr=52/51/50/49 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=2095/1300/2619/792 bin=3039/1912/49/2139 alu=334/1806/107/2145 rd_addr=2
+COMPUTE wr bank0 t=3385000 addr=53 data=1806 raw=00070e
+COMPUTE wr bank1 t=3385000 addr=52 data=334 raw=00014e
+COMPUTE wr bank2 t=3385000 addr=51 data=2145 raw=000861
+COMPUTE wr bank3 t=3385000 addr=50 data=107 raw=00006b
+TOPNTT step=196 t=3385000 wr_en=1111 wr_addr=53/52/51/50 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=862/2597/1386/2089 bin=1806/334/2145/107 alu=234/1631/573/1404 rd_addr=3
+COMPUTE wr bank0 t=3395000 addr=54 data=573 raw=00023d
+COMPUTE wr bank1 t=3395000 addr=53 data=1631 raw=00065f
+COMPUTE wr bank2 t=3395000 addr=52 data=234 raw=0000ea
+COMPUTE wr bank3 t=3395000 addr=51 data=1404 raw=00057c
+TOPNTT step=197 t=3395000 wr_en=1111 wr_addr=54/53/52/51 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=2958/565/153/57 bin=573/1631/234/1404 alu=3155/2330/2928/2669 rd_addr=4
+COMPUTE wr bank0 t=3405000 addr=55 data=2669 raw=000a6d
+COMPUTE wr bank1 t=3405000 addr=54 data=2928 raw=000b70
+COMPUTE wr bank2 t=3405000 addr=53 data=2330 raw=00091a
+COMPUTE wr bank3 t=3405000 addr=52 data=3155 raw=000c53
+TOPNTT step=198 t=3405000 wr_en=1111 wr_addr=55/54/53/52 cnt4=0/3/2/1 sw=0000 tw=807/1438/2319 ain=1047/2316/1571/1808 bin=2669/2928/2330/3155 alu=2122/1123/1097/896 rd_addr=5
+COMPUTE wr bank0 t=3415000 addr=56 data=2122 raw=00084a
+COMPUTE wr bank1 t=3415000 addr=55 data=896 raw=000380
+COMPUTE wr bank2 t=3415000 addr=54 data=1097 raw=000449
+COMPUTE wr bank3 t=3415000 addr=53 data=1123 raw=000463
+TOPNTT step=199 t=3415000 wr_en=1111 wr_addr=56/55/54/53 cnt4=1/0/3/2 sw=0000 tw=2319/461/2522 ain=3143/284/338/3105 bin=2122/896/1097/1123 alu=1223/889/2420/3193 rd_addr=6
+COMPUTE wr bank0 t=3425000 addr=57 data=889 raw=000379
+COMPUTE wr bank1 t=3425000 addr=56 data=1223 raw=0004c7
+COMPUTE wr bank2 t=3425000 addr=55 data=3193 raw=000c79
+COMPUTE wr bank3 t=3425000 addr=54 data=2420 raw=000974
+TOPNTT step=200 t=3425000 wr_en=1111 wr_addr=57/56/55/54 cnt4=2/1/0/3 sw=0000 tw=807/1438/2319 ain=1910/1581/2434/1073 bin=889/1223/3193/2420 alu=2646/2520/2985/388 rd_addr=7
+COMPUTE wr bank0 t=3435000 addr=58 data=2985 raw=000ba9
+COMPUTE wr bank1 t=3435000 addr=57 data=2520 raw=0009d8
+COMPUTE wr bank2 t=3435000 addr=56 data=2646 raw=000a56
+COMPUTE wr bank3 t=3435000 addr=55 data=388 raw=000184
+TOPNTT step=201 t=3435000 wr_en=1111 wr_addr=58/57/56/55 cnt4=3/2/1/0 sw=0000 tw=2319/461/2522 ain=677/2878/1201/2370 bin=2985/2520/2646/388 alu=715/1413/488/1752 rd_addr=8
+COMPUTE wr bank0 t=3445000 addr=59 data=1752 raw=0006d8
+COMPUTE wr bank1 t=3445000 addr=58 data=488 raw=0001e8
+COMPUTE wr bank2 t=3445000 addr=57 data=1413 raw=000585
+COMPUTE wr bank3 t=3445000 addr=56 data=715 raw=0002cb
+TOPNTT step=202 t=3445000 wr_en=1111 wr_addr=59/58/57/56 cnt4=0/3/2/1 sw=0000 tw=0/927/927 ain=130/3205/654/2697 bin=1752/488/1413/715 alu=3170/2012/180/1785 rd_addr=9
+COMPUTE wr bank0 t=3455000 addr=60 data=3170 raw=000c62
+COMPUTE wr bank1 t=3455000 addr=59 data=1785 raw=0006f9
+COMPUTE wr bank2 t=3455000 addr=58 data=180 raw=0000b4
+COMPUTE wr bank3 t=3455000 addr=57 data=2012 raw=0007dc
+TOPNTT step=203 t=3455000 wr_en=1111 wr_addr=60/59/58/57 cnt4=1/0/3/2 sw=0000 tw=0/927/927 ain=2226/1173/2750/665 bin=3170/1785/180/2012 alu=207/1937/3309/2276 rd_addr=10
+COMPUTE wr bank0 t=3465000 addr=61 data=1937 raw=000791
+COMPUTE wr bank1 t=3465000 addr=60 data=207 raw=0000cf
+COMPUTE wr bank2 t=3465000 addr=59 data=2276 raw=0008e4
+COMPUTE wr bank3 t=3465000 addr=58 data=3309 raw=000ced
+TOPNTT step=204 t=3465000 wr_en=1111 wr_addr=61/60/59/58 cnt4=2/1/0/3 sw=0000 tw=0/927/927 ain=993/2470/1517/1962 bin=1937/207/2276/3309 alu=365/1504/704/1277 rd_addr=11
+COMPUTE wr bank0 t=3475000 addr=62 data=704 raw=0002c0
+COMPUTE wr bank1 t=3475000 addr=61 data=1504 raw=0005e0
+COMPUTE wr bank2 t=3475000 addr=60 data=365 raw=00016d
+COMPUTE wr bank3 t=3475000 addr=59 data=1277 raw=0004fd
+TOPNTT step=205 t=3475000 wr_en=1111 wr_addr=62/61/60/59 cnt4=3/2/1/0 sw=0000 tw=0/927/927 ain=3089/438/284/3259 bin=704/1504/365/1277 alu=3028/2461/2801/2800 rd_addr=12
+COMPUTE wr bank0 t=3485000 addr=63 data=2800 raw=000af0
+COMPUTE wr bank1 t=3485000 addr=62 data=2801 raw=000af1
+COMPUTE wr bank2 t=3485000 addr=61 data=2461 raw=00099d
+COMPUTE wr bank3 t=3485000 addr=60 data=3028 raw=000bd4
+TOPNTT step=206 t=3485000 wr_en=1111 wr_addr=63/62/61/60 cnt4=0/3/2/1 sw=1000 tw=0/927/927 ain=1178/2189/1702/1681 bin=2800/2801/2461/3028 alu=1/996/1228/769 rd_addr=13
+COMPUTE wr bank0 t=3495000 addr=0 data=1 raw=000001
+COMPUTE wr bank1 t=3495000 addr=63 data=769 raw=000301
+COMPUTE wr bank2 t=3495000 addr=62 data=1228 raw=0004cc
+COMPUTE wr bank3 t=3495000 addr=61 data=996 raw=0003e4
+TOPNTT step=207 t=3495000 wr_en=1111 wr_addr=0/63/62/61 cnt4=1/0/3/2 sw=1100 tw=0/927/927 ain=3274/157/469/2978 bin=1/769/1228/996 alu=33/9/2293/3324 rd_addr=14
+COMPUTE wr bank0 t=3505000 addr=1 data=33 raw=000021
+COMPUTE wr bank1 t=3505000 addr=0 data=9 raw=000009
+COMPUTE wr bank2 t=3505000 addr=63 data=3324 raw=000cfc
+COMPUTE wr bank3 t=3505000 addr=62 data=2293 raw=0008f5
+TOPNTT step=208 t=3505000 wr_en=1111 wr_addr=1/0/63/62 cnt4=2/1/0/3 sw=1110 tw=0/927/927 ain=2041/1454/2565/946 bin=33/9/3324/2293 alu=65/41/129/261 rd_addr=15
+COMPUTE wr bank0 t=3515000 addr=2 data=65 raw=000041
+COMPUTE wr bank1 t=3515000 addr=1 data=41 raw=000029
+COMPUTE wr bank2 t=3515000 addr=0 data=129 raw=000081
+COMPUTE wr bank3 t=3515000 addr=63 data=261 raw=000105
+TOPNTT step=209 t=3515000 wr_en=1111 wr_addr=2/1/0/63 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=808/2751/1332/2243 bin=65/41/129/261 alu=97/73/161/137 rd_addr=16
+COMPUTE wr bank0 t=3525000 addr=3 data=97 raw=000061
+COMPUTE wr bank1 t=3525000 addr=2 data=73 raw=000049
+COMPUTE wr bank2 t=3525000 addr=1 data=161 raw=0000a1
+COMPUTE wr bank3 t=3525000 addr=0 data=137 raw=000089
+TOPNTT step=210 t=3525000 wr_en=1111 wr_addr=3/2/1/0 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=261/3078/785/2570 bin=97/73/161/137 alu=17/105/193/169 rd_addr=17
+COMPUTE wr bank0 t=3535000 addr=4 data=17 raw=000011
+COMPUTE wr bank1 t=3535000 addr=3 data=105 raw=000069
+COMPUTE wr bank2 t=3535000 addr=2 data=193 raw=0000c1
+COMPUTE wr bank3 t=3535000 addr=1 data=169 raw=0000a9
+TOPNTT step=211 t=3535000 wr_en=1111 wr_addr=4/3/2/1 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=2357/1046/2881/538 bin=17/105/193/169 alu=49/25/225/201 rd_addr=18
+COMPUTE wr bank0 t=3545000 addr=5 data=49 raw=000031
+COMPUTE wr bank1 t=3545000 addr=4 data=25 raw=000019
+COMPUTE wr bank2 t=3545000 addr=3 data=225 raw=0000e1
+COMPUTE wr bank3 t=3545000 addr=2 data=201 raw=0000c9
+TOPNTT step=212 t=3545000 wr_en=1111 wr_addr=5/4/3/2 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=1124/2343/1648/1835 bin=49/25/225/201 alu=81/57/145/233 rd_addr=19
+COMPUTE wr bank0 t=3555000 addr=6 data=81 raw=000051
+COMPUTE wr bank1 t=3555000 addr=5 data=57 raw=000039
+COMPUTE wr bank2 t=3555000 addr=4 data=145 raw=000091
+COMPUTE wr bank3 t=3555000 addr=3 data=233 raw=0000e9
+TOPNTT step=213 t=3555000 wr_en=1111 wr_addr=6/5/4/3 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=3220/311/415/3132 bin=81/57/145/233 alu=113/89/177/153 rd_addr=20
+COMPUTE wr bank0 t=3565000 addr=7 data=113 raw=000071
+COMPUTE wr bank1 t=3565000 addr=6 data=89 raw=000059
+COMPUTE wr bank2 t=3565000 addr=5 data=177 raw=0000b1
+COMPUTE wr bank3 t=3565000 addr=4 data=153 raw=000099
+TOPNTT step=214 t=3565000 wr_en=1111 wr_addr=7/6/5/4 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=1309/2062/1833/1554 bin=113/89/177/153 alu=3/121/209/185 rd_addr=21
+COMPUTE wr bank0 t=3575000 addr=8 data=3 raw=000003
+COMPUTE wr bank1 t=3575000 addr=7 data=121 raw=000079
+COMPUTE wr bank2 t=3575000 addr=6 data=209 raw=0000d1
+COMPUTE wr bank3 t=3575000 addr=5 data=185 raw=0000b9
+TOPNTT step=215 t=3575000 wr_en=1111 wr_addr=8/7/6/5 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=76/30/600/2851 bin=3/121/209/185 alu=35/11/241/217 rd_addr=22
+COMPUTE wr bank0 t=3585000 addr=9 data=35 raw=000023
+COMPUTE wr bank1 t=3585000 addr=8 data=11 raw=00000b
+COMPUTE wr bank2 t=3585000 addr=7 data=241 raw=0000f1
+COMPUTE wr bank3 t=3585000 addr=6 data=217 raw=0000d9
+TOPNTT step=216 t=3585000 wr_en=1111 wr_addr=9/8/7/6 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=2172/1327/2696/819 bin=35/11/241/217 alu=67/43/131/249 rd_addr=23
+COMPUTE wr bank0 t=3595000 addr=10 data=67 raw=000043
+COMPUTE wr bank1 t=3595000 addr=9 data=43 raw=00002b
+COMPUTE wr bank2 t=3595000 addr=8 data=131 raw=000083
+COMPUTE wr bank3 t=3595000 addr=7 data=249 raw=0000f9
+TOPNTT step=217 t=3595000 wr_en=1111 wr_addr=10/9/8/7 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=939/2624/1463/2116 bin=67/43/131/249 alu=99/75/163/139 rd_addr=24
+COMPUTE wr bank0 t=3605000 addr=11 data=99 raw=000063
+COMPUTE wr bank1 t=3605000 addr=10 data=75 raw=00004b
+COMPUTE wr bank2 t=3605000 addr=9 data=163 raw=0000a3
+COMPUTE wr bank3 t=3605000 addr=8 data=139 raw=00008b
+TOPNTT step=218 t=3605000 wr_en=1111 wr_addr=11/10/9/8 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=392/2951/916/2443 bin=99/75/163/139 alu=19/107/195/171 rd_addr=25
+COMPUTE wr bank0 t=3615000 addr=12 data=19 raw=000013
+COMPUTE wr bank1 t=3615000 addr=11 data=107 raw=00006b
+COMPUTE wr bank2 t=3615000 addr=10 data=195 raw=0000c3
+COMPUTE wr bank3 t=3615000 addr=9 data=171 raw=0000ab
+TOPNTT step=219 t=3615000 wr_en=1111 wr_addr=12/11/10/9 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=2488/919/3012/411 bin=19/107/195/171 alu=51/27/227/203 rd_addr=26
+COMPUTE wr bank0 t=3625000 addr=13 data=51 raw=000033
+COMPUTE wr bank1 t=3625000 addr=12 data=27 raw=00001b
+COMPUTE wr bank2 t=3625000 addr=11 data=227 raw=0000e3
+COMPUTE wr bank3 t=3625000 addr=10 data=203 raw=0000cb
+TOPNTT step=220 t=3625000 wr_en=1111 wr_addr=13/12/11/10 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=1255/2216/1779/1708 bin=51/27/227/203 alu=83/59/147/235 rd_addr=27
+COMPUTE wr bank0 t=3635000 addr=14 data=83 raw=000053
+COMPUTE wr bank1 t=3635000 addr=13 data=59 raw=00003b
+COMPUTE wr bank2 t=3635000 addr=12 data=147 raw=000093
+COMPUTE wr bank3 t=3635000 addr=11 data=235 raw=0000eb
+TOPNTT step=221 t=3635000 wr_en=1111 wr_addr=14/13/12/11 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=22/184/546/3005 bin=83/59/147/235 alu=115/91/179/155 rd_addr=28
+COMPUTE wr bank0 t=3645000 addr=15 data=115 raw=000073
+COMPUTE wr bank1 t=3645000 addr=14 data=91 raw=00005b
+COMPUTE wr bank2 t=3645000 addr=13 data=179 raw=0000b3
+COMPUTE wr bank3 t=3645000 addr=12 data=155 raw=00009b
+TOPNTT step=222 t=3645000 wr_en=1111 wr_addr=15/14/13/12 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=1440/1935/1964/1427 bin=115/91/179/155 alu=5/123/211/187 rd_addr=29
+COMPUTE wr bank0 t=3655000 addr=16 data=5 raw=000005
+COMPUTE wr bank1 t=3655000 addr=15 data=123 raw=00007b
+COMPUTE wr bank2 t=3655000 addr=14 data=211 raw=0000d3
+COMPUTE wr bank3 t=3655000 addr=13 data=187 raw=0000bb
+TOPNTT step=223 t=3655000 wr_en=1111 wr_addr=16/15/14/13 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=207/3232/731/2724 bin=5/123/211/187 alu=37/13/243/219 rd_addr=30
+COMPUTE wr bank0 t=3665000 addr=17 data=37 raw=000025
+COMPUTE wr bank1 t=3665000 addr=16 data=13 raw=00000d
+COMPUTE wr bank2 t=3665000 addr=15 data=243 raw=0000f3
+COMPUTE wr bank3 t=3665000 addr=14 data=219 raw=0000db
+TOPNTT step=224 t=3665000 wr_en=1111 wr_addr=17/16/15/14 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=2303/1200/2827/692 bin=37/13/243/219 alu=69/45/133/251 rd_addr=31
+COMPUTE wr bank0 t=3675000 addr=18 data=69 raw=000045
+COMPUTE wr bank1 t=3675000 addr=17 data=45 raw=00002d
+COMPUTE wr bank2 t=3675000 addr=16 data=133 raw=000085
+COMPUTE wr bank3 t=3675000 addr=15 data=251 raw=0000fb
+TOPNTT step=225 t=3675000 wr_en=1111 wr_addr=18/17/16/15 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=1070/2497/1594/1989 bin=69/45/133/251 alu=101/77/165/141 rd_addr=32
+COMPUTE wr bank0 t=3685000 addr=19 data=101 raw=000065
+COMPUTE wr bank1 t=3685000 addr=18 data=77 raw=00004d
+COMPUTE wr bank2 t=3685000 addr=17 data=165 raw=0000a5
+COMPUTE wr bank3 t=3685000 addr=16 data=141 raw=00008d
+TOPNTT step=226 t=3685000 wr_en=1111 wr_addr=19/18/17/16 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=1729/1604/2253/1096 bin=101/77/165/141 alu=21/109/197/173 rd_addr=33
+COMPUTE wr bank0 t=3695000 addr=20 data=21 raw=000015
+COMPUTE wr bank1 t=3695000 addr=19 data=109 raw=00006d
+COMPUTE wr bank2 t=3695000 addr=18 data=197 raw=0000c5
+COMPUTE wr bank3 t=3695000 addr=17 data=173 raw=0000ad
+TOPNTT step=227 t=3695000 wr_en=1111 wr_addr=20/19/18/17 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=496/2901/1020/2393 bin=21/109/197/173 alu=53/29/229/205 rd_addr=34
+COMPUTE wr bank0 t=3705000 addr=21 data=53 raw=000035
+COMPUTE wr bank1 t=3705000 addr=20 data=29 raw=00001d
+COMPUTE wr bank2 t=3705000 addr=19 data=229 raw=0000e5
+COMPUTE wr bank3 t=3705000 addr=18 data=205 raw=0000cd
+TOPNTT step=228 t=3705000 wr_en=1111 wr_addr=21/20/19/18 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=2592/869/3116/361 bin=53/29/229/205 alu=85/61/149/237 rd_addr=35
+COMPUTE wr bank0 t=3715000 addr=22 data=85 raw=000055
+COMPUTE wr bank1 t=3715000 addr=21 data=61 raw=00003d
+COMPUTE wr bank2 t=3715000 addr=20 data=149 raw=000095
+COMPUTE wr bank3 t=3715000 addr=19 data=237 raw=0000ed
+TOPNTT step=229 t=3715000 wr_en=1111 wr_addr=22/21/20/19 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=1359/2166/1883/1658 bin=85/61/149/237 alu=117/93/181/157 rd_addr=36
+COMPUTE wr bank0 t=3725000 addr=23 data=117 raw=000075
+COMPUTE wr bank1 t=3725000 addr=22 data=93 raw=00005d
+COMPUTE wr bank2 t=3725000 addr=21 data=181 raw=0000b5
+COMPUTE wr bank3 t=3725000 addr=20 data=157 raw=00009d
+TOPNTT step=230 t=3725000 wr_en=1111 wr_addr=23/22/21/20 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=2777/588/3301/80 bin=117/93/181/157 alu=7/125/213/189 rd_addr=37
+COMPUTE wr bank0 t=3735000 addr=24 data=7 raw=000007
+COMPUTE wr bank1 t=3735000 addr=23 data=125 raw=00007d
+COMPUTE wr bank2 t=3735000 addr=22 data=213 raw=0000d5
+COMPUTE wr bank3 t=3735000 addr=21 data=189 raw=0000bd
+TOPNTT step=231 t=3735000 wr_en=1111 wr_addr=24/23/22/21 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=1544/1885/2068/1377 bin=7/125/213/189 alu=39/15/245/221 rd_addr=38
+COMPUTE wr bank0 t=3745000 addr=25 data=39 raw=000027
+COMPUTE wr bank1 t=3745000 addr=24 data=15 raw=00000f
+COMPUTE wr bank2 t=3745000 addr=23 data=245 raw=0000f5
+COMPUTE wr bank3 t=3745000 addr=22 data=221 raw=0000dd
+TOPNTT step=232 t=3745000 wr_en=1111 wr_addr=25/24/23/22 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=311/3182/835/2674 bin=39/15/245/221 alu=71/47/135/253 rd_addr=39
+COMPUTE wr bank0 t=3755000 addr=26 data=71 raw=000047
+COMPUTE wr bank1 t=3755000 addr=25 data=47 raw=00002f
+COMPUTE wr bank2 t=3755000 addr=24 data=135 raw=000087
+COMPUTE wr bank3 t=3755000 addr=23 data=253 raw=0000fd
+TOPNTT step=233 t=3755000 wr_en=1111 wr_addr=26/25/24/23 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=2407/1150/2931/642 bin=71/47/135/253 alu=103/79/167/143 rd_addr=40
+COMPUTE wr bank0 t=3765000 addr=27 data=103 raw=000067
+COMPUTE wr bank1 t=3765000 addr=26 data=79 raw=00004f
+COMPUTE wr bank2 t=3765000 addr=25 data=167 raw=0000a7
+COMPUTE wr bank3 t=3765000 addr=24 data=143 raw=00008f
+TOPNTT step=234 t=3765000 wr_en=1111 wr_addr=27/26/25/24 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=1860/1477/2384/969 bin=103/79/167/143 alu=23/111/199/175 rd_addr=41
+COMPUTE wr bank0 t=3775000 addr=28 data=23 raw=000017
+COMPUTE wr bank1 t=3775000 addr=27 data=111 raw=00006f
+COMPUTE wr bank2 t=3775000 addr=26 data=199 raw=0000c7
+COMPUTE wr bank3 t=3775000 addr=25 data=175 raw=0000af
+TOPNTT step=235 t=3775000 wr_en=1111 wr_addr=28/27/26/25 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=627/2774/1151/2266 bin=23/111/199/175 alu=55/31/231/207 rd_addr=42
+COMPUTE wr bank0 t=3785000 addr=29 data=55 raw=000037
+COMPUTE wr bank1 t=3785000 addr=28 data=31 raw=00001f
+COMPUTE wr bank2 t=3785000 addr=27 data=231 raw=0000e7
+COMPUTE wr bank3 t=3785000 addr=26 data=207 raw=0000cf
+TOPNTT step=236 t=3785000 wr_en=1111 wr_addr=29/28/27/26 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=2723/742/3247/234 bin=55/31/231/207 alu=87/63/151/239 rd_addr=43
+COMPUTE wr bank0 t=3795000 addr=30 data=87 raw=000057
+COMPUTE wr bank1 t=3795000 addr=29 data=63 raw=00003f
+COMPUTE wr bank2 t=3795000 addr=28 data=151 raw=000097
+COMPUTE wr bank3 t=3795000 addr=27 data=239 raw=0000ef
+TOPNTT step=237 t=3795000 wr_en=1111 wr_addr=30/29/28/27 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=1490/2039/2014/1531 bin=87/63/151/239 alu=119/95/183/159 rd_addr=44
+COMPUTE wr bank0 t=3805000 addr=31 data=119 raw=000077
+COMPUTE wr bank1 t=3805000 addr=30 data=95 raw=00005f
+COMPUTE wr bank2 t=3805000 addr=29 data=183 raw=0000b7
+COMPUTE wr bank3 t=3805000 addr=28 data=159 raw=00009f
+TOPNTT step=238 t=3805000 wr_en=1111 wr_addr=31/30/29/28 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=2908/461/103/3282 bin=119/95/183/159 alu=2/127/215/191 rd_addr=45
+COMPUTE wr bank0 t=3815000 addr=32 data=2 raw=000002
+COMPUTE wr bank1 t=3815000 addr=31 data=127 raw=00007f
+COMPUTE wr bank2 t=3815000 addr=30 data=215 raw=0000d7
+COMPUTE wr bank3 t=3815000 addr=29 data=191 raw=0000bf
+TOPNTT step=239 t=3815000 wr_en=1111 wr_addr=32/31/30/29 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=1675/1758/2199/1250 bin=2/127/215/191 alu=34/10/247/223 rd_addr=46
+COMPUTE wr bank0 t=3825000 addr=33 data=34 raw=000022
+COMPUTE wr bank1 t=3825000 addr=32 data=10 raw=00000a
+COMPUTE wr bank2 t=3825000 addr=31 data=247 raw=0000f7
+COMPUTE wr bank3 t=3825000 addr=30 data=223 raw=0000df
+TOPNTT step=240 t=3825000 wr_en=1111 wr_addr=33/32/31/30 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=442/3055/966/2547 bin=34/10/247/223 alu=66/42/130/255 rd_addr=47
+COMPUTE wr bank0 t=3835000 addr=34 data=66 raw=000042
+COMPUTE wr bank1 t=3835000 addr=33 data=42 raw=00002a
+COMPUTE wr bank2 t=3835000 addr=32 data=130 raw=000082
+COMPUTE wr bank3 t=3835000 addr=31 data=255 raw=0000ff
+TOPNTT step=241 t=3835000 wr_en=1111 wr_addr=34/33/32/31 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=2538/1023/3062/515 bin=66/42/130/255 alu=98/74/162/138 rd_addr=48
+COMPUTE wr bank0 t=3845000 addr=35 data=98 raw=000062
+COMPUTE wr bank1 t=3845000 addr=34 data=74 raw=00004a
+COMPUTE wr bank2 t=3845000 addr=33 data=162 raw=0000a2
+COMPUTE wr bank3 t=3845000 addr=32 data=138 raw=00008a
+TOPNTT step=242 t=3845000 wr_en=1111 wr_addr=35/34/33/32 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=1991/1350/2515/842 bin=98/74/162/138 alu=18/106/194/170 rd_addr=49
+COMPUTE wr bank0 t=3855000 addr=36 data=18 raw=000012
+COMPUTE wr bank1 t=3855000 addr=35 data=106 raw=00006a
+COMPUTE wr bank2 t=3855000 addr=34 data=194 raw=0000c2
+COMPUTE wr bank3 t=3855000 addr=33 data=170 raw=0000aa
+TOPNTT step=243 t=3855000 wr_en=1111 wr_addr=36/35/34/33 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=758/2647/1282/2139 bin=18/106/194/170 alu=50/26/226/202 rd_addr=50
+COMPUTE wr bank0 t=3865000 addr=37 data=50 raw=000032
+COMPUTE wr bank1 t=3865000 addr=36 data=26 raw=00001a
+COMPUTE wr bank2 t=3865000 addr=35 data=226 raw=0000e2
+COMPUTE wr bank3 t=3865000 addr=34 data=202 raw=0000ca
+TOPNTT step=244 t=3865000 wr_en=1111 wr_addr=37/36/35/34 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=2854/615/49/107 bin=50/26/226/202 alu=82/58/146/234 rd_addr=51
+COMPUTE wr bank0 t=3875000 addr=38 data=82 raw=000052
+COMPUTE wr bank1 t=3875000 addr=37 data=58 raw=00003a
+COMPUTE wr bank2 t=3875000 addr=36 data=146 raw=000092
+COMPUTE wr bank3 t=3875000 addr=35 data=234 raw=0000ea
+TOPNTT step=245 t=3875000 wr_en=1111 wr_addr=38/37/36/35 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=1621/1912/2145/1404 bin=82/58/146/234 alu=114/90/178/154 rd_addr=52
+COMPUTE wr bank0 t=3885000 addr=39 data=114 raw=000072
+COMPUTE wr bank1 t=3885000 addr=38 data=90 raw=00005a
+COMPUTE wr bank2 t=3885000 addr=37 data=178 raw=0000b2
+COMPUTE wr bank3 t=3885000 addr=36 data=154 raw=00009a
+TOPNTT step=246 t=3885000 wr_en=1111 wr_addr=39/38/37/36 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=3039/334/234/3155 bin=114/90/178/154 alu=4/122/210/186 rd_addr=53
+COMPUTE wr bank0 t=3895000 addr=40 data=4 raw=000004
+COMPUTE wr bank1 t=3895000 addr=39 data=122 raw=00007a
+COMPUTE wr bank2 t=3895000 addr=38 data=210 raw=0000d2
+COMPUTE wr bank3 t=3895000 addr=37 data=186 raw=0000ba
+TOPNTT step=247 t=3895000 wr_en=1111 wr_addr=40/39/38/37 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=1806/1631/2330/1123 bin=4/122/210/186 alu=36/12/242/218 rd_addr=54
+COMPUTE wr bank0 t=3905000 addr=41 data=36 raw=000024
+COMPUTE wr bank1 t=3905000 addr=40 data=12 raw=00000c
+COMPUTE wr bank2 t=3905000 addr=39 data=242 raw=0000f2
+COMPUTE wr bank3 t=3905000 addr=38 data=218 raw=0000da
+TOPNTT step=248 t=3905000 wr_en=1111 wr_addr=41/40/39/38 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=573/2928/1097/2420 bin=36/12/242/218 alu=68/44/132/250 rd_addr=55
+COMPUTE wr bank0 t=3915000 addr=42 data=68 raw=000044
+COMPUTE wr bank1 t=3915000 addr=41 data=44 raw=00002c
+COMPUTE wr bank2 t=3915000 addr=40 data=132 raw=000084
+COMPUTE wr bank3 t=3915000 addr=39 data=250 raw=0000fa
+TOPNTT step=249 t=3915000 wr_en=1111 wr_addr=42/41/40/39 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=2669/896/3193/388 bin=68/44/132/250 alu=100/76/164/140 rd_addr=56
+COMPUTE wr bank0 t=3925000 addr=43 data=100 raw=000064
+COMPUTE wr bank1 t=3925000 addr=42 data=76 raw=00004c
+COMPUTE wr bank2 t=3925000 addr=41 data=164 raw=0000a4
+COMPUTE wr bank3 t=3925000 addr=40 data=140 raw=00008c
+TOPNTT step=250 t=3925000 wr_en=1111 wr_addr=43/42/41/40 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=2122/1223/2646/715 bin=100/76/164/140 alu=20/108/196/172 rd_addr=57
+COMPUTE wr bank0 t=3935000 addr=44 data=20 raw=000014
+COMPUTE wr bank1 t=3935000 addr=43 data=108 raw=00006c
+COMPUTE wr bank2 t=3935000 addr=42 data=196 raw=0000c4
+COMPUTE wr bank3 t=3935000 addr=41 data=172 raw=0000ac
+TOPNTT step=251 t=3935000 wr_en=1111 wr_addr=44/43/42/41 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=889/2520/1413/2012 bin=20/108/196/172 alu=52/28/228/204 rd_addr=58
+COMPUTE wr bank0 t=3945000 addr=45 data=52 raw=000034
+COMPUTE wr bank1 t=3945000 addr=44 data=28 raw=00001c
+COMPUTE wr bank2 t=3945000 addr=43 data=228 raw=0000e4
+COMPUTE wr bank3 t=3945000 addr=42 data=204 raw=0000cc
+TOPNTT step=252 t=3945000 wr_en=1111 wr_addr=45/44/43/42 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=2985/488/180/3309 bin=52/28/228/204 alu=84/60/148/236 rd_addr=59
+COMPUTE wr bank0 t=3955000 addr=46 data=84 raw=000054
+COMPUTE wr bank1 t=3955000 addr=45 data=60 raw=00003c
+COMPUTE wr bank2 t=3955000 addr=44 data=148 raw=000094
+COMPUTE wr bank3 t=3955000 addr=43 data=236 raw=0000ec
+TOPNTT step=253 t=3955000 wr_en=1111 wr_addr=46/45/44/43 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=1752/1785/2276/1277 bin=84/60/148/236 alu=116/92/180/156 rd_addr=60
+TAIL ctrl t=3955000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=60 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=3965000 addr=47 data=116 raw=000074
+COMPUTE wr bank1 t=3965000 addr=46 data=92 raw=00005c
+COMPUTE wr bank2 t=3965000 addr=45 data=180 raw=0000b4
+COMPUTE wr bank3 t=3965000 addr=44 data=156 raw=00009c
+TOPNTT step=254 t=3965000 wr_en=1111 wr_addr=47/46/45/44 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=3170/207/365/3028 bin=116/92/180/156 alu=6/124/212/188 rd_addr=61
+TAIL ctrl t=3965000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=61 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=3975000 addr=48 data=6 raw=000006
+COMPUTE wr bank1 t=3975000 addr=47 data=124 raw=00007c
+COMPUTE wr bank2 t=3975000 addr=46 data=212 raw=0000d4
+COMPUTE wr bank3 t=3975000 addr=45 data=188 raw=0000bc
+TOPNTT step=255 t=3975000 wr_en=1111 wr_addr=48/47/46/45 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=1937/1504/2461/996 bin=6/124/212/188 alu=38/14/244/220 rd_addr=62
+TAIL ctrl t=3975000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=62 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=3985000 addr=49 data=38 raw=000026
+COMPUTE wr bank1 t=3985000 addr=48 data=14 raw=00000e
+COMPUTE wr bank2 t=3985000 addr=47 data=244 raw=0000f4
+COMPUTE wr bank3 t=3985000 addr=46 data=220 raw=0000dc
+TOPNTT step=256 t=3985000 wr_en=1111 wr_addr=49/48/47/46 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=704/2801/1228/2293 bin=38/14/244/220 alu=70/46/134/252 rd_addr=63
+TAIL ctrl t=3985000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=63 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=3995000 addr=50 data=70 raw=000046
+COMPUTE wr bank1 t=3995000 addr=49 data=46 raw=00002e
+COMPUTE wr bank2 t=3995000 addr=48 data=134 raw=000086
+COMPUTE wr bank3 t=3995000 addr=47 data=252 raw=0000fc
+TOPNTT step=257 t=3995000 wr_en=1111 wr_addr=50/49/48/47 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=2800/769/3324/261 bin=70/46/134/252 alu=102/78/166/142 rd_addr=0
+TAIL ctrl t=3995000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4005000 addr=51 data=102 raw=000066
+COMPUTE wr bank1 t=4005000 addr=50 data=78 raw=00004e
+COMPUTE wr bank2 t=4005000 addr=49 data=166 raw=0000a6
+COMPUTE wr bank3 t=4005000 addr=48 data=142 raw=00008e
+TOPNTT step=258 t=4005000 wr_en=1111 wr_addr=51/50/49/48 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=2800/769/3324/261 bin=102/78/166/142 alu=22/110/198/174 rd_addr=0
+TAIL ctrl t=4005000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4015000 addr=52 data=22 raw=000016
+COMPUTE wr bank1 t=4015000 addr=51 data=110 raw=00006e
+COMPUTE wr bank2 t=4015000 addr=50 data=198 raw=0000c6
+COMPUTE wr bank3 t=4015000 addr=49 data=174 raw=0000ae
+TOPNTT step=259 t=4015000 wr_en=1111 wr_addr=52/51/50/49 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=2800/769/3324/261 bin=22/110/198/174 alu=54/30/230/206 rd_addr=0
+TAIL ctrl t=4015000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4025000 addr=53 data=54 raw=000036
+COMPUTE wr bank1 t=4025000 addr=52 data=30 raw=00001e
+COMPUTE wr bank2 t=4025000 addr=51 data=230 raw=0000e6
+COMPUTE wr bank3 t=4025000 addr=50 data=206 raw=0000ce
+TOPNTT step=260 t=4025000 wr_en=1111 wr_addr=53/52/51/50 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=2800/769/3324/261 bin=54/30/230/206 alu=86/62/150/238 rd_addr=0
+TAIL ctrl t=4025000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4035000 addr=54 data=86 raw=000056
+COMPUTE wr bank1 t=4035000 addr=53 data=62 raw=00003e
+COMPUTE wr bank2 t=4035000 addr=52 data=150 raw=000096
+COMPUTE wr bank3 t=4035000 addr=51 data=238 raw=0000ee
+TOPNTT step=261 t=4035000 wr_en=1111 wr_addr=54/53/52/51 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=2800/769/3324/261 bin=86/62/150/238 alu=118/94/182/158 rd_addr=0
+TAIL ctrl t=4035000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4045000 addr=55 data=118 raw=000076
+COMPUTE wr bank1 t=4045000 addr=54 data=94 raw=00005e
+COMPUTE wr bank2 t=4045000 addr=53 data=182 raw=0000b6
+COMPUTE wr bank3 t=4045000 addr=52 data=158 raw=00009e
+TOPNTT step=262 t=4045000 wr_en=1111 wr_addr=55/54/53/52 cnt4=0/3/2/1 sw=1111 tw=0/927/927 ain=2800/769/3324/261 bin=118/94/182/158 alu=8/126/214/190 rd_addr=0
+TAIL ctrl t=4045000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4055000 addr=56 data=8 raw=000008
+COMPUTE wr bank1 t=4055000 addr=55 data=126 raw=00007e
+COMPUTE wr bank2 t=4055000 addr=54 data=214 raw=0000d6
+COMPUTE wr bank3 t=4055000 addr=53 data=190 raw=0000be
+TOPNTT step=263 t=4055000 wr_en=1111 wr_addr=56/55/54/53 cnt4=1/0/3/2 sw=1111 tw=0/927/927 ain=2800/769/3324/261 bin=8/126/214/190 alu=40/16/246/222 rd_addr=0
+TAIL ctrl t=4055000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4065000 addr=57 data=40 raw=000028
+COMPUTE wr bank1 t=4065000 addr=56 data=16 raw=000010
+COMPUTE wr bank2 t=4065000 addr=55 data=246 raw=0000f6
+COMPUTE wr bank3 t=4065000 addr=54 data=222 raw=0000de
+TOPNTT step=264 t=4065000 wr_en=1111 wr_addr=57/56/55/54 cnt4=2/1/0/3 sw=1111 tw=0/927/927 ain=2800/769/3324/261 bin=40/16/246/222 alu=72/48/136/254 rd_addr=0
+TAIL ctrl t=4065000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4075000 addr=58 data=72 raw=000048
+COMPUTE wr bank1 t=4075000 addr=57 data=48 raw=000030
+COMPUTE wr bank2 t=4075000 addr=56 data=136 raw=000088
+COMPUTE wr bank3 t=4075000 addr=55 data=254 raw=0000fe
+TOPNTT step=265 t=4075000 wr_en=1111 wr_addr=58/57/56/55 cnt4=3/2/1/0 sw=1111 tw=0/927/927 ain=2800/769/3324/261 bin=72/48/136/254 alu=104/80/168/144 rd_addr=0
+TAIL ctrl t=4075000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4085000 addr=59 data=104 raw=000068
+COMPUTE wr bank1 t=4085000 addr=58 data=80 raw=000050
+COMPUTE wr bank2 t=4085000 addr=57 data=168 raw=0000a8
+COMPUTE wr bank3 t=4085000 addr=56 data=144 raw=000090
+TOPNTT step=266 t=4085000 wr_en=1111 wr_addr=59/58/57/56 cnt4=0/3/2/1 sw=1111 tw=2868/2402/1891 ain=2800/769/3324/261 bin=104/80/168/144 alu=24/112/200/176 rd_addr=0
+TAIL ctrl t=4085000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4095000 addr=60 data=24 raw=000018
+COMPUTE wr bank1 t=4095000 addr=59 data=112 raw=000070
+COMPUTE wr bank2 t=4095000 addr=58 data=200 raw=0000c8
+COMPUTE wr bank3 t=4095000 addr=57 data=176 raw=0000b0
+TOPNTT step=267 t=4095000 wr_en=1111 wr_addr=60/59/58/57 cnt4=1/0/3/2 sw=1111 tw=2868/2402/1891 ain=2800/769/3324/261 bin=24/112/200/176 alu=56/32/232/208 rd_addr=0
+TAIL ctrl t=4095000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4105000 addr=61 data=56 raw=000038
+COMPUTE wr bank1 t=4105000 addr=60 data=32 raw=000020
+COMPUTE wr bank2 t=4105000 addr=59 data=232 raw=0000e8
+COMPUTE wr bank3 t=4105000 addr=58 data=208 raw=0000d0
+TOPNTT step=268 t=4105000 wr_en=1111 wr_addr=61/60/59/58 cnt4=2/1/0/3 sw=1111 tw=2868/2402/1891 ain=2800/769/3324/261 bin=56/32/232/208 alu=88/64/152/240 rd_addr=0
+TAIL ctrl t=4105000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4115000 addr=62 data=88 raw=000058
+COMPUTE wr bank1 t=4115000 addr=61 data=64 raw=000040
+COMPUTE wr bank2 t=4115000 addr=60 data=152 raw=000098
+COMPUTE wr bank3 t=4115000 addr=59 data=240 raw=0000f0
+TOPNTT step=269 t=4115000 wr_en=1111 wr_addr=62/61/60/59 cnt4=3/2/1/0 sw=1111 tw=2868/2402/1891 ain=2800/769/3324/261 bin=88/64/152/240 alu=120/96/184/160 rd_addr=0
+TAIL ctrl t=4115000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=1111
+COMPUTE wr bank0 t=4125000 addr=63 data=120 raw=000078
+COMPUTE wr bank1 t=4125000 addr=62 data=96 raw=000060
+COMPUTE wr bank2 t=4125000 addr=61 data=184 raw=0000b8
+COMPUTE wr bank3 t=4125000 addr=60 data=160 raw=0000a0
+TOPNTT step=270 t=4125000 wr_en=1111 wr_addr=63/62/61/60 cnt4=0/3/2/1 sw=0111 tw=2868/2402/1891 ain=2800/769/3324/261 bin=120/96/184/160 alu=124/128/216/192 rd_addr=0
+TAIL ctrl t=4125000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=1111 sw=0111
+COMPUTE wr bank1 t=4135000 addr=63 data=128 raw=000080
+COMPUTE wr bank2 t=4135000 addr=62 data=216 raw=0000d8
+COMPUTE wr bank3 t=4135000 addr=61 data=192 raw=0000c0
+TOPNTT step=271 t=4135000 wr_en=0111 wr_addr=0/63/62/61 cnt4=1/0/3/2 sw=0011 tw=2868/2402/1891 ain=2800/769/3324/261 bin=124/128/216/192 alu=124/0/248/224 rd_addr=0
+TAIL ctrl t=4135000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=0111 sw=0011
+COMPUTE wr bank2 t=4145000 addr=63 data=248 raw=0000f8
+COMPUTE wr bank3 t=4145000 addr=62 data=224 raw=0000e0
+TOPNTT step=272 t=4145000 wr_en=0011 wr_addr=0/0/63/62 cnt4=2/1/0/3 sw=0001 tw=2868/2402/1891 ain=2800/769/3324/261 bin=0/124/248/224 alu=124/0/3077/256 rd_addr=0
+TAIL ctrl t=4145000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=0 rd_addr=0 wr_en=0011 sw=0001
+COMPUTE wr bank3 t=4155000 addr=63 data=256 raw=000100
+TOPNTT step=273 t=4155000 wr_en=0001 wr_addr=0/0/0/63 cnt4=3/2/1/0 sw=0000 tw=2868/2402/1891 ain=2800/769/3324/261 bin=3077/0/124/256 alu=124/0/3077/493 rd_addr=0
+TAIL ctrl t=4155000 cur=10 comp=1 cdone=0 wstart=0 wwork=0 done_flag=0 rd_done=1 rd_done_d15=1 rd_addr=0 wr_en=0001 sw=0000
+TOPNTT step=274 t=4165000 wr_en=0000 wr_addr=0/0/0/0 cnt4=0/3/2/1 sw=0000 tw=2868/2402/1891 ain=2800/769/3324/261 bin=493/3077/0/124 alu=124/0/3077/493 rd_addr=0
+TAIL ctrl t=4165000 cur=10 comp=1 cdone=1 wstart=0 wwork=0 done_flag=1 rd_done=1 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4175000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=1 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4185000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4195000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4205000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4215000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4225000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4235000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4245000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4255000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4265000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4275000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4285000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4295000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4305000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4315000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4325000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4335000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=1 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4345000 cur=11 comp=0 cdone=1 wstart=1 wwork=1 done_flag=1 rd_done=0 rd_done_d15=0 rd_addr=0 wr_en=0000 sw=0000
+TAIL ctrl t=4355000 cur=11 comp=0 cdone=0 wstart=1 wwork=1 done_flag=0 rd_done=0 rd_done_d15=0 rd_addr=0 wr_en=0000 sw=0000
+WRITE beat=0 t=4405000 cnt_128_ntt=3 CS=1 data1=1 data2=2 out_lo=2 out_hi=1 src_bank=0 src_a=0 src_b=32 a0=16 b0=48 a1=16 b1=48 a2=16 b2=48 a3=16 b3=48
+WRITE beat=1 t=4415000 cnt_128_ntt=4 CS=1 data1=3 data2=4 out_lo=4 out_hi=3 src_bank=2 src_a=0 src_b=32 a0=24 b0=56 a1=24 b1=56 a2=24 b2=56 a3=24 b3=56
+WRITE beat=2 t=4425000 cnt_128_ntt=5 CS=1 data1=5 data2=6 out_lo=6 out_hi=5 src_bank=0 src_a=8 src_b=40 a0=0 b0=32 a1=0 b1=32 a2=0 b2=32 a3=0 b3=32
+WRITE beat=3 t=4435000 cnt_128_ntt=6 CS=1 data1=7 data2=8 out_lo=8 out_hi=7 src_bank=2 src_a=16 src_b=48 a0=8 b0=40 a1=8 b1=40 a2=8 b2=40 a3=8 b3=40
+WRITE beat=4 t=4445000 cnt_128_ntt=7 CS=1 data1=9 data2=10 out_lo=10 out_hi=9 src_bank=0 src_a=24 src_b=56 a0=16 b0=48 a1=16 b1=48 a2=16 b2=48 a3=16 b3=48
+WRITE beat=5 t=4455000 cnt_128_ntt=8 CS=1 data1=11 data2=12 out_lo=12 out_hi=11 src_bank=2 src_a=0 src_b=32 a0=24 b0=56 a1=24 b1=56 a2=24 b2=56 a3=24 b3=56
+WRITE beat=6 t=4465000 cnt_128_ntt=9 CS=1 data1=13 data2=14 out_lo=14 out_hi=13 src_bank=0 src_a=8 src_b=40 a0=4 b0=36 a1=4 b1=36 a2=4 b2=36 a3=4 b3=36
+WRITE beat=7 t=4475000 cnt_128_ntt=10 CS=1 data1=15 data2=16 out_lo=16 out_hi=15 src_bank=2 src_a=16 src_b=48 a0=12 b0=44 a1=12 b1=44 a2=12 b2=44 a3=12 b3=44
+WRITE beat=8 t=4485000 cnt_128_ntt=11 CS=1 data1=17 data2=18 out_lo=18 out_hi=17 src_bank=0 src_a=24 src_b=56 a0=20 b0=52 a1=20 b1=52 a2=20 b2=52 a3=20 b3=52
+WRITE beat=9 t=4495000 cnt_128_ntt=12 CS=1 data1=19 data2=20 out_lo=20 out_hi=19 src_bank=2 src_a=4 src_b=36 a0=28 b0=60 a1=28 b1=60 a2=28 b2=60 a3=28 b3=60
+WRITE beat=10 t=4505000 cnt_128_ntt=13 CS=1 data1=21 data2=22 out_lo=22 out_hi=21 src_bank=0 src_a=12 src_b=44 a0=4 b0=36 a1=4 b1=36 a2=4 b2=36 a3=4 b3=36
+WRITE beat=11 t=4515000 cnt_128_ntt=14 CS=1 data1=23 data2=24 out_lo=24 out_hi=23 src_bank=2 src_a=20 src_b=52 a0=12 b0=44 a1=12 b1=44 a2=12 b2=44 a3=12 b3=44
+WRITE beat=12 t=4525000 cnt_128_ntt=15 CS=1 data1=25 data2=26 out_lo=26 out_hi=25 src_bank=0 src_a=28 src_b=60 a0=20 b0=52 a1=20 b1=52 a2=20 b2=52 a3=20 b3=52
+WRITE beat=13 t=4535000 cnt_128_ntt=16 CS=1 data1=27 data2=28 out_lo=28 out_hi=27 src_bank=2 src_a=4 src_b=36 a0=28 b0=60 a1=28 b1=60 a2=28 b2=60 a3=28 b3=60
+WRITE beat=14 t=4545000 cnt_128_ntt=17 CS=1 data1=29 data2=30 out_lo=30 out_hi=29 src_bank=0 src_a=12 src_b=44 a0=1 b0=33 a1=1 b1=33 a2=1 b2=33 a3=1 b3=33
+WRITE beat=15 t=4555000 cnt_128_ntt=18 CS=1 data1=31 data2=32 out_lo=32 out_hi=31 src_bank=2 src_a=20 src_b=52 a0=9 b0=41 a1=9 b1=41 a2=9 b2=41 a3=9 b3=41
+WRITE beat=16 t=4565000 cnt_128_ntt=19 CS=1 data1=33 data2=34 out_lo=34 out_hi=33 src_bank=0 src_a=28 src_b=60 a0=17 b0=49 a1=17 b1=49 a2=17 b2=49 a3=17 b3=49
+WRITE beat=17 t=4575000 cnt_128_ntt=20 CS=1 data1=35 data2=36 out_lo=36 out_hi=35 src_bank=2 src_a=1 src_b=33 a0=25 b0=57 a1=25 b1=57 a2=25 b2=57 a3=25 b3=57
+WRITE beat=18 t=4585000 cnt_128_ntt=21 CS=1 data1=37 data2=38 out_lo=38 out_hi=37 src_bank=0 src_a=9 src_b=41 a0=1 b0=33 a1=1 b1=33 a2=1 b2=33 a3=1 b3=33
+WRITE beat=19 t=4595000 cnt_128_ntt=22 CS=1 data1=39 data2=40 out_lo=40 out_hi=39 src_bank=2 src_a=17 src_b=49 a0=9 b0=41 a1=9 b1=41 a2=9 b2=41 a3=9 b3=41
+WRITE beat=20 t=4605000 cnt_128_ntt=23 CS=1 data1=41 data2=42 out_lo=42 out_hi=41 src_bank=0 src_a=25 src_b=57 a0=17 b0=49 a1=17 b1=49 a2=17 b2=49 a3=17 b3=49
+WRITE beat=21 t=4615000 cnt_128_ntt=24 CS=1 data1=43 data2=44 out_lo=44 out_hi=43 src_bank=2 src_a=1 src_b=33 a0=25 b0=57 a1=25 b1=57 a2=25 b2=57 a3=25 b3=57
+WRITE beat=22 t=4625000 cnt_128_ntt=25 CS=1 data1=45 data2=46 out_lo=46 out_hi=45 src_bank=0 src_a=9 src_b=41 a0=5 b0=37 a1=5 b1=37 a2=5 b2=37 a3=5 b3=37
+WRITE beat=23 t=4635000 cnt_128_ntt=26 CS=1 data1=47 data2=48 out_lo=48 out_hi=47 src_bank=2 src_a=17 src_b=49 a0=13 b0=45 a1=13 b1=45 a2=13 b2=45 a3=13 b3=45
+WRITE beat=24 t=4645000 cnt_128_ntt=27 CS=1 data1=49 data2=50 out_lo=50 out_hi=49 src_bank=0 src_a=25 src_b=57 a0=21 b0=53 a1=21 b1=53 a2=21 b2=53 a3=21 b3=53
+WRITE beat=25 t=4655000 cnt_128_ntt=28 CS=1 data1=51 data2=52 out_lo=52 out_hi=51 src_bank=2 src_a=5 src_b=37 a0=29 b0=61 a1=29 b1=61 a2=29 b2=61 a3=29 b3=61
+WRITE beat=26 t=4665000 cnt_128_ntt=29 CS=1 data1=53 data2=54 out_lo=54 out_hi=53 src_bank=0 src_a=13 src_b=45 a0=5 b0=37 a1=5 b1=37 a2=5 b2=37 a3=5 b3=37
+WRITE beat=27 t=4675000 cnt_128_ntt=30 CS=1 data1=55 data2=56 out_lo=56 out_hi=55 src_bank=2 src_a=21 src_b=53 a0=13 b0=45 a1=13 b1=45 a2=13 b2=45 a3=13 b3=45
+WRITE beat=28 t=4685000 cnt_128_ntt=31 CS=1 data1=57 data2=58 out_lo=58 out_hi=57 src_bank=0 src_a=29 src_b=61 a0=21 b0=53 a1=21 b1=53 a2=21 b2=53 a3=21 b3=53
+WRITE beat=29 t=4695000 cnt_128_ntt=32 CS=10 data1=59 data2=60 out_lo=60 out_hi=59 src_bank=2 src_a=5 src_b=37 a0=29 b0=61 a1=29 b1=61 a2=29 b2=61 a3=29 b3=61
+WRITE beat=30 t=4705000 cnt_128_ntt=33 CS=10 data1=61 data2=62 out_lo=62 out_hi=61 src_bank=0 src_a=13 src_b=45 a0=2 b0=34 a1=2 b1=34 a2=2 b2=34 a3=2 b3=34
+WRITE beat=31 t=4715000 cnt_128_ntt=34 CS=10 data1=63 data2=64 out_lo=64 out_hi=63 src_bank=2 src_a=21 src_b=53 a0=10 b0=42 a1=10 b1=42 a2=10 b2=42 a3=10 b3=42
+WRITE beat=32 t=4725000 cnt_128_ntt=35 CS=10 data1=65 data2=66 out_lo=66 out_hi=65 src_bank=1 src_a=29 src_b=61 a0=18 b0=50 a1=18 b1=50 a2=18 b2=50 a3=18 b3=50
+WRITE beat=33 t=4735000 cnt_128_ntt=36 CS=10 data1=67 data2=68 out_lo=68 out_hi=67 src_bank=3 src_a=2 src_b=34 a0=26 b0=58 a1=26 b1=58 a2=26 b2=58 a3=26 b3=58
+WRITE beat=34 t=4745000 cnt_128_ntt=37 CS=10 data1=69 data2=70 out_lo=70 out_hi=69 src_bank=1 src_a=10 src_b=42 a0=2 b0=34 a1=2 b1=34 a2=2 b2=34 a3=2 b3=34
+WRITE beat=35 t=4755000 cnt_128_ntt=38 CS=10 data1=71 data2=72 out_lo=72 out_hi=71 src_bank=3 src_a=18 src_b=50 a0=10 b0=42 a1=10 b1=42 a2=10 b2=42 a3=10 b3=42
+WRITE beat=36 t=4765000 cnt_128_ntt=39 CS=10 data1=73 data2=74 out_lo=74 out_hi=73 src_bank=1 src_a=26 src_b=58 a0=18 b0=50 a1=18 b1=50 a2=18 b2=50 a3=18 b3=50
+WRITE beat=37 t=4775000 cnt_128_ntt=40 CS=10 data1=75 data2=76 out_lo=76 out_hi=75 src_bank=3 src_a=2 src_b=34 a0=26 b0=58 a1=26 b1=58 a2=26 b2=58 a3=26 b3=58
+WRITE beat=38 t=4785000 cnt_128_ntt=41 CS=10 data1=77 data2=78 out_lo=78 out_hi=77 src_bank=1 src_a=10 src_b=42 a0=6 b0=38 a1=6 b1=38 a2=6 b2=38 a3=6 b3=38
+WRITE beat=39 t=4795000 cnt_128_ntt=42 CS=10 data1=79 data2=80 out_lo=80 out_hi=79 src_bank=3 src_a=18 src_b=50 a0=14 b0=46 a1=14 b1=46 a2=14 b2=46 a3=14 b3=46
+WRITE beat=40 t=4805000 cnt_128_ntt=43 CS=10 data1=81 data2=82 out_lo=82 out_hi=81 src_bank=1 src_a=26 src_b=58 a0=22 b0=54 a1=22 b1=54 a2=22 b2=54 a3=22 b3=54
+WRITE beat=41 t=4815000 cnt_128_ntt=44 CS=10 data1=83 data2=84 out_lo=84 out_hi=83 src_bank=3 src_a=6 src_b=38 a0=30 b0=62 a1=30 b1=62 a2=30 b2=62 a3=30 b3=62
+WRITE beat=42 t=4825000 cnt_128_ntt=45 CS=10 data1=85 data2=86 out_lo=86 out_hi=85 src_bank=1 src_a=14 src_b=46 a0=6 b0=38 a1=6 b1=38 a2=6 b2=38 a3=6 b3=38
+WRITE beat=43 t=4835000 cnt_128_ntt=46 CS=10 data1=87 data2=88 out_lo=88 out_hi=87 src_bank=3 src_a=22 src_b=54 a0=14 b0=46 a1=14 b1=46 a2=14 b2=46 a3=14 b3=46
+WRITE beat=44 t=4845000 cnt_128_ntt=47 CS=10 data1=89 data2=90 out_lo=90 out_hi=89 src_bank=1 src_a=30 src_b=62 a0=22 b0=54 a1=22 b1=54 a2=22 b2=54 a3=22 b3=54
+WRITE beat=45 t=4855000 cnt_128_ntt=48 CS=10 data1=91 data2=92 out_lo=92 out_hi=91 src_bank=3 src_a=6 src_b=38 a0=30 b0=62 a1=30 b1=62 a2=30 b2=62 a3=30 b3=62
+WRITE beat=46 t=4865000 cnt_128_ntt=49 CS=10 data1=93 data2=94 out_lo=94 out_hi=93 src_bank=1 src_a=14 src_b=46 a0=3 b0=35 a1=3 b1=35 a2=3 b2=35 a3=3 b3=35
+WRITE beat=47 t=4875000 cnt_128_ntt=50 CS=10 data1=95 data2=96 out_lo=96 out_hi=95 src_bank=3 src_a=22 src_b=54 a0=11 b0=43 a1=11 b1=43 a2=11 b2=43 a3=11 b3=43
+WRITE beat=48 t=4885000 cnt_128_ntt=51 CS=10 data1=97 data2=98 out_lo=98 out_hi=97 src_bank=1 src_a=30 src_b=62 a0=19 b0=51 a1=19 b1=51 a2=19 b2=51 a3=19 b3=51
+WRITE beat=49 t=4895000 cnt_128_ntt=52 CS=10 data1=99 data2=100 out_lo=100 out_hi=99 src_bank=3 src_a=3 src_b=35 a0=27 b0=59 a1=27 b1=59 a2=27 b2=59 a3=27 b3=59
+WRITE beat=50 t=4905000 cnt_128_ntt=53 CS=10 data1=101 data2=102 out_lo=102 out_hi=101 src_bank=1 src_a=11 src_b=43 a0=3 b0=35 a1=3 b1=35 a2=3 b2=35 a3=3 b3=35
+WRITE beat=51 t=4915000 cnt_128_ntt=54 CS=10 data1=103 data2=104 out_lo=104 out_hi=103 src_bank=3 src_a=19 src_b=51 a0=11 b0=43 a1=11 b1=43 a2=11 b2=43 a3=11 b3=43
+WRITE beat=52 t=4925000 cnt_128_ntt=55 CS=10 data1=105 data2=106 out_lo=106 out_hi=105 src_bank=1 src_a=27 src_b=59 a0=19 b0=51 a1=19 b1=51 a2=19 b2=51 a3=19 b3=51
+WRITE beat=53 t=4935000 cnt_128_ntt=56 CS=10 data1=107 data2=108 out_lo=108 out_hi=107 src_bank=3 src_a=3 src_b=35 a0=27 b0=59 a1=27 b1=59 a2=27 b2=59 a3=27 b3=59
+WRITE beat=54 t=4945000 cnt_128_ntt=57 CS=10 data1=109 data2=110 out_lo=110 out_hi=109 src_bank=1 src_a=11 src_b=43 a0=7 b0=39 a1=7 b1=39 a2=7 b2=39 a3=7 b3=39
+WRITE beat=55 t=4955000 cnt_128_ntt=58 CS=10 data1=111 data2=112 out_lo=112 out_hi=111 src_bank=3 src_a=19 src_b=51 a0=15 b0=47 a1=15 b1=47 a2=15 b2=47 a3=15 b3=47
+WRITE beat=56 t=4965000 cnt_128_ntt=59 CS=10 data1=113 data2=114 out_lo=114 out_hi=113 src_bank=1 src_a=27 src_b=59 a0=23 b0=55 a1=23 b1=55 a2=23 b2=55 a3=23 b3=55
+WRITE beat=57 t=4975000 cnt_128_ntt=60 CS=10 data1=115 data2=116 out_lo=116 out_hi=115 src_bank=3 src_a=7 src_b=39 a0=31 b0=63 a1=31 b1=63 a2=31 b2=63 a3=31 b3=63
+WRITE beat=58 t=4985000 cnt_128_ntt=61 CS=10 data1=117 data2=118 out_lo=118 out_hi=117 src_bank=1 src_a=15 src_b=47 a0=7 b0=39 a1=7 b1=39 a2=7 b2=39 a3=7 b3=39
+WRITE beat=59 t=4995000 cnt_128_ntt=62 CS=10 data1=119 data2=120 out_lo=120 out_hi=119 src_bank=3 src_a=23 src_b=55 a0=15 b0=47 a1=15 b1=47 a2=15 b2=47 a3=15 b3=47
+WRITE beat=60 t=5005000 cnt_128_ntt=63 CS=10 data1=121 data2=122 out_lo=122 out_hi=121 src_bank=1 src_a=31 src_b=63 a0=23 b0=55 a1=23 b1=55 a2=23 b2=55 a3=23 b3=55
+WRITE beat=61 t=5015000 cnt_128_ntt=64 CS=100 data1=123 data2=124 out_lo=124 out_hi=123 src_bank=3 src_a=7 src_b=39 a0=31 b0=63 a1=31 b1=63 a2=31 b2=63 a3=31 b3=63
+WRITE beat=62 t=5025000 cnt_128_ntt=65 CS=100 data1=125 data2=126 out_lo=126 out_hi=125 src_bank=1 src_a=15 src_b=47 a0=0 b0=32 a1=0 b1=32 a2=0 b2=32 a3=0 b3=32
+WRITE beat=63 t=5035000 cnt_128_ntt=66 CS=100 data1=127 data2=128 out_lo=128 out_hi=127 src_bank=3 src_a=23 src_b=55 a0=8 b0=40 a1=8 b1=40 a2=8 b2=40 a3=8 b3=40
+WRITE beat=64 t=5045000 cnt_128_ntt=67 CS=100 data1=129 data2=130 out_lo=130 out_hi=129 src_bank=1 src_a=31 src_b=63 a0=16 b0=48 a1=16 b1=48 a2=16 b2=48 a3=16 b3=48
+WRITE beat=65 t=5055000 cnt_128_ntt=68 CS=100 data1=131 data2=132 out_lo=132 out_hi=131 src_bank=3 src_a=0 src_b=32 a0=24 b0=56 a1=24 b1=56 a2=24 b2=56 a3=24 b3=56
+WRITE beat=66 t=5065000 cnt_128_ntt=69 CS=100 data1=133 data2=134 out_lo=134 out_hi=133 src_bank=1 src_a=8 src_b=40 a0=0 b0=32 a1=0 b1=32 a2=0 b2=32 a3=0 b3=32
+WRITE beat=67 t=5075000 cnt_128_ntt=70 CS=100 data1=135 data2=136 out_lo=136 out_hi=135 src_bank=3 src_a=16 src_b=48 a0=8 b0=40 a1=8 b1=40 a2=8 b2=40 a3=8 b3=40
+WRITE beat=68 t=5085000 cnt_128_ntt=71 CS=100 data1=137 data2=138 out_lo=138 out_hi=137 src_bank=1 src_a=24 src_b=56 a0=16 b0=48 a1=16 b1=48 a2=16 b2=48 a3=16 b3=48
+WRITE beat=69 t=5095000 cnt_128_ntt=72 CS=100 data1=139 data2=140 out_lo=140 out_hi=139 src_bank=3 src_a=0 src_b=32 a0=24 b0=56 a1=24 b1=56 a2=24 b2=56 a3=24 b3=56
+WRITE beat=70 t=5105000 cnt_128_ntt=73 CS=100 data1=141 data2=142 out_lo=142 out_hi=141 src_bank=1 src_a=8 src_b=40 a0=4 b0=36 a1=4 b1=36 a2=4 b2=36 a3=4 b3=36
+WRITE beat=71 t=5115000 cnt_128_ntt=74 CS=100 data1=143 data2=144 out_lo=144 out_hi=143 src_bank=3 src_a=16 src_b=48 a0=12 b0=44 a1=12 b1=44 a2=12 b2=44 a3=12 b3=44
+WRITE beat=72 t=5125000 cnt_128_ntt=75 CS=100 data1=145 data2=146 out_lo=146 out_hi=145 src_bank=1 src_a=24 src_b=56 a0=20 b0=52 a1=20 b1=52 a2=20 b2=52 a3=20 b3=52
+WRITE beat=73 t=5135000 cnt_128_ntt=76 CS=100 data1=147 data2=148 out_lo=148 out_hi=147 src_bank=3 src_a=4 src_b=36 a0=28 b0=60 a1=28 b1=60 a2=28 b2=60 a3=28 b3=60
+WRITE beat=74 t=5145000 cnt_128_ntt=77 CS=100 data1=149 data2=150 out_lo=150 out_hi=149 src_bank=1 src_a=12 src_b=44 a0=4 b0=36 a1=4 b1=36 a2=4 b2=36 a3=4 b3=36
+WRITE beat=75 t=5155000 cnt_128_ntt=78 CS=100 data1=151 data2=152 out_lo=152 out_hi=151 src_bank=3 src_a=20 src_b=52 a0=12 b0=44 a1=12 b1=44 a2=12 b2=44 a3=12 b3=44
+WRITE beat=76 t=5165000 cnt_128_ntt=79 CS=100 data1=153 data2=154 out_lo=154 out_hi=153 src_bank=1 src_a=28 src_b=60 a0=20 b0=52 a1=20 b1=52 a2=20 b2=52 a3=20 b3=52
+WRITE beat=77 t=5175000 cnt_128_ntt=80 CS=100 data1=155 data2=156 out_lo=156 out_hi=155 src_bank=3 src_a=4 src_b=36 a0=28 b0=60 a1=28 b1=60 a2=28 b2=60 a3=28 b3=60
+WRITE beat=78 t=5185000 cnt_128_ntt=81 CS=100 data1=157 data2=158 out_lo=158 out_hi=157 src_bank=1 src_a=12 src_b=44 a0=1 b0=33 a1=1 b1=33 a2=1 b2=33 a3=1 b3=33
+WRITE beat=79 t=5195000 cnt_128_ntt=82 CS=100 data1=159 data2=160 out_lo=160 out_hi=159 src_bank=3 src_a=20 src_b=52 a0=9 b0=41 a1=9 b1=41 a2=9 b2=41 a3=9 b3=41
+WRITE beat=80 t=5205000 cnt_128_ntt=83 CS=100 data1=161 data2=162 out_lo=162 out_hi=161 src_bank=1 src_a=28 src_b=60 a0=17 b0=49 a1=17 b1=49 a2=17 b2=49 a3=17 b3=49
+WRITE beat=81 t=5215000 cnt_128_ntt=84 CS=100 data1=163 data2=164 out_lo=164 out_hi=163 src_bank=3 src_a=1 src_b=33 a0=25 b0=57 a1=25 b1=57 a2=25 b2=57 a3=25 b3=57
+WRITE beat=82 t=5225000 cnt_128_ntt=85 CS=100 data1=165 data2=166 out_lo=166 out_hi=165 src_bank=1 src_a=9 src_b=41 a0=1 b0=33 a1=1 b1=33 a2=1 b2=33 a3=1 b3=33
+WRITE beat=83 t=5235000 cnt_128_ntt=86 CS=100 data1=167 data2=168 out_lo=168 out_hi=167 src_bank=3 src_a=17 src_b=49 a0=9 b0=41 a1=9 b1=41 a2=9 b2=41 a3=9 b3=41
+WRITE beat=84 t=5245000 cnt_128_ntt=87 CS=100 data1=169 data2=170 out_lo=170 out_hi=169 src_bank=1 src_a=25 src_b=57 a0=17 b0=49 a1=17 b1=49 a2=17 b2=49 a3=17 b3=49
+WRITE beat=85 t=5255000 cnt_128_ntt=88 CS=100 data1=171 data2=172 out_lo=172 out_hi=171 src_bank=3 src_a=1 src_b=33 a0=25 b0=57 a1=25 b1=57 a2=25 b2=57 a3=25 b3=57
+WRITE beat=86 t=5265000 cnt_128_ntt=89 CS=100 data1=173 data2=174 out_lo=174 out_hi=173 src_bank=1 src_a=9 src_b=41 a0=5 b0=37 a1=5 b1=37 a2=5 b2=37 a3=5 b3=37
+WRITE beat=87 t=5275000 cnt_128_ntt=90 CS=100 data1=175 data2=176 out_lo=176 out_hi=175 src_bank=3 src_a=17 src_b=49 a0=13 b0=45 a1=13 b1=45 a2=13 b2=45 a3=13 b3=45
+WRITE beat=88 t=5285000 cnt_128_ntt=91 CS=100 data1=177 data2=178 out_lo=178 out_hi=177 src_bank=1 src_a=25 src_b=57 a0=21 b0=53 a1=21 b1=53 a2=21 b2=53 a3=21 b3=53
+WRITE beat=89 t=5295000 cnt_128_ntt=92 CS=100 data1=179 data2=180 out_lo=180 out_hi=179 src_bank=3 src_a=5 src_b=37 a0=29 b0=61 a1=29 b1=61 a2=29 b2=61 a3=29 b3=61
+WRITE beat=90 t=5305000 cnt_128_ntt=93 CS=100 data1=181 data2=182 out_lo=182 out_hi=181 src_bank=1 src_a=13 src_b=45 a0=5 b0=37 a1=5 b1=37 a2=5 b2=37 a3=5 b3=37
+WRITE beat=91 t=5315000 cnt_128_ntt=94 CS=100 data1=183 data2=184 out_lo=184 out_hi=183 src_bank=3 src_a=21 src_b=53 a0=13 b0=45 a1=13 b1=45 a2=13 b2=45 a3=13 b3=45
+WRITE beat=92 t=5325000 cnt_128_ntt=95 CS=100 data1=185 data2=186 out_lo=186 out_hi=185 src_bank=1 src_a=29 src_b=61 a0=21 b0=53 a1=21 b1=53 a2=21 b2=53 a3=21 b3=53
+WRITE beat=93 t=5335000 cnt_128_ntt=96 CS=1000 data1=187 data2=188 out_lo=188 out_hi=187 src_bank=3 src_a=5 src_b=37 a0=29 b0=61 a1=29 b1=61 a2=29 b2=61 a3=29 b3=61
+WRITE beat=94 t=5345000 cnt_128_ntt=97 CS=1000 data1=189 data2=190 out_lo=190 out_hi=189 src_bank=1 src_a=13 src_b=45 a0=2 b0=34 a1=2 b1=34 a2=2 b2=34 a3=2 b3=34
+WRITE beat=95 t=5355000 cnt_128_ntt=98 CS=1000 data1=191 data2=192 out_lo=192 out_hi=191 src_bank=3 src_a=21 src_b=53 a0=10 b0=42 a1=10 b1=42 a2=10 b2=42 a3=10 b3=42
+WRITE beat=96 t=5365000 cnt_128_ntt=99 CS=1000 data1=193 data2=194 out_lo=194 out_hi=193 src_bank=0 src_a=29 src_b=61 a0=18 b0=50 a1=18 b1=50 a2=18 b2=50 a3=18 b3=50
+WRITE beat=97 t=5375000 cnt_128_ntt=100 CS=1000 data1=195 data2=196 out_lo=196 out_hi=195 src_bank=2 src_a=2 src_b=34 a0=26 b0=58 a1=26 b1=58 a2=26 b2=58 a3=26 b3=58
+WRITE beat=98 t=5385000 cnt_128_ntt=101 CS=1000 data1=197 data2=198 out_lo=198 out_hi=197 src_bank=0 src_a=10 src_b=42 a0=2 b0=34 a1=2 b1=34 a2=2 b2=34 a3=2 b3=34
+WRITE beat=99 t=5395000 cnt_128_ntt=102 CS=1000 data1=199 data2=200 out_lo=200 out_hi=199 src_bank=2 src_a=18 src_b=50 a0=10 b0=42 a1=10 b1=42 a2=10 b2=42 a3=10 b3=42
+WRITE beat=100 t=5405000 cnt_128_ntt=103 CS=1000 data1=201 data2=202 out_lo=202 out_hi=201 src_bank=0 src_a=26 src_b=58 a0=18 b0=50 a1=18 b1=50 a2=18 b2=50 a3=18 b3=50
+WRITE beat=101 t=5415000 cnt_128_ntt=104 CS=1000 data1=203 data2=204 out_lo=204 out_hi=203 src_bank=2 src_a=2 src_b=34 a0=26 b0=58 a1=26 b1=58 a2=26 b2=58 a3=26 b3=58
+WRITE beat=102 t=5425000 cnt_128_ntt=105 CS=1000 data1=205 data2=206 out_lo=206 out_hi=205 src_bank=0 src_a=10 src_b=42 a0=6 b0=38 a1=6 b1=38 a2=6 b2=38 a3=6 b3=38
+WRITE beat=103 t=5435000 cnt_128_ntt=106 CS=1000 data1=207 data2=208 out_lo=208 out_hi=207 src_bank=2 src_a=18 src_b=50 a0=14 b0=46 a1=14 b1=46 a2=14 b2=46 a3=14 b3=46
+WRITE beat=104 t=5445000 cnt_128_ntt=107 CS=1000 data1=209 data2=210 out_lo=210 out_hi=209 src_bank=0 src_a=26 src_b=58 a0=22 b0=54 a1=22 b1=54 a2=22 b2=54 a3=22 b3=54
+WRITE beat=105 t=5455000 cnt_128_ntt=108 CS=1000 data1=211 data2=212 out_lo=212 out_hi=211 src_bank=2 src_a=6 src_b=38 a0=30 b0=62 a1=30 b1=62 a2=30 b2=62 a3=30 b3=62
+WRITE beat=106 t=5465000 cnt_128_ntt=109 CS=1000 data1=213 data2=214 out_lo=214 out_hi=213 src_bank=0 src_a=14 src_b=46 a0=6 b0=38 a1=6 b1=38 a2=6 b2=38 a3=6 b3=38
+WRITE beat=107 t=5475000 cnt_128_ntt=110 CS=1000 data1=215 data2=216 out_lo=216 out_hi=215 src_bank=2 src_a=22 src_b=54 a0=14 b0=46 a1=14 b1=46 a2=14 b2=46 a3=14 b3=46
+WRITE beat=108 t=5485000 cnt_128_ntt=111 CS=1000 data1=217 data2=218 out_lo=218 out_hi=217 src_bank=0 src_a=30 src_b=62 a0=22 b0=54 a1=22 b1=54 a2=22 b2=54 a3=22 b3=54
+WRITE beat=109 t=5495000 cnt_128_ntt=112 CS=1000 data1=219 data2=220 out_lo=220 out_hi=219 src_bank=2 src_a=6 src_b=38 a0=30 b0=62 a1=30 b1=62 a2=30 b2=62 a3=30 b3=62
+WRITE beat=110 t=5505000 cnt_128_ntt=113 CS=1000 data1=221 data2=222 out_lo=222 out_hi=221 src_bank=0 src_a=14 src_b=46 a0=3 b0=35 a1=3 b1=35 a2=3 b2=35 a3=3 b3=35
+WRITE beat=111 t=5515000 cnt_128_ntt=114 CS=1000 data1=223 data2=224 out_lo=224 out_hi=223 src_bank=2 src_a=22 src_b=54 a0=11 b0=43 a1=11 b1=43 a2=11 b2=43 a3=11 b3=43
+WRITE beat=112 t=5525000 cnt_128_ntt=115 CS=1000 data1=225 data2=226 out_lo=226 out_hi=225 src_bank=0 src_a=30 src_b=62 a0=19 b0=51 a1=19 b1=51 a2=19 b2=51 a3=19 b3=51
+WRITE beat=113 t=5535000 cnt_128_ntt=116 CS=1000 data1=227 data2=228 out_lo=228 out_hi=227 src_bank=2 src_a=3 src_b=35 a0=27 b0=59 a1=27 b1=59 a2=27 b2=59 a3=27 b3=59
+WRITE beat=114 t=5545000 cnt_128_ntt=117 CS=1000 data1=229 data2=230 out_lo=230 out_hi=229 src_bank=0 src_a=11 src_b=43 a0=3 b0=35 a1=3 b1=35 a2=3 b2=35 a3=3 b3=35
+WRITE beat=115 t=5555000 cnt_128_ntt=118 CS=1000 data1=231 data2=232 out_lo=232 out_hi=231 src_bank=2 src_a=19 src_b=51 a0=11 b0=43 a1=11 b1=43 a2=11 b2=43 a3=11 b3=43
+WRITE beat=116 t=5565000 cnt_128_ntt=119 CS=1000 data1=233 data2=234 out_lo=234 out_hi=233 src_bank=0 src_a=27 src_b=59 a0=19 b0=51 a1=19 b1=51 a2=19 b2=51 a3=19 b3=51
+WRITE beat=117 t=5575000 cnt_128_ntt=120 CS=1000 data1=235 data2=236 out_lo=236 out_hi=235 src_bank=2 src_a=3 src_b=35 a0=27 b0=59 a1=27 b1=59 a2=27 b2=59 a3=27 b3=59
+WRITE beat=118 t=5585000 cnt_128_ntt=121 CS=1000 data1=237 data2=238 out_lo=238 out_hi=237 src_bank=0 src_a=11 src_b=43 a0=7 b0=39 a1=7 b1=39 a2=7 b2=39 a3=7 b3=39
+WRITE beat=119 t=5595000 cnt_128_ntt=122 CS=1000 data1=239 data2=240 out_lo=240 out_hi=239 src_bank=2 src_a=19 src_b=51 a0=15 b0=47 a1=15 b1=47 a2=15 b2=47 a3=15 b3=47
+WRITE beat=120 t=5605000 cnt_128_ntt=123 CS=1000 data1=241 data2=242 out_lo=242 out_hi=241 src_bank=0 src_a=27 src_b=59 a0=23 b0=55 a1=23 b1=55 a2=23 b2=55 a3=23 b3=55
+WRITE beat=121 t=5615000 cnt_128_ntt=124 CS=1000 data1=243 data2=244 out_lo=244 out_hi=243 src_bank=2 src_a=7 src_b=39 a0=31 b0=63 a1=31 b1=63 a2=31 b2=63 a3=31 b3=63
+WRITE beat=122 t=5625000 cnt_128_ntt=125 CS=1000 data1=245 data2=246 out_lo=246 out_hi=245 src_bank=0 src_a=15 src_b=47 a0=7 b0=39 a1=7 b1=39 a2=7 b2=39 a3=7 b3=39
+WRITE beat=123 t=5635000 cnt_128_ntt=126 CS=1000 data1=247 data2=248 out_lo=248 out_hi=247 src_bank=2 src_a=23 src_b=55 a0=15 b0=47 a1=15 b1=47 a2=15 b2=47 a3=15 b3=47
+WRITE beat=124 t=5645000 cnt_128_ntt=127 CS=1000 data1=249 data2=250 out_lo=250 out_hi=249 src_bank=0 src_a=31 src_b=63 a0=23 b0=55 a1=23 b1=55 a2=23 b2=55 a3=23 b3=55
+WRITE beat=125 t=5655000 cnt_128_ntt=128 CS=1000 data1=251 data2=252 out_lo=252 out_hi=251 src_bank=2 src_a=7 src_b=39 a0=31 b0=63 a1=31 b1=63 a2=31 b2=63 a3=31 b3=63
+WRITE beat=126 t=5665000 cnt_128_ntt=129 CS=1000 data1=253 data2=254 out_lo=254 out_hi=253 src_bank=0 src_a=15 src_b=47 a0=0 b0=32 a1=0 b1=32 a2=0 b2=32 a3=0 b3=32
+WRITE beat=127 t=5675000 cnt_128_ntt=130 CS=1000 data1=255 data2=256 out_lo=256 out_hi=255 src_bank=2 src_a=23 src_b=55 a0=8 b0=40 a1=8 b1=40 a2=8 b2=40 a3=8 b3=40

@@ -1,0 +1,5 @@
+check,status,matches,total,fail_layer,evidence
+input_precompute_bank_vs_reference_coe,PASS,256,256,,kem_ntt_input_precompute_bank_vs_reference_coe.csv
+compute_after_bank_compare,PASS,256,256,,kem_ntt_compute_after_bank_compare.csv
+final_output_readout_compare,PASS,256,256,,kem_ntt_final_output_multiset_delta.csv
+final_output_multiset_compare,PASS,256,256,,kem_ntt_final_output_multiset_delta.csv

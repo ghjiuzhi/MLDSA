@@ -1,0 +1,2 @@
+runner_uses_alignment_env,bank_ref_runner_uses_alignment_env,alignment_env_exports_tools,vivado_simulation_finished,bank_ref_simulation_finished,q,data_width_bits,golden_output_coeffs,dsa_bank_group_0_entries
+True,True,True,False,False,8380417,23,256,64

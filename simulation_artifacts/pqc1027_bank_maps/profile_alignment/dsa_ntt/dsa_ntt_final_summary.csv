@@ -1,0 +1,5 @@
+check,status,matches,total,fail_layer,evidence
+input_precompute_bank_compare,PASS,256,256,,dsa_ntt_input_precompute_bank_compare.csv;dsa_ntt_input_write_map_compare.csv
+compute_after_bank_compare,PASS,256,256,,dsa_ntt_compute_after_bank_compare.csv
+final_output_readout_compare,PASS,256,256,,dsa_ntt_final_output_readout_map.csv
+final_output_multiset_compare,PASS,256,256,,dsa_ntt_final_output_multiset_delta.csv

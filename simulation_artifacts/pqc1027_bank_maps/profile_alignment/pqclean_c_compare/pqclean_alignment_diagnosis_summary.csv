@@ -1,0 +1,5 @@
+mode,dut_count,ref_count,exact_matches,multiset_matches,value_map_matches,total,first_mismatches
+kem_ntt,256,256,0,256,256,256,idx=0 dut=3261 ref=2845; idx=1 dut=2845 ref=3261; idx=2 dut=1165 ref=795; idx=3 dut=795 ref=1165
+dsa_ntt,256,256,256,256,256,256,
+dsa_intt,256,256,0,0,0,256,idx=0 dut=1731518 ref=2555584; idx=1 dut=4190337 ref=4094004; idx=2 dut=1006628 ref=7131856; idx=3 dut=4750899 ref=5888272
+kem_intt_reordered_input,256,256,0,20,20,256,idx=0 dut=2 ref=2285; idx=1 dut=1 ref=1241; idx=2 dut=4 ref=197; idx=3 dut=3 ref=2482
